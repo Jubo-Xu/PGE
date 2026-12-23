@@ -271,8 +271,10 @@ public:
         n_logical = 0;
         n_stab = 0;
         for (int l = 0; l < n_obs_; ++l) n_le_obs[l] = 0;
+        // Every active cluster, valid or still growing: a null vector found stays found
+        // (an early-stopped shot ends mid-growth; without early stop all end valid).
         for (const Cluster& c : clusters_) {
-            if (!(c.active && c.valid)) continue;
+            if (!c.active) continue;
             n_logical += c.n_logical_errors;
             n_stab += c.n_stabilizers;
             for (int l = 0; l < n_obs_; ++l) n_le_obs[l] += c.n_le_obs[l];

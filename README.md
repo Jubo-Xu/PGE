@@ -1,18 +1,17 @@
 # PGE: just-in-time logical-ambiguity estimation for fault-tolerant quantum computing
 
 PGE is a just-in-time estimator of *logical ambiguity* for fault-tolerant
-quantum computing.  While the syndrome of a shot is still arriving, it checks
-whether the faults explored so far admit two explanations of the same syndrome
-that differ on a logical observable.  If they do, the shot is logically
-ambiguous in PGE's sense: within the explored fault space, the syndrome has
-competing explanations with different logical effects.
+quantum computing.  As syndromes arrive, it checks whether the explored fault
+space admits competing explanations of the same syndrome with different
+logical effects.  It reports such ambiguity separately for each logical
+observable, as a flag or a weight-based gap, without decoding or model
+training.
 
 PGE works on any detector error model (DEM), so on any code, protocol and
-noise model Stim can describe.  It needs no decoder and no training, reports
-one flag (or a weight-based gap) per logical observable, and decides early: a
-shot can be rejected before its last syndrome round is measured.  A hardware
-implementation (compiler, SystemC model, RTL, FPGA synthesis flow) runs the
-same algorithm within syndrome-round deadlines.
+noise model Stim can describe, and it decides early: a shot can be rejected
+before its last syndrome round is measured.  A hardware implementation
+(compiler, SystemC model, RTL, FPGA synthesis flow) runs the same algorithm
+within syndrome-round deadlines.
 
 The soft information PGE produces can feed a downstream decoder or confidence
 estimator, drive post-selection, serve as the input of logical-level error
@@ -82,6 +81,18 @@ res = est.decode_batch(dets)
 res.logical_error    # per shot: a logical-flipping null vector was found (the reject flag)
 res.gap              # per shot: prior weight of the lightest one, in nats (+inf when none)
 res.gap_per_obs      # (shots, n_obs): the same per logical observable
+```
+
+The same run as just-in-time post-selection with early termination: the binary
+mode decides at the first logical-flipping null vector and stops growing that
+shot.
+
+```python
+est = pge.PGE(dem, over_grow_step=5, bits_per_step=4, gap_type="binary")
+res = est.decode_batch(dets, threshold=0.0, early_stop=True)
+res.logical_error       # the same reject flags as above
+res.termination_round   # round (from 0) of the decision, -1 = accepted; here 56 % of the
+                        # rejected shots are decided before the last round (round 3)
 ```
 
 `est.stream()` is the online form: feed the rounds one at a time and read the
