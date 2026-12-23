@@ -43,7 +43,8 @@ a file path or DEM text); matplotlib and scipy only for the exporter.
 returns it; detector coordinates are needed only by the visualisation) and
 detection events, either a bool array `(shots, n_det)` or Stim's packed `b8`
 bytes.  The streaming round of a detector is the rank of its time coordinate
-among the DEM's time coordinates.
+among the DEM's time coordinates.  The C++ core takes any DEM with at most 64
+logical observables (one 64-bit flip mask per null vector).
 
 **Parameters** of `pge.PGE(dem, ...)`:
 
@@ -126,7 +127,9 @@ ts.close()                                     # or use it as a context manager
 `feed_round` also takes the packed word, `feed_shot(words)` pushes a whole
 shot, several shots may be in flight (`begin` again; results stay in shot
 order), and `est.stream(threaded=True, on_result=cb)` delivers each result to
-a callback instead.  Like the FPGA, the threaded stream is timing dependent: a
+a callback instead.  `ts.wait_idle()` returns once the engine has worked through
+every pushed round (a producer that waits for it before the next round gets
+exactly the batch result).  Like the FPGA, the threaded stream is timing dependent: a
 source slower than the engine reproduces `decode_batch`; a faster one has
 later rounds seeded while earlier clusters still grow.
 `est.simulate_schedule(dets, period)` measures that effect deterministically

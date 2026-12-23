@@ -8,7 +8,7 @@ version = "0.1.0.dev0"
 description = "Prior Gap Estimator: clustering-based decoding gap estimation for post-selected quantum protocols"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 dependencies = ["numpy>=1.24"]
 
 [project.optional-dependencies]

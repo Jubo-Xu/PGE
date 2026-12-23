@@ -6,7 +6,13 @@ Two ways to use it: reproduce the paper (artifact evaluation) or run your own
 experiments with the same scripts.
 
 Run everything from the repository root with the `pge` conda environment
-(`python` below) after `pip install -e algorithms/`.
+(`python` below) after `pip install -e algorithms/`.  The figures use the font
+*Linux Libertine O* (the ACM template's font), which the environment files do
+not install: get it (Debian / Ubuntu package `fonts-linuxlibertine`, or the OTF
+files from the Libertine project) and clear matplotlib's font cache
+(`rm -r ~/.cache/matplotlib`) before `reproduce.py figures`; with a substitute
+font the text extents differ and `plot_case_b.py` stops with "no clear height
+for the bracket".
 
 ## Artifact evaluation
 

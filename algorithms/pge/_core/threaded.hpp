@@ -105,6 +105,11 @@ public:
     bool is_open(int64_t shot) const { return shot >= begun_ ? false : shot > last_finished_.load(); }
     int64_t begun() const { return begun_; }
     int64_t pending() const { return begun_ - reported_.load(); }
+    // Nothing queued and the engine asleep: every pushed round has been grown to quiescence.
+    bool idle() const {
+        return engine_sleeping_.load(std::memory_order_seq_cst) &&
+               head_.load(std::memory_order_seq_cst) == tail_.load(std::memory_order_seq_cst);
+    }
 
     // ---------------------------------------------------------------- consumer
     // Next finished shot; timeout_s < 0 waits, 0 polls.

@@ -294,6 +294,7 @@ void bind_threaded(py::module_& mod, const char* name) {
         .def("is_open", &T::is_open, py::arg("shot"))
         .def_property_readonly("begun", &T::begun)
         .def_property_readonly("pending", &T::pending)
+        .def_property_readonly("idle", &T::idle)
         .def_property_readonly("rounds_fed", &T::rounds_fed_of_current)
         .def_property_readonly("closed", &T::closed)
         .def("next_result",

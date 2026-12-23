@@ -4,7 +4,8 @@ PGE is a just-in-time estimator of *logical ambiguity* for fault-tolerant
 quantum computing.  While the syndrome of a shot is still arriving, it checks
 whether the faults explored so far admit two explanations of the same syndrome
 that differ on a logical observable.  If they do, the shot is logically
-ambiguous: no decoder can be confident about it, whatever it answers.
+ambiguous in PGE's sense: within the explored fault space, the syndrome has
+competing explanations with different logical effects.
 
 PGE works on any detector error model (DEM), so on any code, protocol and
 noise model Stim can describe.  It needs no decoder and no training, reports
@@ -60,7 +61,7 @@ baseline, [`hardware`](hardware/README.md) for the hardware flow.
 ## Install
 
 ```bash
-git clone --recurse-submodules <this repository>
+git clone --recurse-submodules https://github.com/Jubo-Xu/PGE.git
 cd PGE
 conda env create -f environment.yml && conda activate pge   # or: pip install -r requirements.txt
 ./setup_local.sh                 # applies the submodule patches; outputs stay in the repository
@@ -76,7 +77,7 @@ import stim, pge
 dem = stim.DetectorErrorModel.from_file("protocols/surface_code_memory/stim_dem/surface_d3r3p0.001.dem")
 dets = dem.compile_sampler(seed=1).sample(10_000)[0]
 
-est = pge.PGE(dem, over_grow_step=5)       # exploration budget eta = 5
+est = pge.PGE(dem, over_grow_step=5, bits_per_step=4)   # exploration budget eta = 5, batch beta = 4 (the paper's beta)
 res = est.decode_batch(dets)
 res.logical_error    # per shot: a logical-flipping null vector was found (the reject flag)
 res.gap              # per shot: prior weight of the lightest one, in nats (+inf when none)
@@ -119,7 +120,7 @@ If you use PGE in your research, please cite:
 
 ```bibtex
 @misc{xu2026pge,
-      title={Online Logical-Ambiguity Detection and Postselection for Fault-Tolerant Quantum Computing},
+      title={Online Logical-Ambiguity Estimation and Postselection for Fault-Tolerant Quantum Computing},
       author={Jubo Xu and Zhenyu Cai and Hongxiang Fan},
       year={2026},
       eprint={XXXX.XXXXX},

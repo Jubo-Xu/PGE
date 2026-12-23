@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import dataclasses
+import time
 from typing import Any
 
 import numpy as np
@@ -272,8 +273,22 @@ class ThreadedStream:
         """Every finished shot not taken yet, in shot order (does not wait)."""
         return self._core.results(self._per_obs)
 
+    def wait_idle(self, timeout: float | None = None, poll: float = 1e-4) -> bool:
+        """Wait until every pushed round has been worked through and the engine sleeps
+        (a producer that waits for this before the next round reproduces ``decode_batch``
+        exactly).  Returns False on timeout."""
+        t_end = None if timeout is None else time.monotonic() + timeout
+        while not self._core.idle:
+            if self._core.closed:
+                return False
+            if t_end is not None and time.monotonic() >= t_end:
+                return False
+            time.sleep(poll)
+        return True
+
     begun = property(lambda self: self._core.begun, doc="shots begun so far")
     pending = property(lambda self: self._core.pending, doc="shots begun but not finished")
+    idle = property(lambda self: self._core.idle, doc="nothing queued and the engine asleep")
     closed = property(lambda self: self._core.closed)
 
     def close(self) -> None:

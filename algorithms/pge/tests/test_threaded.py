@@ -35,7 +35,7 @@ def _check_against_batch(res, ref, full, i):
 
 @pytest.mark.parametrize("spec", [None, (4, 8, 16, 16)], ids=["float", "q4.8.16.16"])
 def test_slow_producer_equals_decode_batch(spec, stim):
-    """Rounds pushed slower than the engine works: deterministic, == decode_batch."""
+    """Rounds pushed only once the engine is idle: deterministic, == decode_batch."""
     est, dets, words = _case(stim, "cultivation_d3d9p0.001", 60, gap_type="binary", quant=spec)
     ref = est.decode_batch(dets, stats=True, threshold=0.0, early_stop=True)
     full = est.decode_batch(dets, stats=True)
@@ -45,7 +45,7 @@ def test_slow_producer_equals_decode_batch(spec, stim):
             for w in words:
                 if not ts.feed_round(w[i]):
                     break
-                time.sleep(0.002)          # 2 ms per round: the engine is idle in between
+                assert ts.wait_idle(timeout=5.0)   # explicit: the engine grew this round to quiescence
             r = ts.next_result(timeout=5.0)
             assert r is not None
             _check_against_batch(r, ref, full, i)
