@@ -1,0 +1,8 @@
+[submodule "protocols/magic_state_cultivation/upstream"]
+	path = protocols/magic_state_cultivation/upstream
+	url = https://github.com/Strilanc/magic-state-cultivation.git
+	ignore = dirty
+[submodule "postselectors/ldpc_post_selection/upstream"]
+	path = postselectors/ldpc_post_selection/upstream
+	url = https://github.com/seokhyung-lee/ldpc-post-selection.git
+	ignore = dirty

@@ -1,0 +1,38 @@
+PGE compiler report
+===================
+circuit : cultivation_d3d9p0.001.stim
+config  : pge_b16_m4_q16 (v1)
+
+Circuit
+-------
+  detectors                631
+  faults                 11689
+  observables                1
+  rounds                    11
+  max fault degree          10
+  max check degree         257
+  time_round source   dem-coords
+
+Partition (B=16, P=1)
+---------------------
+  status               OPTIMAL   (8.26 s)
+  max_depth                 40   lower bound 10
+  width                    640   = 16 x 40
+  holes                      9   (1.4%)
+  bank depths           34..40  
+  index bits                10   = bank 4 | offset 6
+
+Memories
+--------
+  name              idx     banks   depth   word        size
+  fault_to_checks   fault       1   11689   110b     157.0 KiB
+  M_T               check      16      40   640b      50.0 KiB   (params only)
+  fault_id_store    entry      16    2652    14b      72.5 KiB
+  weight_store      entry      16    2652    16b      82.9 KiB
+  base              check      16      40    12b       0.9 KiB
+  available         check      16      40   257b      20.1 KiB
+  has_available     check       1       1   640b       0.1 KiB
+  fault_positions   fault       1   11689    90b     128.4 KiB
+  fault_info        fault       1   11689     5b       7.1 KiB
+                                                 -----------
+  total                                              519.0 KiB

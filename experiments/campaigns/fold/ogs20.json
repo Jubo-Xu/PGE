@@ -1,0 +1,45 @@
+{
+ "name": "fold_ogs20",
+ "note": "2026-11-12. Fold-transversal surface-code cultivation (imported MSC-data circuits, p = 0.001 only), case B: PGE on raw shots against the protocol's own postselection, tesseract decode_all as the verdict. Over-grow 20; one manifest per value, same samples and decoder run (skipped once present). Shots: f3 2M (plenty of errors), f5 2M at the cap.",
+ "seed": 1,
+ "pge": {
+  "backend": "python_sync_hardware",
+  "gap_type": "prior_weight",
+  "aggregate": "min",
+  "normalize": false,
+  "over_grow_step": 20,
+  "bits_per_step": 4,
+  "quant": null
+ },
+ "groups": [
+  {
+   "protocol": "fold_surface_cultivation",
+   "decoders": [
+    {
+     "decoder": "tesseract",
+     "dem": "raw",
+     "mask": "none",
+     "decode_all": true
+    }
+   ],
+   "points": [
+    {
+     "args": [
+      "--f",
+      "3"
+     ],
+     "p": 0.001,
+     "shots": 2000000
+    },
+    {
+     "args": [
+      "--f",
+      "5"
+     ],
+     "p": 0.001,
+     "shots": 2000000
+    }
+   ]
+  }
+ ]
+}

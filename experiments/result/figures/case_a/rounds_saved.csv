@@ -1,0 +1,19 @@
+circuit,cell,decoder,mask,view,over_grow,rounds,rejected,rounds_saved_mean,rejected_per_round,sweep
+Surface $d{=}3$,surface_d3r3p0.001,pymatching,none,s1_n1000000,1,4,66527,0.198972,0 12787 27374 26366,surface_code_memory/surface_d3r3p0.001/sweep/s1_n1000000/A_pymatching__masknone__ogs1.json
+Surface $d{=}3$,surface_d3r3p0.001,pymatching,none,s1_n1000000,5,4,101512,0.120629,0 7282 34417 59813,surface_code_memory/surface_d3r3p0.001/sweep/s1_n1000000/A_pymatching__masknone__ogs5.json
+Surface $d{=}3$,surface_d3r3p0.001,pymatching,none,s1_n1000000,20,4,249097,0.0319524,0 0 31837 217260,surface_code_memory/surface_d3r3p0.001/sweep/s1_n1000000/A_pymatching__masknone__ogs20.json
+Surface $d{=}7$,surface_d7r7p0.001,pymatching,none,s1_n2000000,1,8,7994,0.203825,0 55 378 786 1098 1248 1881 2548,surface_code_memory/surface_d7r7p0.001/sweep/s1_n2000000/A_pymatching__masknone__ogs1.json
+Surface $d{=}7$,surface_d7r7p0.001,pymatching,none,s1_n2000000,5,8,46854,0.182076,0 24 1501 4377 6323 7325 9472 17832,surface_code_memory/surface_d7r7p0.001/sweep/s1_n2000000/A_pymatching__masknone__ogs5.json
+Surface $d{=}7$,surface_d7r7p0.001,pymatching,none,s1_n2000000,20,8,180069,0.178036,0 10 7906 18921 22099 24358 26183 80592,surface_code_memory/surface_d7r7p0.001/sweep/s1_n2000000/A_pymatching__masknone__ogs20.json
+"Surface $d{=}7$, $p{=}0.002$",surface_d7r7p0.002,pymatching,none,s1_n1000000,1,8,32223,0.175399,0 163 1186 2443 3688 4741 7989 12013,surface_code_memory/surface_d7r7p0.002/sweep/s1_n1000000/A_pymatching__masknone__ogs1.json
+"Surface $d{=}7$, $p{=}0.002$",surface_d7r7p0.002,pymatching,none,s1_n1000000,5,8,139918,0.159318,0 78 3293 10445 16678 20040 29505 59879,surface_code_memory/surface_d7r7p0.002/sweep/s1_n1000000/A_pymatching__masknone__ogs5.json
+"Surface $d{=}7$, $p{=}0.002$",surface_d7r7p0.002,pymatching,none,s1_n1000000,20,8,340238,0.144202,0 22 8680 24590 36637 44572 51556 174181,surface_code_memory/surface_d7r7p0.002/sweep/s1_n1000000/A_pymatching__masknone__ogs20.json
+Colour $d{=}3$,color_d3r3p0.001,chromobius,none,s1_n200000,1,4,14633,0.148722,0 2367 3971 8295,color_code_memory/color_d3r3p0.001/sweep/s1_n200000/A_chromobius__masknone__ogs1.json
+Colour $d{=}3$,color_d3r3p0.001,chromobius,none,s1_n200000,5,4,30003,0.124513,0 2795 9353 17855,color_code_memory/color_d3r3p0.001/sweep/s1_n200000/A_chromobius__masknone__ogs5.json
+Colour $d{=}3$,color_d3r3p0.001,chromobius,none,s1_n200000,20,4,46331,0.122494,0 3027 16647 26657,color_code_memory/color_d3r3p0.001/sweep/s1_n200000/A_chromobius__masknone__ogs20.json
+"BB [[72,12,6]]",bb_n72d6r6p0.001,bposd,none,s1_n22000000,1,7,3328540,0.145701,0 11171 181216 362586 486951 552422 1734194,bb_code_memory/bb_n72d6r6p0.001/sweep/s1_n22000000/A_bposd__masknone__ogs1.json
+"BB [[72,12,6]]",bb_n72d6r6p0.001,bposd,none,s1_n22000000,5,7,5825683,0.162383,0 56707 417364 692246 843549 905119 2910698,bb_code_memory/bb_n72d6r6p0.001/sweep/s1_n22000000/A_bposd__masknone__ogs5.json
+"BB [[72,12,6]]",bb_n72d6r6p0.001,bposd,none,s1_n22000000,20,7,18737474,0.255193,0 8673 3194161 4110267 2960437 2400040 6063896,bb_code_memory/bb_n72d6r6p0.001/sweep/s1_n22000000/A_bposd__masknone__ogs20.json
+"Cultivation $d_\mathrm{cultiv}{=}3$, $d_\mathrm{escape}{=}9$",cultivation_d3d9r0p0.001,pymatching,full,s1_n1000000,1,8,14310,0.130905,0 0 0 0 1016 3944 4050 5300,magic_state_cultivation/cultivation_d3d9r0p0.001/sweep/s1_n1000000/A_pymatching__maskfull__ogs1.json
+"Cultivation $d_\mathrm{cultiv}{=}3$, $d_\mathrm{escape}{=}9$",cultivation_d3d9r0p0.001,pymatching,full,s1_n1000000,5,8,50162,0.10035,0 0 0 0 2556 9821 12960 24825,magic_state_cultivation/cultivation_d3d9r0p0.001/sweep/s1_n1000000/A_pymatching__maskfull__ogs5.json
+"Cultivation $d_\mathrm{cultiv}{=}3$, $d_\mathrm{escape}{=}9$",cultivation_d3d9r0p0.001,pymatching,full,s1_n1000000,20,8,140055,0.0872961,0 0 0 0 162 34576 28172 77145,magic_state_cultivation/cultivation_d3d9r0p0.001/sweep/s1_n1000000/A_pymatching__maskfull__ogs20.json

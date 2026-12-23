@@ -1,0 +1,71 @@
+{
+ "name": "cultivation_ogs50",
+ "note": "2026-11-10. The standard cultivation cells (d3d9 x 5 p, d5d11 x 3 p, same shots) at over-grow 50: case B beyond ogs 20 (d5d11's catch rate was still rising at 20). Samples and decoder runs exist and are skipped.",
+ "seed": 1,
+ "pge": {
+  "backend": "python_sync_hardware",
+  "gap_type": "prior_weight",
+  "aggregate": "min",
+  "normalize": false,
+  "over_grow_step": 50,
+  "bits_per_step": 4,
+  "quant": null
+ },
+ "groups": [
+  {
+   "protocol": "magic_state_cultivation",
+   "decoders": [
+    "pymatching",
+    "pymatching_gap",
+    {
+     "decoder": "tesseract",
+     "dem": "raw",
+     "mask": "none",
+     "decode_all": true
+    }
+   ],
+   "points": [
+    {
+     "args": [
+      "--d1",
+      "3",
+      "--d2",
+      "9",
+      "--rounds",
+      "0"
+     ],
+     "p": [
+      0.0005,
+      0.0007,
+      0.001,
+      0.0015,
+      0.002
+     ],
+     "shots": [
+      2000000,
+      1000000,
+      1000000,
+      1000000,
+      500000
+     ]
+    },
+    {
+     "args": [
+      "--d1",
+      "5",
+      "--d2",
+      "11",
+      "--rounds",
+      "0"
+     ],
+     "p": [
+      0.0005,
+      0.0007,
+      0.001
+     ],
+     "shots": 1000000
+    }
+   ]
+  }
+ ]
+}

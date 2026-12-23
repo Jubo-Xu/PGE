@@ -1,0 +1,28 @@
+{
+ "tables": "pge_b16_m4_q16__surface_d3r3p0.001",
+ "mem_format": "hex",
+ "width": 24,
+ "banks": 8,
+ "n_det": 24,
+ "total_rounds": 4,
+ "round_bits": 2,
+ "n_shots": 60,
+ "source": {
+  "seed": 7,
+  "shots": 60
+ },
+ "expected": {
+  "over_grow": 40,
+  "m": 4,
+  "n_rejected": 17,
+  "n_stuck": 0,
+  "max_clusters": 24,
+  "slots_max": 4,
+  "slots_q9999": 4
+ },
+ "file_line_counts": {
+  "expected_reject": 60,
+  "expected_round": 60,
+  "round_word": 240
+ }
+}

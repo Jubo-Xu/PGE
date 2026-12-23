@@ -1,0 +1,38 @@
+PGE compiler report
+===================
+circuit : surface_d3r3p0.001.stim
+config  : pge_b16_m4_q16 (v1)
+
+Circuit
+-------
+  detectors                 24
+  faults                   219
+  observables                1
+  rounds                     4
+  max fault degree           4
+  max check degree          48
+  time_round source   dem-coords
+
+Partition (B=8, P=1)
+--------------------
+  status               OPTIMAL   (0.04 s)
+  max_depth                  3   lower bound 4
+  width                     24   = 8 x 3
+  holes                      0   (0.0%)
+  bank depths            3..3   
+  index bits                 5   = bank 3 | offset 2
+
+Memories
+--------
+  name              idx     banks   depth   word        size
+  fault_to_checks   fault       1     219    24b       0.6 KiB
+  M_T               check       8       3    24b       0.1 KiB   (params only)
+  fault_id_store    entry       8      94     8b       0.7 KiB
+  weight_store      entry       8      94    16b       1.5 KiB
+  base              check       8       3     7b       0.0 KiB
+  available         check       8       3    48b       0.1 KiB
+  has_available     check       1       1    24b       0.0 KiB
+  fault_positions   fault       1     219    24b       0.6 KiB
+  fault_info        fault       1     219     3b       0.1 KiB
+                                                 -----------
+  total                                                3.8 KiB

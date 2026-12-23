@@ -1,0 +1,42 @@
+{
+ "protocol": "magic_state_cultivation",
+ "name": "cultivation_d5d11r0p0.0005",
+ "created": "2026-11-03",
+ "generate": {
+  "script": "protocols/magic_state_cultivation/generate.py",
+  "args": [
+   "--d1",
+   "5",
+   "--d2",
+   "11",
+   "--rounds",
+   "0",
+   "--p",
+   "0.0005"
+  ]
+ },
+ "circuit": {
+  "file": "circuit.stim",
+  "n_qubits": 255,
+  "n_detectors": 910,
+  "n_observables": 1
+ },
+ "dems": {
+  "raw": {
+   "file": "dem.dem",
+   "n_detectors": 910,
+   "n_observables": 1,
+   "n_faults": 19720,
+   "total_rounds": 16
+  },
+  "matchable": {
+   "file": "dem_matchable.dem",
+   "n_detectors": 1382,
+   "n_virtual": 472,
+   "requires_mask": "matcher_hidden",
+   "default_mask": "full",
+   "note": "upstream desaturation matching DEM without the gap detector; pad samples with 472 zero columns"
+  }
+ },
+ "postselect": "postselect.json"
+}

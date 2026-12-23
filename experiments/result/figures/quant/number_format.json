@@ -1,0 +1,21 @@
+{
+ "quant": {
+  "frac_bits": 4,
+  "weight_bits": 8,
+  "gap_bits": 16,
+  "vw_bits": 16
+ },
+ "rules": "weight w = ln((1-p)/p) rounded to the nearest 2^-frac nat (Python round), negative -> 0, clamped to the largest finite word; all-ones word = +inf; finite + finite saturates at all-ones - 1, inf absorbs (algorithms/pge_jit/quantization_hardware.py)",
+ "min_errors": 5,
+ "seed": 1,
+ "etas": [
+  1,
+  2,
+  3,
+  5,
+  8,
+  10,
+  15,
+  20
+ ]
+}

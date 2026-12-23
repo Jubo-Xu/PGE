@@ -1,0 +1,80 @@
+/* PGE growth visualiser: layout and panel styling. */
+:root {
+  --bg: #f6f6f4;
+  --panel: #ffffff;
+  --ink: #1f1f1f;
+  --muted: #6b6b66;
+  --line: #d9d9d4;
+  --accent: #2a78d6;
+  --reject: #c62828;
+  --accept: #2e7d32;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font: 13px/1.4 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+#app { display: grid; grid-template-rows: 42px 1fr 64px; grid-template-columns: 1fr 320px; height: 100%; }
+#topbar { grid-column: 1 / 3; display: flex; align-items: center; gap: 12px; padding: 0 12px; background: var(--panel); border-bottom: 1px solid var(--line); }
+#topbar h1 { font-size: 15px; margin: 0; font-weight: 600; }
+#topbar .name { color: var(--muted); }
+#topbar .spacer { flex: 1; }
+#topbar button, #panel button, #panel select, #topbar label.btn { font: inherit; padding: 4px 10px; border: 1px solid var(--line); border-radius: 4px; background: #fff; cursor: pointer; }
+#topbar button:hover, #panel button:hover, #topbar label.btn:hover { border-color: var(--accent); }
+#topbar input[type=file] { display: none; }
+#topbar .seg button { border-radius: 0; margin-left: -1px; }
+#topbar .seg button:first-child { border-radius: 4px 0 0 4px; margin-left: 0; }
+#topbar .seg button:last-child { border-radius: 0 4px 4px 0; }
+#topbar .seg button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+#viewport { position: relative; overflow: hidden; background: var(--bg); }
+#viewport canvas { display: block; }
+#sliceCanvas { position: absolute; left: 0; top: 0; }
+#sliceBar { position: absolute; left: 12px; bottom: 10px; display: flex; align-items: center; gap: 4px; padding: 4px 6px; background: rgba(255,255,255,0.9); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; }
+#sliceBar button { font: inherit; padding: 1px 6px; border: 1px solid var(--line); border-radius: 3px; background: #fff; cursor: pointer; min-width: 22px; }
+#sliceBar #sliceRounds { display: flex; gap: 2px; flex-wrap: wrap; max-width: 420px; }
+#sliceBar #sliceRounds button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+#sliceBar #sliceRounds button.future { color: #b5b5b0; }
+#sliceBar #sliceRounds button.aborted { color: var(--reject); }
+#sliceBar label { display: flex; align-items: center; gap: 4px; margin-left: 8px; }
+#timelineBox { max-height: 190px; overflow-y: auto; overflow-x: hidden; margin-bottom: 6px; }
+#timelineBox canvas { display: block; cursor: pointer; }
+.sw.tri { width: 0; height: 0; border-radius: 0; border: none; border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 10px solid #999; }
+#labels { position: absolute; left: 0; top: 0; pointer-events: none; width: 100%; height: 100%; overflow: hidden; }
+.label { position: absolute; transform: translate(-50%, -120%); font-size: 11px; padding: 1px 5px; border-radius: 3px; background: rgba(255,255,255,0.85); border: 1px solid var(--line); white-space: nowrap; }
+.label.round { transform: translate(0, -50%); color: var(--muted); background: transparent; border: none; font-size: 11px; }
+.label.round.aborted { color: var(--reject); }
+.label.round.future { color: #b5b5b0; }
+.label.frontier { color: #fff; background: #3b8beb; border-color: #2a6fc4; font-weight: 600; }
+.label.cluster.paused { border-color: #607d8b; color: #607d8b; }
+.label.cluster.done { border-color: var(--accept); }
+#hover { position: absolute; display: none; pointer-events: none; max-width: 320px; padding: 6px 8px; background: rgba(255,255,255,0.95); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; white-space: pre-line; }
+#panel { background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 10px 12px; }
+#panel h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 14px 0 6px; }
+#panel h2:first-child { margin-top: 0; }
+#panel .row { display: flex; align-items: center; gap: 6px; margin: 4px 0; flex-wrap: wrap; }
+#panel label { display: flex; align-items: center; gap: 5px; margin: 3px 0; }
+#panel select { width: 100%; }
+#panel input[type=range] { flex: 1; }
+#panel .small { color: var(--muted); font-size: 11px; }
+#event { padding: 8px; border: 1px solid var(--line); border-radius: 4px; background: #fafaf8; min-height: 60px; white-space: pre-line; }
+#event .kind { font-weight: 600; }
+#event .reject { color: var(--reject); font-weight: 600; }
+#event .accept { color: var(--accept); font-weight: 600; }
+#verdict { margin-top: 6px; }
+#verdict .reject { color: var(--reject); font-weight: 600; }
+#verdict .accept { color: var(--accept); font-weight: 600; }
+#timebar { grid-column: 1 / 3; display: flex; align-items: center; gap: 10px; padding: 0 12px; background: var(--panel); border-top: 1px solid var(--line); }
+#timebar input[type=range] { flex: 1; }
+#timebar button { font: inherit; padding: 3px 9px; border: 1px solid var(--line); border-radius: 4px; background: #fff; cursor: pointer; }
+#timebar .pos { min-width: 170px; color: var(--muted); font-variant-numeric: tabular-nums; }
+#legend { display: grid; grid-template-columns: 16px 1fr; gap: 4px 8px; align-items: center; font-size: 12px; }
+.sw { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid #0003; }
+.sw.line { height: 4px; border-radius: 2px; }
+#clusters { font-size: 12px; max-height: 180px; overflow-y: auto; }
+#clusters div { display: flex; gap: 6px; align-items: center; padding: 2px 0; cursor: pointer; }
+#clusters div:hover { background: #f0f0ec; }
+#shots { font-size: 12px; max-height: 160px; overflow-y: auto; }
+#shots div { display: flex; gap: 6px; align-items: center; padding: 2px 4px; cursor: pointer; }
+#shots div.current { background: #e8f0fb; }
+#shots .bar { flex: 1; height: 8px; background: #e6e6e2; position: relative; border-radius: 2px; }
+#shots .bar span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; }
+#shots .bar span.accept { background: var(--accept); }
+#shots .bar span.reject { background: var(--reject); }
+#shots .bar span.flagged { background: #ef6c00; }

@@ -1,0 +1,9527 @@
+{
+ "instance": "color_code_memory/color_d7r7p0.001",
+ "sample": "s7_n20000",
+ "mask": "none",
+ "decode_run": "tesseract__demraw__masknone",
+ "pge_run": "python_sync_hardware__prior_weight_min__ogs5_bps4__q4.16.16",
+ "score_run": "python_sync_hardware__prior_weight_min__ogs5_bps4__q4.16.16",
+ "accept_rule": ">=",
+ "n_rounds": 8,
+ "shots": 20000,
+ "n_observables": 1,
+ "n_candidates": 20000,
+ "references": {
+  "none": {
+   "accepted": 20000,
+   "accepted_of_all": 1.0,
+   "errors_shots": 6,
+   "ler_shots": 0.0003,
+   "errors_cells": 6,
+   "ler_cells": 0.0003
+  }
+ },
+ "thresholds": [
+  -Infinity,
+  41.5,
+  42.0625,
+  42.625,
+  42.875,
+  43.25,
+  43.5,
+  43.6875,
+  44.1875,
+  44.4375,
+  44.875,
+  47.6875,
+  48.0625,
+  48.25,
+  48.4375,
+  48.6875,
+  48.875,
+  49.125,
+  49.3125,
+  49.5,
+  49.75,
+  49.9375,
+  50.1875,
+  50.375,
+  50.5625,
+  51.25,
+  51.6875,
+  52.4375,
+  53.625,
+  54.0,
+  54.1875,
+  54.375,
+  54.625,
+  54.8125,
+  55.0625,
+  55.25,
+  55.4375,
+  55.6875,
+  55.875,
+  56.125,
+  56.3125,
+  56.5,
+  56.75,
+  57.0,
+  57.25,
+  57.5625,
+  58.375,
+  59.625,
+  59.875,
+  60.3125,
+  60.5,
+  60.75,
+  61.0,
+  61.1875,
+  61.4375,
+  61.6875,
+  61.9375,
+  62.125,
+  62.3125,
+  62.5625,
+  62.75,
+  63.0,
+  63.1875,
+  63.5,
+  63.8125,
+  64.0625,
+  64.375,
+  64.875,
+  65.5,
+  66.25,
+  66.4375,
+  66.6875,
+  67.25,
+  67.5,
+  67.6875,
+  67.875,
+  68.125,
+  68.3125,
+  68.5625,
+  68.75,
+  69.0,
+  69.1875,
+  69.375,
+  69.625,
+  69.8125,
+  70.0625,
+  70.5625,
+  71.4375,
+  72.25,
+  72.5625,
+  72.8125,
+  73.0,
+  73.25,
+  73.5625,
+  73.75,
+  74.0,
+  74.25,
+  74.5,
+  74.6875,
+  74.875,
+  75.125,
+  75.3125,
+  75.625,
+  75.8125,
+  76.0,
+  76.375,
+  76.625,
+  77.3125,
+  77.875,
+  78.4375,
+  78.75,
+  79.1875,
+  79.6875,
+  80.0,
+  80.3125,
+  80.5,
+  80.6875,
+  80.9375,
+  81.1875,
+  81.5,
+  81.75,
+  82.0,
+  82.4375,
+  82.75,
+  84.0625,
+  84.4375,
+  84.75,
+  85.3125,
+  86.1875,
+  86.4375,
+  86.625,
+  86.9375,
+  87.125,
+  87.3125,
+  87.625,
+  87.8125,
+  88.0625,
+  88.375,
+  88.6875,
+  89.125,
+  90.0625,
+  90.5625,
+  91.3125,
+  91.75,
+  92.25,
+  92.8125,
+  93.25,
+  93.5,
+  93.8125,
+  94.0,
+  94.1875,
+  94.5625,
+  94.75,
+  95.0625,
+  95.5,
+  96.0625,
+  96.9375,
+  97.9375,
+  98.8125,
+  99.0,
+  99.25,
+  99.625,
+  99.9375,
+  100.25,
+  100.5625,
+  100.875,
+  101.0625,
+  101.25,
+  102.375,
+  103.25,
+  104.0,
+  104.875,
+  105.625,
+  106.4375,
+  106.875,
+  107.125,
+  107.4375,
+  108.4375,
+  108.9375,
+  111.125,
+  111.6875,
+  112.4375,
+  112.875,
+  113.3125,
+  113.6875,
+  115.1875,
+  117.6875,
+  118.0625,
+  118.6875,
+  119.125,
+  119.5,
+  120.0,
+  120.75,
+  124.5,
+  125.8125,
+  128.9375,
+  132.8125,
+  137.5,
+  144.625,
+  175.125,
+  200.125,
+  Infinity
+ ],
+ "block_shots": [
+  {
+   "threshold": -Infinity,
+   "accepted": 20000,
+   "accepted_of_candidates": 1.0,
+   "accepted_of_all": 1.0,
+   "errors": 6,
+   "ler": 0.0003,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20000
+   ],
+   "mean_term_round": 7.0
+  },
+  {
+   "threshold": 41.5,
+   "accepted": 20000,
+   "accepted_of_candidates": 1.0,
+   "accepted_of_all": 1.0,
+   "errors": 6,
+   "ler": 0.0003,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20000
+   ],
+   "mean_term_round": 7.0
+  },
+  {
+   "threshold": 42.0625,
+   "accepted": 19991,
+   "accepted_of_candidates": 0.99955,
+   "accepted_of_all": 0.99955,
+   "errors": 5,
+   "ler": 0.0002501125506477915,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    0,
+    19996
+   ],
+   "mean_term_round": 6.9994
+  },
+  {
+   "threshold": 42.625,
+   "accepted": 19980,
+   "accepted_of_candidates": 0.999,
+   "accepted_of_all": 0.999,
+   "errors": 5,
+   "ler": 0.00025025025025025025,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    4,
+    2,
+    19989
+   ],
+   "mean_term_round": 6.9987
+  },
+  {
+   "threshold": 42.875,
+   "accepted": 19961,
+   "accepted_of_candidates": 0.99805,
+   "accepted_of_all": 0.99805,
+   "errors": 5,
+   "ler": 0.00025048845248234054,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    2,
+    5,
+    8,
+    5,
+    19980
+   ],
+   "mean_term_round": 6.9978
+  },
+  {
+   "threshold": 43.25,
+   "accepted": 19930,
+   "accepted_of_candidates": 0.9965,
+   "accepted_of_all": 0.9965,
+   "errors": 5,
+   "ler": 0.0002508780732563974,
+   "term_round_counts": [
+    0,
+    0,
+    2,
+    6,
+    8,
+    12,
+    8,
+    19964
+   ],
+   "mean_term_round": 6.9955
+  },
+  {
+   "threshold": 43.5,
+   "accepted": 19886,
+   "accepted_of_candidates": 0.9943,
+   "accepted_of_all": 0.9943,
+   "errors": 5,
+   "ler": 0.0002514331690636629,
+   "term_round_counts": [
+    0,
+    0,
+    2,
+    10,
+    14,
+    20,
+    17,
+    19937
+   ],
+   "mean_term_round": 6.99255
+  },
+  {
+   "threshold": 43.6875,
+   "accepted": 19874,
+   "accepted_of_candidates": 0.9937,
+   "accepted_of_all": 0.9937,
+   "errors": 5,
+   "ler": 0.00025158498540807085,
+   "term_round_counts": [
+    0,
+    0,
+    2,
+    10,
+    16,
+    22,
+    20,
+    19930
+   ],
+   "mean_term_round": 6.9919
+  },
+  {
+   "threshold": 44.1875,
+   "accepted": 19778,
+   "accepted_of_candidates": 0.9889,
+   "accepted_of_all": 0.9889,
+   "errors": 5,
+   "ler": 0.00025280614824552534,
+   "term_round_counts": [
+    0,
+    0,
+    6,
+    20,
+    29,
+    35,
+    34,
+    19876
+   ],
+   "mean_term_round": 6.98495
+  },
+  {
+   "threshold": 44.4375,
+   "accepted": 19774,
+   "accepted_of_candidates": 0.9887,
+   "accepted_of_all": 0.9887,
+   "errors": 5,
+   "ler": 0.00025285728734702133,
+   "term_round_counts": [
+    0,
+    0,
+    6,
+    20,
+    29,
+    37,
+    35,
+    19873
+   ],
+   "mean_term_round": 6.9847
+  },
+  {
+   "threshold": 44.875,
+   "accepted": 19766,
+   "accepted_of_candidates": 0.9883,
+   "accepted_of_all": 0.9883,
+   "errors": 5,
+   "ler": 0.0002529596276434281,
+   "term_round_counts": [
+    0,
+    0,
+    8,
+    21,
+    29,
+    38,
+    36,
+    19868
+   ],
+   "mean_term_round": 6.98385
+  },
+  {
+   "threshold": 47.6875,
+   "accepted": 19759,
+   "accepted_of_candidates": 0.98795,
+   "accepted_of_all": 0.98795,
+   "errors": 5,
+   "ler": 0.0002530492433827623,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    23,
+    30,
+    39,
+    36,
+    19862
+   ],
+   "mean_term_round": 6.9827
+  },
+  {
+   "threshold": 48.0625,
+   "accepted": 19748,
+   "accepted_of_candidates": 0.9874,
+   "accepted_of_all": 0.9874,
+   "errors": 5,
+   "ler": 0.00025319019647559245,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    23,
+    30,
+    41,
+    37,
+    19859
+   ],
+   "mean_term_round": 6.98245
+  },
+  {
+   "threshold": 48.25,
+   "accepted": 19736,
+   "accepted_of_candidates": 0.9868,
+   "accepted_of_all": 0.9868,
+   "errors": 5,
+   "ler": 0.00025334414268342114,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    25,
+    34,
+    43,
+    38,
+    19850
+   ],
+   "mean_term_round": 6.9812
+  },
+  {
+   "threshold": 48.4375,
+   "accepted": 19722,
+   "accepted_of_candidates": 0.9861,
+   "accepted_of_all": 0.9861,
+   "errors": 5,
+   "ler": 0.0002535239833688267,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    27,
+    37,
+    44,
+    41,
+    19841
+   ],
+   "mean_term_round": 6.9801
+  },
+  {
+   "threshold": 48.6875,
+   "accepted": 19714,
+   "accepted_of_candidates": 0.9857,
+   "accepted_of_all": 0.9857,
+   "errors": 5,
+   "ler": 0.00025362686415745156,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    28,
+    37,
+    45,
+    43,
+    19837
+   ],
+   "mean_term_round": 6.9797
+  },
+  {
+   "threshold": 48.875,
+   "accepted": 19705,
+   "accepted_of_candidates": 0.98525,
+   "accepted_of_all": 0.98525,
+   "errors": 5,
+   "ler": 0.0002537427048972342,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    28,
+    39,
+    46,
+    45,
+    19832
+   ],
+   "mean_term_round": 6.9792
+  },
+  {
+   "threshold": 49.125,
+   "accepted": 19683,
+   "accepted_of_candidates": 0.98415,
+   "accepted_of_all": 0.98415,
+   "errors": 5,
+   "ler": 0.0002540263171264543,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    31,
+    42,
+    48,
+    48,
+    19821
+   ],
+   "mean_term_round": 6.9778
+  },
+  {
+   "threshold": 49.3125,
+   "accepted": 19663,
+   "accepted_of_candidates": 0.98315,
+   "accepted_of_all": 0.98315,
+   "errors": 5,
+   "ler": 0.0002542846971469257,
+   "term_round_counts": [
+    0,
+    0,
+    11,
+    33,
+    43,
+    52,
+    51,
+    19810
+   ],
+   "mean_term_round": 6.97645
+  },
+  {
+   "threshold": 49.5,
+   "accepted": 19637,
+   "accepted_of_candidates": 0.98185,
+   "accepted_of_all": 0.98185,
+   "errors": 5,
+   "ler": 0.00025462137801089777,
+   "term_round_counts": [
+    0,
+    0,
+    13,
+    35,
+    45,
+    56,
+    54,
+    19797
+   ],
+   "mean_term_round": 6.9747
+  },
+  {
+   "threshold": 49.75,
+   "accepted": 19581,
+   "accepted_of_candidates": 0.97905,
+   "accepted_of_all": 0.97905,
+   "errors": 5,
+   "ler": 0.00025534957356621214,
+   "term_round_counts": [
+    0,
+    0,
+    16,
+    40,
+    51,
+    64,
+    60,
+    19769
+   ],
+   "mean_term_round": 6.97095
+  },
+  {
+   "threshold": 49.9375,
+   "accepted": 19563,
+   "accepted_of_candidates": 0.97815,
+   "accepted_of_all": 0.97815,
+   "errors": 5,
+   "ler": 0.0002555845218013597,
+   "term_round_counts": [
+    0,
+    0,
+    16,
+    43,
+    55,
+    65,
+    63,
+    19758
+   ],
+   "mean_term_round": 6.9695
+  },
+  {
+   "threshold": 50.1875,
+   "accepted": 19541,
+   "accepted_of_candidates": 0.97705,
+   "accepted_of_all": 0.97705,
+   "errors": 5,
+   "ler": 0.0002558722685635331,
+   "term_round_counts": [
+    0,
+    0,
+    18,
+    45,
+    58,
+    67,
+    66,
+    19746
+   ],
+   "mean_term_round": 6.9678
+  },
+  {
+   "threshold": 50.375,
+   "accepted": 19462,
+   "accepted_of_candidates": 0.9731,
+   "accepted_of_all": 0.9731,
+   "errors": 5,
+   "ler": 0.000256910903298736,
+   "term_round_counts": [
+    0,
+    0,
+    21,
+    50,
+    70,
+    74,
+    85,
+    19700
+   ],
+   "mean_term_round": 6.9626
+  },
+  {
+   "threshold": 50.5625,
+   "accepted": 19451,
+   "accepted_of_candidates": 0.97255,
+   "accepted_of_all": 0.97255,
+   "errors": 5,
+   "ler": 0.0002570561924836769,
+   "term_round_counts": [
+    0,
+    0,
+    21,
+    51,
+    75,
+    74,
+    85,
+    19694
+   ],
+   "mean_term_round": 6.96165
+  },
+  {
+   "threshold": 51.25,
+   "accepted": 19445,
+   "accepted_of_candidates": 0.97225,
+   "accepted_of_all": 0.97225,
+   "errors": 5,
+   "ler": 0.00025713551041398817,
+   "term_round_counts": [
+    0,
+    0,
+    21,
+    56,
+    76,
+    74,
+    85,
+    19688
+   ],
+   "mean_term_round": 6.9605
+  },
+  {
+   "threshold": 51.6875,
+   "accepted": 19442,
+   "accepted_of_candidates": 0.9721,
+   "accepted_of_all": 0.9721,
+   "errors": 4,
+   "ler": 0.00020574015019030964,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    56,
+    76,
+    76,
+    85,
+    19685
+   ],
+   "mean_term_round": 6.96005
+  },
+  {
+   "threshold": 52.4375,
+   "accepted": 19437,
+   "accepted_of_candidates": 0.97185,
+   "accepted_of_all": 0.97185,
+   "errors": 4,
+   "ler": 0.00020579307506302414,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    58,
+    77,
+    77,
+    85,
+    19681
+   ],
+   "mean_term_round": 6.9594
+  },
+  {
+   "threshold": 53.625,
+   "accepted": 19434,
+   "accepted_of_candidates": 0.9717,
+   "accepted_of_all": 0.9717,
+   "errors": 4,
+   "ler": 0.00020582484305855717,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    78,
+    77,
+    85,
+    19679
+   ],
+   "mean_term_round": 6.95905
+  },
+  {
+   "threshold": 54.0,
+   "accepted": 19428,
+   "accepted_of_candidates": 0.9714,
+   "accepted_of_all": 0.9714,
+   "errors": 4,
+   "ler": 0.00020588840848260242,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    79,
+    77,
+    86,
+    19677
+   ],
+   "mean_term_round": 6.95885
+  },
+  {
+   "threshold": 54.1875,
+   "accepted": 19413,
+   "accepted_of_candidates": 0.97065,
+   "accepted_of_all": 0.97065,
+   "errors": 4,
+   "ler": 0.00020604749394735486,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    81,
+    80,
+    88,
+    19670
+   ],
+   "mean_term_round": 6.95815
+  },
+  {
+   "threshold": 54.375,
+   "accepted": 19409,
+   "accepted_of_candidates": 0.97045,
+   "accepted_of_all": 0.97045,
+   "errors": 4,
+   "ler": 0.00020608995826678345,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    81,
+    80,
+    89,
+    19669
+   ],
+   "mean_term_round": 6.9581
+  },
+  {
+   "threshold": 54.625,
+   "accepted": 19394,
+   "accepted_of_candidates": 0.9697,
+   "accepted_of_all": 0.9697,
+   "errors": 4,
+   "ler": 0.00020624935547076416,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    60,
+    84,
+    83,
+    90,
+    19661
+   ],
+   "mean_term_round": 6.9571
+  },
+  {
+   "threshold": 54.8125,
+   "accepted": 19379,
+   "accepted_of_candidates": 0.96895,
+   "accepted_of_all": 0.96895,
+   "errors": 4,
+   "ler": 0.00020640899943237526,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    63,
+    84,
+    87,
+    92,
+    19652
+   ],
+   "mean_term_round": 6.956
+  },
+  {
+   "threshold": 55.0625,
+   "accepted": 19363,
+   "accepted_of_candidates": 0.96815,
+   "accepted_of_all": 0.96815,
+   "errors": 4,
+   "ler": 0.00020657955895264163,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    64,
+    84,
+    91,
+    94,
+    19645
+   ],
+   "mean_term_round": 6.9553
+  },
+  {
+   "threshold": 55.25,
+   "accepted": 19345,
+   "accepted_of_candidates": 0.96725,
+   "accepted_of_all": 0.96725,
+   "errors": 4,
+   "ler": 0.00020677177565262342,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    64,
+    88,
+    92,
+    97,
+    19637
+   ],
+   "mean_term_round": 6.95445
+  },
+  {
+   "threshold": 55.4375,
+   "accepted": 19318,
+   "accepted_of_candidates": 0.9659,
+   "accepted_of_all": 0.9659,
+   "errors": 4,
+   "ler": 0.00020706077233668082,
+   "term_round_counts": [
+    0,
+    0,
+    23,
+    66,
+    93,
+    98,
+    101,
+    19619
+   ],
+   "mean_term_round": 6.95225
+  },
+  {
+   "threshold": 55.6875,
+   "accepted": 19297,
+   "accepted_of_candidates": 0.96485,
+   "accepted_of_all": 0.96485,
+   "errors": 4,
+   "ler": 0.00020728610664870188,
+   "term_round_counts": [
+    0,
+    0,
+    23,
+    69,
+    96,
+    100,
+    106,
+    19606
+   ],
+   "mean_term_round": 6.95075
+  },
+  {
+   "threshold": 55.875,
+   "accepted": 19268,
+   "accepted_of_candidates": 0.9634,
+   "accepted_of_all": 0.9634,
+   "errors": 4,
+   "ler": 0.00020759809009757111,
+   "term_round_counts": [
+    0,
+    0,
+    24,
+    72,
+    101,
+    105,
+    109,
+    19589
+   ],
+   "mean_term_round": 6.9485
+  },
+  {
+   "threshold": 56.125,
+   "accepted": 19225,
+   "accepted_of_candidates": 0.96125,
+   "accepted_of_all": 0.96125,
+   "errors": 4,
+   "ler": 0.0002080624187256177,
+   "term_round_counts": [
+    0,
+    0,
+    25,
+    75,
+    105,
+    113,
+    117,
+    19565
+   ],
+   "mean_term_round": 6.94585
+  },
+  {
+   "threshold": 56.3125,
+   "accepted": 19204,
+   "accepted_of_candidates": 0.9602,
+   "accepted_of_all": 0.9602,
+   "errors": 4,
+   "ler": 0.00020828993959591752,
+   "term_round_counts": [
+    0,
+    0,
+    25,
+    76,
+    109,
+    115,
+    119,
+    19556
+   ],
+   "mean_term_round": 6.94475
+  },
+  {
+   "threshold": 56.5,
+   "accepted": 19185,
+   "accepted_of_candidates": 0.95925,
+   "accepted_of_all": 0.95925,
+   "errors": 4,
+   "ler": 0.00020849622100599426,
+   "term_round_counts": [
+    0,
+    0,
+    27,
+    78,
+    110,
+    121,
+    119,
+    19545
+   ],
+   "mean_term_round": 6.9431
+  },
+  {
+   "threshold": 56.75,
+   "accepted": 19111,
+   "accepted_of_candidates": 0.95555,
+   "accepted_of_all": 0.95555,
+   "errors": 4,
+   "ler": 0.00020930354246245618,
+   "term_round_counts": [
+    0,
+    0,
+    28,
+    84,
+    124,
+    133,
+    128,
+    19503
+   ],
+   "mean_term_round": 6.9379
+  },
+  {
+   "threshold": 57.0,
+   "accepted": 19103,
+   "accepted_of_candidates": 0.95515,
+   "accepted_of_all": 0.95515,
+   "errors": 4,
+   "ler": 0.00020939119510024603,
+   "term_round_counts": [
+    0,
+    0,
+    29,
+    85,
+    126,
+    134,
+    130,
+    19496
+   ],
+   "mean_term_round": 6.93695
+  },
+  {
+   "threshold": 57.25,
+   "accepted": 19098,
+   "accepted_of_candidates": 0.9549,
+   "accepted_of_all": 0.9549,
+   "errors": 4,
+   "ler": 0.00020944601528955913,
+   "term_round_counts": [
+    0,
+    0,
+    30,
+    85,
+    127,
+    136,
+    130,
+    19492
+   ],
+   "mean_term_round": 6.93635
+  },
+  {
+   "threshold": 57.5625,
+   "accepted": 19094,
+   "accepted_of_candidates": 0.9547,
+   "accepted_of_all": 0.9547,
+   "errors": 4,
+   "ler": 0.00020948989211270555,
+   "term_round_counts": [
+    0,
+    0,
+    30,
+    87,
+    128,
+    137,
+    130,
+    19488
+   ],
+   "mean_term_round": 6.9357
+  },
+  {
+   "threshold": 58.375,
+   "accepted": 19088,
+   "accepted_of_candidates": 0.9544,
+   "accepted_of_all": 0.9544,
+   "errors": 4,
+   "ler": 0.00020955574182732607,
+   "term_round_counts": [
+    0,
+    0,
+    31,
+    88,
+    130,
+    137,
+    130,
+    19484
+   ],
+   "mean_term_round": 6.93495
+  },
+  {
+   "threshold": 59.625,
+   "accepted": 19083,
+   "accepted_of_candidates": 0.95415,
+   "accepted_of_all": 0.95415,
+   "errors": 4,
+   "ler": 0.00020961064822092962,
+   "term_round_counts": [
+    0,
+    0,
+    32,
+    89,
+    130,
+    137,
+    131,
+    19481
+   ],
+   "mean_term_round": 6.93445
+  },
+  {
+   "threshold": 59.875,
+   "accepted": 19080,
+   "accepted_of_candidates": 0.954,
+   "accepted_of_all": 0.954,
+   "errors": 4,
+   "ler": 0.00020964360587002095,
+   "term_round_counts": [
+    0,
+    0,
+    33,
+    90,
+    130,
+    137,
+    131,
+    19479
+   ],
+   "mean_term_round": 6.934
+  },
+  {
+   "threshold": 60.3125,
+   "accepted": 19074,
+   "accepted_of_candidates": 0.9537,
+   "accepted_of_all": 0.9537,
+   "errors": 4,
+   "ler": 0.0002097095522701059,
+   "term_round_counts": [
+    0,
+    0,
+    33,
+    90,
+    131,
+    139,
+    131,
+    19476
+   ],
+   "mean_term_round": 6.93365
+  },
+  {
+   "threshold": 60.5,
+   "accepted": 19067,
+   "accepted_of_candidates": 0.95335,
+   "accepted_of_all": 0.95335,
+   "errors": 4,
+   "ler": 0.0002097865421933183,
+   "term_round_counts": [
+    0,
+    0,
+    33,
+    90,
+    132,
+    141,
+    132,
+    19472
+   ],
+   "mean_term_round": 6.93325
+  },
+  {
+   "threshold": 60.75,
+   "accepted": 19052,
+   "accepted_of_candidates": 0.9526,
+   "accepted_of_all": 0.9526,
+   "errors": 4,
+   "ler": 0.0002099517111064455,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    90,
+    133,
+    142,
+    134,
+    19467
+   ],
+   "mean_term_round": 6.9326
+  },
+  {
+   "threshold": 61.0,
+   "accepted": 19039,
+   "accepted_of_candidates": 0.95195,
+   "accepted_of_all": 0.95195,
+   "errors": 4,
+   "ler": 0.00021009506801827828,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    92,
+    138,
+    142,
+    135,
+    19459
+   ],
+   "mean_term_round": 6.9314
+  },
+  {
+   "threshold": 61.1875,
+   "accepted": 19029,
+   "accepted_of_candidates": 0.95145,
+   "accepted_of_all": 0.95145,
+   "errors": 4,
+   "ler": 0.00021020547585264595,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    93,
+    139,
+    143,
+    138,
+    19453
+   ],
+   "mean_term_round": 6.9308
+  },
+  {
+   "threshold": 61.4375,
+   "accepted": 19011,
+   "accepted_of_candidates": 0.95055,
+   "accepted_of_all": 0.95055,
+   "errors": 4,
+   "ler": 0.00021040450265635686,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    93,
+    141,
+    145,
+    140,
+    19447
+   ],
+   "mean_term_round": 6.9302
+  },
+  {
+   "threshold": 61.6875,
+   "accepted": 18988,
+   "accepted_of_candidates": 0.9494,
+   "accepted_of_all": 0.9494,
+   "errors": 4,
+   "ler": 0.0002106593638087213,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    95,
+    145,
+    146,
+    144,
+    19436
+   ],
+   "mean_term_round": 6.9289
+  },
+  {
+   "threshold": 61.9375,
+   "accepted": 18958,
+   "accepted_of_candidates": 0.9479,
+   "accepted_of_all": 0.9479,
+   "errors": 4,
+   "ler": 0.00021099272075113408,
+   "term_round_counts": [
+    0,
+    1,
+    35,
+    99,
+    150,
+    148,
+    148,
+    19419
+   ],
+   "mean_term_round": 6.92645
+  },
+  {
+   "threshold": 62.125,
+   "accepted": 18940,
+   "accepted_of_candidates": 0.947,
+   "accepted_of_all": 0.947,
+   "errors": 4,
+   "ler": 0.00021119324181626187,
+   "term_round_counts": [
+    0,
+    1,
+    35,
+    100,
+    151,
+    153,
+    152,
+    19408
+   ],
+   "mean_term_round": 6.9254
+  },
+  {
+   "threshold": 62.3125,
+   "accepted": 18914,
+   "accepted_of_candidates": 0.9457,
+   "accepted_of_all": 0.9457,
+   "errors": 4,
+   "ler": 0.00021148355715343132,
+   "term_round_counts": [
+    0,
+    1,
+    36,
+    103,
+    152,
+    158,
+    156,
+    19394
+   ],
+   "mean_term_round": 6.9237
+  },
+  {
+   "threshold": 62.5625,
+   "accepted": 18875,
+   "accepted_of_candidates": 0.94375,
+   "accepted_of_all": 0.94375,
+   "errors": 4,
+   "ler": 0.0002119205298013245,
+   "term_round_counts": [
+    0,
+    1,
+    38,
+    107,
+    159,
+    166,
+    160,
+    19369
+   ],
+   "mean_term_round": 6.92035
+  },
+  {
+   "threshold": 62.75,
+   "accepted": 18860,
+   "accepted_of_candidates": 0.943,
+   "accepted_of_all": 0.943,
+   "errors": 4,
+   "ler": 0.00021208907741251324,
+   "term_round_counts": [
+    0,
+    1,
+    41,
+    108,
+    164,
+    168,
+    160,
+    19358
+   ],
+   "mean_term_round": 6.91845
+  },
+  {
+   "threshold": 63.0,
+   "accepted": 18814,
+   "accepted_of_candidates": 0.9407,
+   "accepted_of_all": 0.9407,
+   "errors": 4,
+   "ler": 0.00021260763261401084,
+   "term_round_counts": [
+    0,
+    1,
+    42,
+    116,
+    166,
+    177,
+    167,
+    19331
+   ],
+   "mean_term_round": 6.91505
+  },
+  {
+   "threshold": 63.1875,
+   "accepted": 18794,
+   "accepted_of_candidates": 0.9397,
+   "accepted_of_all": 0.9397,
+   "errors": 4,
+   "ler": 0.00021283388315419816,
+   "term_round_counts": [
+    0,
+    1,
+    45,
+    118,
+    167,
+    178,
+    171,
+    19320
+   ],
+   "mean_term_round": 6.91345
+  },
+  {
+   "threshold": 63.5,
+   "accepted": 18783,
+   "accepted_of_candidates": 0.93915,
+   "accepted_of_all": 0.93915,
+   "errors": 4,
+   "ler": 0.00021295852632699782,
+   "term_round_counts": [
+    0,
+    1,
+    48,
+    120,
+    169,
+    179,
+    172,
+    19311
+   ],
+   "mean_term_round": 6.91185
+  },
+  {
+   "threshold": 63.8125,
+   "accepted": 18779,
+   "accepted_of_candidates": 0.93895,
+   "accepted_of_all": 0.93895,
+   "errors": 4,
+   "ler": 0.0002130038873209436,
+   "term_round_counts": [
+    0,
+    1,
+    49,
+    123,
+    169,
+    179,
+    172,
+    19307
+   ],
+   "mean_term_round": 6.911
+  },
+  {
+   "threshold": 64.0625,
+   "accepted": 18774,
+   "accepted_of_candidates": 0.9387,
+   "accepted_of_all": 0.9387,
+   "errors": 4,
+   "ler": 0.0002130606157451795,
+   "term_round_counts": [
+    0,
+    1,
+    50,
+    124,
+    170,
+    179,
+    172,
+    19304
+   ],
+   "mean_term_round": 6.9104
+  },
+  {
+   "threshold": 64.375,
+   "accepted": 18767,
+   "accepted_of_candidates": 0.93835,
+   "accepted_of_all": 0.93835,
+   "errors": 4,
+   "ler": 0.00021314008632173495,
+   "term_round_counts": [
+    0,
+    1,
+    51,
+    126,
+    173,
+    179,
+    172,
+    19298
+   ],
+   "mean_term_round": 6.9093
+  },
+  {
+   "threshold": 64.875,
+   "accepted": 18762,
+   "accepted_of_candidates": 0.9381,
+   "accepted_of_all": 0.9381,
+   "errors": 4,
+   "ler": 0.00021319688732544505,
+   "term_round_counts": [
+    0,
+    1,
+    51,
+    127,
+    174,
+    180,
+    173,
+    19294
+   ],
+   "mean_term_round": 6.9088
+  },
+  {
+   "threshold": 65.5,
+   "accepted": 18758,
+   "accepted_of_candidates": 0.9379,
+   "accepted_of_all": 0.9379,
+   "errors": 4,
+   "ler": 0.00021324234993069622,
+   "term_round_counts": [
+    0,
+    1,
+    53,
+    128,
+    174,
+    180,
+    174,
+    19290
+   ],
+   "mean_term_round": 6.90805
+  },
+  {
+   "threshold": 66.25,
+   "accepted": 18755,
+   "accepted_of_candidates": 0.93775,
+   "accepted_of_all": 0.93775,
+   "errors": 4,
+   "ler": 0.00021327645961077046,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    129,
+    174,
+    181,
+    174,
+    19287
+   ],
+   "mean_term_round": 6.9075
+  },
+  {
+   "threshold": 66.4375,
+   "accepted": 18747,
+   "accepted_of_candidates": 0.93735,
+   "accepted_of_all": 0.93735,
+   "errors": 4,
+   "ler": 0.00021336747212887395,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    130,
+    174,
+    181,
+    176,
+    19284
+   ],
+   "mean_term_round": 6.9072
+  },
+  {
+   "threshold": 66.6875,
+   "accepted": 18740,
+   "accepted_of_candidates": 0.937,
+   "accepted_of_all": 0.937,
+   "errors": 4,
+   "ler": 0.00021344717182497332,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    130,
+    175,
+    181,
+    178,
+    19281
+   ],
+   "mean_term_round": 6.90695
+  },
+  {
+   "threshold": 67.25,
+   "accepted": 18729,
+   "accepted_of_candidates": 0.93645,
+   "accepted_of_all": 0.93645,
+   "errors": 4,
+   "ler": 0.00021357253457205403,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    131,
+    177,
+    181,
+    181,
+    19275
+   ],
+   "mean_term_round": 6.9063
+  },
+  {
+   "threshold": 67.5,
+   "accepted": 18718,
+   "accepted_of_candidates": 0.9359,
+   "accepted_of_all": 0.9359,
+   "errors": 4,
+   "ler": 0.00021369804466289135,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    131,
+    177,
+    183,
+    182,
+    19272
+   ],
+   "mean_term_round": 6.90605
+  },
+  {
+   "threshold": 67.6875,
+   "accepted": 18707,
+   "accepted_of_candidates": 0.93535,
+   "accepted_of_all": 0.93535,
+   "errors": 4,
+   "ler": 0.00021382370235740631,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    132,
+    177,
+    185,
+    184,
+    19267
+   ],
+   "mean_term_round": 6.90555
+  },
+  {
+   "threshold": 67.875,
+   "accepted": 18699,
+   "accepted_of_candidates": 0.93495,
+   "accepted_of_all": 0.93495,
+   "errors": 4,
+   "ler": 0.00021391518263008717,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    133,
+    178,
+    185,
+    186,
+    19263
+   ],
+   "mean_term_round": 6.9051
+  },
+  {
+   "threshold": 68.125,
+   "accepted": 18680,
+   "accepted_of_candidates": 0.934,
+   "accepted_of_all": 0.934,
+   "errors": 4,
+   "ler": 0.00021413276231263382,
+   "term_round_counts": [
+    0,
+    1,
+    55,
+    136,
+    181,
+    188,
+    186,
+    19253
+   ],
+   "mean_term_round": 6.9035
+  },
+  {
+   "threshold": 68.3125,
+   "accepted": 18663,
+   "accepted_of_candidates": 0.93315,
+   "accepted_of_all": 0.93315,
+   "errors": 4,
+   "ler": 0.00021432781439211274,
+   "term_round_counts": [
+    0,
+    1,
+    55,
+    138,
+    184,
+    189,
+    190,
+    19243
+   ],
+   "mean_term_round": 6.90235
+  },
+  {
+   "threshold": 68.5625,
+   "accepted": 18639,
+   "accepted_of_candidates": 0.93195,
+   "accepted_of_all": 0.93195,
+   "errors": 4,
+   "ler": 0.00021460378775685392,
+   "term_round_counts": [
+    0,
+    1,
+    57,
+    141,
+    187,
+    192,
+    195,
+    19227
+   ],
+   "mean_term_round": 6.90025
+  },
+  {
+   "threshold": 68.75,
+   "accepted": 18623,
+   "accepted_of_candidates": 0.93115,
+   "accepted_of_all": 0.93115,
+   "errors": 4,
+   "ler": 0.00021478816517209902,
+   "term_round_counts": [
+    0,
+    1,
+    57,
+    143,
+    189,
+    194,
+    196,
+    19220
+   ],
+   "mean_term_round": 6.8993
+  },
+  {
+   "threshold": 69.0,
+   "accepted": 18594,
+   "accepted_of_candidates": 0.9297,
+   "accepted_of_all": 0.9297,
+   "errors": 4,
+   "ler": 0.00021512315800795956,
+   "term_round_counts": [
+    0,
+    1,
+    58,
+    146,
+    192,
+    201,
+    201,
+    19201
+   ],
+   "mean_term_round": 6.89705
+  },
+  {
+   "threshold": 69.1875,
+   "accepted": 18577,
+   "accepted_of_candidates": 0.92885,
+   "accepted_of_all": 0.92885,
+   "errors": 4,
+   "ler": 0.00021532001937880175,
+   "term_round_counts": [
+    0,
+    1,
+    58,
+    147,
+    194,
+    204,
+    207,
+    19189
+   ],
+   "mean_term_round": 6.89595
+  },
+  {
+   "threshold": 69.375,
+   "accepted": 18548,
+   "accepted_of_candidates": 0.9274,
+   "accepted_of_all": 0.9274,
+   "errors": 4,
+   "ler": 0.00021565667457407807,
+   "term_round_counts": [
+    0,
+    1,
+    58,
+    149,
+    202,
+    208,
+    210,
+    19172
+   ],
+   "mean_term_round": 6.8938
+  },
+  {
+   "threshold": 69.625,
+   "accepted": 18525,
+   "accepted_of_candidates": 0.92625,
+   "accepted_of_all": 0.92625,
+   "errors": 4,
+   "ler": 0.00021592442645074225,
+   "term_round_counts": [
+    0,
+    1,
+    60,
+    152,
+    206,
+    214,
+    211,
+    19156
+   ],
+   "mean_term_round": 6.89145
+  },
+  {
+   "threshold": 69.8125,
+   "accepted": 18521,
+   "accepted_of_candidates": 0.92605,
+   "accepted_of_all": 0.92605,
+   "errors": 4,
+   "ler": 0.00021597105987797635,
+   "term_round_counts": [
+    0,
+    1,
+    61,
+    152,
+    206,
+    214,
+    211,
+    19155
+   ],
+   "mean_term_round": 6.8912
+  },
+  {
+   "threshold": 70.0625,
+   "accepted": 18515,
+   "accepted_of_candidates": 0.92575,
+   "accepted_of_all": 0.92575,
+   "errors": 4,
+   "ler": 0.00021604104779908182,
+   "term_round_counts": [
+    0,
+    1,
+    61,
+    153,
+    210,
+    214,
+    211,
+    19150
+   ],
+   "mean_term_round": 6.8904
+  },
+  {
+   "threshold": 70.5625,
+   "accepted": 18507,
+   "accepted_of_candidates": 0.92535,
+   "accepted_of_all": 0.92535,
+   "errors": 4,
+   "ler": 0.00021613443561895499,
+   "term_round_counts": [
+    0,
+    1,
+    63,
+    156,
+    211,
+    213,
+    211,
+    19145
+   ],
+   "mean_term_round": 6.88925
+  },
+  {
+   "threshold": 71.4375,
+   "accepted": 18502,
+   "accepted_of_candidates": 0.9251,
+   "accepted_of_all": 0.9251,
+   "errors": 4,
+   "ler": 0.00021619284401686305,
+   "term_round_counts": [
+    0,
+    1,
+    66,
+    156,
+    212,
+    213,
+    212,
+    19140
+   ],
+   "mean_term_round": 6.8883
+  },
+  {
+   "threshold": 72.25,
+   "accepted": 18497,
+   "accepted_of_candidates": 0.92485,
+   "accepted_of_all": 0.92485,
+   "errors": 4,
+   "ler": 0.00021625128399199871,
+   "term_round_counts": [
+    0,
+    1,
+    67,
+    156,
+    214,
+    213,
+    212,
+    19137
+   ],
+   "mean_term_round": 6.88775
+  },
+  {
+   "threshold": 72.5625,
+   "accepted": 18493,
+   "accepted_of_candidates": 0.92465,
+   "accepted_of_all": 0.92465,
+   "errors": 4,
+   "ler": 0.00021629805872492295,
+   "term_round_counts": [
+    0,
+    1,
+    68,
+    156,
+    214,
+    214,
+    214,
+    19133
+   ],
+   "mean_term_round": 6.8873
+  },
+  {
+   "threshold": 72.8125,
+   "accepted": 18489,
+   "accepted_of_candidates": 0.92445,
+   "accepted_of_all": 0.92445,
+   "errors": 4,
+   "ler": 0.0002163448536967927,
+   "term_round_counts": [
+    0,
+    1,
+    68,
+    157,
+    215,
+    214,
+    216,
+    19129
+   ],
+   "mean_term_round": 6.88685
+  },
+  {
+   "threshold": 73.0,
+   "accepted": 18483,
+   "accepted_of_candidates": 0.92415,
+   "accepted_of_all": 0.92415,
+   "errors": 4,
+   "ler": 0.00021641508413136395,
+   "term_round_counts": [
+    0,
+    1,
+    68,
+    158,
+    215,
+    216,
+    217,
+    19125
+   ],
+   "mean_term_round": 6.8864
+  },
+  {
+   "threshold": 73.25,
+   "accepted": 18476,
+   "accepted_of_candidates": 0.9238,
+   "accepted_of_all": 0.9238,
+   "errors": 4,
+   "ler": 0.00021649707728945658,
+   "term_round_counts": [
+    0,
+    1,
+    69,
+    159,
+    215,
+    216,
+    219,
+    19121
+   ],
+   "mean_term_round": 6.88585
+  },
+  {
+   "threshold": 73.5625,
+   "accepted": 18471,
+   "accepted_of_candidates": 0.92355,
+   "accepted_of_all": 0.92355,
+   "errors": 4,
+   "ler": 0.0002165556818797033,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    159,
+    216,
+    216,
+    219,
+    19119
+   ],
+   "mean_term_round": 6.88545
+  },
+  {
+   "threshold": 73.75,
+   "accepted": 18463,
+   "accepted_of_candidates": 0.92315,
+   "accepted_of_all": 0.92315,
+   "errors": 4,
+   "ler": 0.00021664951524670963,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    159,
+    217,
+    219,
+    221,
+    19113
+   ],
+   "mean_term_round": 6.8849
+  },
+  {
+   "threshold": 74.0,
+   "accepted": 18451,
+   "accepted_of_candidates": 0.92255,
+   "accepted_of_all": 0.92255,
+   "errors": 4,
+   "ler": 0.00021679041786353044,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    159,
+    218,
+    220,
+    224,
+    19108
+   ],
+   "mean_term_round": 6.8845
+  },
+  {
+   "threshold": 74.25,
+   "accepted": 18440,
+   "accepted_of_candidates": 0.922,
+   "accepted_of_all": 0.922,
+   "errors": 4,
+   "ler": 0.00021691973969631235,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    161,
+    218,
+    223,
+    226,
+    19101
+   ],
+   "mean_term_round": 6.8837
+  },
+  {
+   "threshold": 74.5,
+   "accepted": 18416,
+   "accepted_of_candidates": 0.9208,
+   "accepted_of_all": 0.9208,
+   "errors": 4,
+   "ler": 0.00021720243266724586,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    162,
+    221,
+    225,
+    235,
+    19086
+   ],
+   "mean_term_round": 6.8824
+  },
+  {
+   "threshold": 74.6875,
+   "accepted": 18397,
+   "accepted_of_candidates": 0.91985,
+   "accepted_of_all": 0.91985,
+   "errors": 4,
+   "ler": 0.00021742675436212425,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    163,
+    223,
+    228,
+    236,
+    19079
+   ],
+   "mean_term_round": 6.88155
+  },
+  {
+   "threshold": 74.875,
+   "accepted": 18381,
+   "accepted_of_candidates": 0.91905,
+   "accepted_of_all": 0.91905,
+   "errors": 4,
+   "ler": 0.00021761601653881726,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    164,
+    228,
+    229,
+    238,
+    19070
+   ],
+   "mean_term_round": 6.8804
+  },
+  {
+   "threshold": 75.125,
+   "accepted": 18356,
+   "accepted_of_candidates": 0.9178,
+   "accepted_of_all": 0.9178,
+   "errors": 4,
+   "ler": 0.00021791239921551536,
+   "term_round_counts": [
+    0,
+    1,
+    71,
+    166,
+    232,
+    232,
+    240,
+    19058
+   ],
+   "mean_term_round": 6.87875
+  },
+  {
+   "threshold": 75.3125,
+   "accepted": 18338,
+   "accepted_of_candidates": 0.9169,
+   "accepted_of_all": 0.9169,
+   "errors": 4,
+   "ler": 0.0002181262951248773,
+   "term_round_counts": [
+    0,
+    1,
+    71,
+    168,
+    236,
+    234,
+    242,
+    19048
+   ],
+   "mean_term_round": 6.87745
+  },
+  {
+   "threshold": 75.625,
+   "accepted": 18319,
+   "accepted_of_candidates": 0.91595,
+   "accepted_of_all": 0.91595,
+   "errors": 4,
+   "ler": 0.00021835253015994323,
+   "term_round_counts": [
+    0,
+    1,
+    73,
+    170,
+    238,
+    238,
+    244,
+    19036
+   ],
+   "mean_term_round": 6.87575
+  },
+  {
+   "threshold": 75.8125,
+   "accepted": 18303,
+   "accepted_of_candidates": 0.91515,
+   "accepted_of_all": 0.91515,
+   "errors": 4,
+   "ler": 0.00021854340818445065,
+   "term_round_counts": [
+    0,
+    1,
+    74,
+    170,
+    241,
+    240,
+    249,
+    19025
+   ],
+   "mean_term_round": 6.8746
+  },
+  {
+   "threshold": 76.0,
+   "accepted": 18299,
+   "accepted_of_candidates": 0.91495,
+   "accepted_of_all": 0.91495,
+   "errors": 4,
+   "ler": 0.00021859117984589322,
+   "term_round_counts": [
+    0,
+    1,
+    74,
+    170,
+    242,
+    240,
+    249,
+    19024
+   ],
+   "mean_term_round": 6.87445
+  },
+  {
+   "threshold": 76.375,
+   "accepted": 18292,
+   "accepted_of_candidates": 0.9146,
+   "accepted_of_all": 0.9146,
+   "errors": 4,
+   "ler": 0.00021867483052700635,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    172,
+    243,
+    240,
+    250,
+    19019
+   ],
+   "mean_term_round": 6.8736
+  },
+  {
+   "threshold": 76.625,
+   "accepted": 18289,
+   "accepted_of_candidates": 0.91445,
+   "accepted_of_all": 0.91445,
+   "errors": 4,
+   "ler": 0.00021871070042101809,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    172,
+    243,
+    242,
+    250,
+    19017
+   ],
+   "mean_term_round": 6.8734
+  },
+  {
+   "threshold": 77.3125,
+   "accepted": 18285,
+   "accepted_of_candidates": 0.91425,
+   "accepted_of_all": 0.91425,
+   "errors": 4,
+   "ler": 0.00021875854525567405,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    173,
+    245,
+    242,
+    251,
+    19013
+   ],
+   "mean_term_round": 6.87285
+  },
+  {
+   "threshold": 77.875,
+   "accepted": 18282,
+   "accepted_of_candidates": 0.9141,
+   "accepted_of_all": 0.9141,
+   "errors": 4,
+   "ler": 0.0002187944426211574,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    173,
+    247,
+    242,
+    251,
+    19011
+   ],
+   "mean_term_round": 6.87255
+  },
+  {
+   "threshold": 78.4375,
+   "accepted": 18278,
+   "accepted_of_candidates": 0.9139,
+   "accepted_of_all": 0.9139,
+   "errors": 4,
+   "ler": 0.000218842324105482,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    173,
+    248,
+    243,
+    251,
+    19009
+   ],
+   "mean_term_round": 6.8723
+  },
+  {
+   "threshold": 78.75,
+   "accepted": 18274,
+   "accepted_of_candidates": 0.9137,
+   "accepted_of_all": 0.9137,
+   "errors": 4,
+   "ler": 0.0002188902265513845,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    173,
+    248,
+    243,
+    251,
+    19006
+   ],
+   "mean_term_round": 6.8715
+  },
+  {
+   "threshold": 79.1875,
+   "accepted": 18271,
+   "accepted_of_candidates": 0.91355,
+   "accepted_of_all": 0.91355,
+   "errors": 4,
+   "ler": 0.00021892616715012863,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    173,
+    248,
+    244,
+    251,
+    19005
+   ],
+   "mean_term_round": 6.8714
+  },
+  {
+   "threshold": 79.6875,
+   "accepted": 18264,
+   "accepted_of_candidates": 0.9132,
+   "accepted_of_all": 0.9132,
+   "errors": 4,
+   "ler": 0.0002190100744634253,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    174,
+    248,
+    246,
+    253,
+    19000
+   ],
+   "mean_term_round": 6.8709
+  },
+  {
+   "threshold": 80.0,
+   "accepted": 18257,
+   "accepted_of_candidates": 0.91285,
+   "accepted_of_all": 0.91285,
+   "errors": 4,
+   "ler": 0.0002190940461192967,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    174,
+    248,
+    247,
+    257,
+    18995
+   ],
+   "mean_term_round": 6.8706
+  },
+  {
+   "threshold": 80.3125,
+   "accepted": 18250,
+   "accepted_of_candidates": 0.9125,
+   "accepted_of_all": 0.9125,
+   "errors": 4,
+   "ler": 0.00021917808219178083,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    175,
+    249,
+    247,
+    258,
+    18991
+   ],
+   "mean_term_round": 6.86995
+  },
+  {
+   "threshold": 80.5,
+   "accepted": 18244,
+   "accepted_of_candidates": 0.9122,
+   "accepted_of_all": 0.9122,
+   "errors": 4,
+   "ler": 0.00021925016443762334,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    176,
+    249,
+    249,
+    259,
+    18987
+   ],
+   "mean_term_round": 6.8695
+  },
+  {
+   "threshold": 80.6875,
+   "accepted": 18233,
+   "accepted_of_candidates": 0.91165,
+   "accepted_of_all": 0.91165,
+   "errors": 4,
+   "ler": 0.00021938243843580321,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    176,
+    250,
+    250,
+    262,
+    18982
+   ],
+   "mean_term_round": 6.8691
+  },
+  {
+   "threshold": 80.9375,
+   "accepted": 18219,
+   "accepted_of_candidates": 0.91095,
+   "accepted_of_all": 0.91095,
+   "errors": 3,
+   "ler": 0.00016466326362588507,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    177,
+    252,
+    252,
+    267,
+    18972
+   ],
+   "mean_term_round": 6.86815
+  },
+  {
+   "threshold": 81.1875,
+   "accepted": 18208,
+   "accepted_of_candidates": 0.9104,
+   "accepted_of_all": 0.9104,
+   "errors": 3,
+   "ler": 0.0001647627416520211,
+   "term_round_counts": [
+    0,
+    2,
+    79,
+    178,
+    252,
+    254,
+    269,
+    18966
+   ],
+   "mean_term_round": 6.8674
+  },
+  {
+   "threshold": 81.5,
+   "accepted": 18195,
+   "accepted_of_candidates": 0.90975,
+   "accepted_of_all": 0.90975,
+   "errors": 3,
+   "ler": 0.00016488046166529267,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    178,
+    253,
+    258,
+    272,
+    18957
+   ],
+   "mean_term_round": 6.86645
+  },
+  {
+   "threshold": 81.75,
+   "accepted": 18189,
+   "accepted_of_candidates": 0.90945,
+   "accepted_of_all": 0.90945,
+   "errors": 3,
+   "ler": 0.00016493485073396007,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    178,
+    254,
+    259,
+    275,
+    18952
+   ],
+   "mean_term_round": 6.86605
+  },
+  {
+   "threshold": 82.0,
+   "accepted": 18183,
+   "accepted_of_candidates": 0.90915,
+   "accepted_of_all": 0.90915,
+   "errors": 3,
+   "ler": 0.00016498927569707968,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    180,
+    254,
+    260,
+    275,
+    18949
+   ],
+   "mean_term_round": 6.86555
+  },
+  {
+   "threshold": 82.4375,
+   "accepted": 18170,
+   "accepted_of_candidates": 0.9085,
+   "accepted_of_all": 0.9085,
+   "errors": 3,
+   "ler": 0.0001651073197578426,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    181,
+    256,
+    263,
+    275,
+    18943
+   ],
+   "mean_term_round": 6.86475
+  },
+  {
+   "threshold": 82.75,
+   "accepted": 18163,
+   "accepted_of_candidates": 0.90815,
+   "accepted_of_all": 0.90815,
+   "errors": 3,
+   "ler": 0.00016517095193525297,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    181,
+    257,
+    264,
+    276,
+    18940
+   ],
+   "mean_term_round": 6.86445
+  },
+  {
+   "threshold": 84.0625,
+   "accepted": 18158,
+   "accepted_of_candidates": 0.9079,
+   "accepted_of_all": 0.9079,
+   "errors": 3,
+   "ler": 0.00016521643352792158,
+   "term_round_counts": [
+    0,
+    2,
+    81,
+    182,
+    257,
+    265,
+    277,
+    18936
+   ],
+   "mean_term_round": 6.86385
+  },
+  {
+   "threshold": 84.4375,
+   "accepted": 18155,
+   "accepted_of_candidates": 0.90775,
+   "accepted_of_all": 0.90775,
+   "errors": 3,
+   "ler": 0.00016524373450839988,
+   "term_round_counts": [
+    0,
+    2,
+    81,
+    184,
+    257,
+    265,
+    277,
+    18934
+   ],
+   "mean_term_round": 6.86345
+  },
+  {
+   "threshold": 84.75,
+   "accepted": 18150,
+   "accepted_of_candidates": 0.9075,
+   "accepted_of_all": 0.9075,
+   "errors": 3,
+   "ler": 0.00016528925619834712,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    185,
+    259,
+    266,
+    277,
+    18929
+   ],
+   "mean_term_round": 6.8626
+  },
+  {
+   "threshold": 85.3125,
+   "accepted": 18147,
+   "accepted_of_candidates": 0.90735,
+   "accepted_of_all": 0.90735,
+   "errors": 3,
+   "ler": 0.00016531658125309968,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    185,
+    260,
+    266,
+    277,
+    18928
+   ],
+   "mean_term_round": 6.86245
+  },
+  {
+   "threshold": 86.1875,
+   "accepted": 18143,
+   "accepted_of_candidates": 0.90715,
+   "accepted_of_all": 0.90715,
+   "errors": 3,
+   "ler": 0.00016535302871630933,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    185,
+    261,
+    267,
+    276,
+    18927
+   ],
+   "mean_term_round": 6.86225
+  },
+  {
+   "threshold": 86.4375,
+   "accepted": 18134,
+   "accepted_of_candidates": 0.9067,
+   "accepted_of_all": 0.9067,
+   "errors": 3,
+   "ler": 0.00016543509429800375,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    186,
+    263,
+    267,
+    278,
+    18922
+   ],
+   "mean_term_round": 6.86165
+  },
+  {
+   "threshold": 86.625,
+   "accepted": 18128,
+   "accepted_of_candidates": 0.9064,
+   "accepted_of_all": 0.9064,
+   "errors": 3,
+   "ler": 0.00016548984995586939,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    186,
+    263,
+    267,
+    278,
+    18922
+   ],
+   "mean_term_round": 6.86165
+  },
+  {
+   "threshold": 86.9375,
+   "accepted": 18123,
+   "accepted_of_candidates": 0.90615,
+   "accepted_of_all": 0.90615,
+   "errors": 3,
+   "ler": 0.00016553550736633007,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    186,
+    263,
+    267,
+    279,
+    18921
+   ],
+   "mean_term_round": 6.8616
+  },
+  {
+   "threshold": 87.125,
+   "accepted": 18119,
+   "accepted_of_candidates": 0.90595,
+   "accepted_of_all": 0.90595,
+   "errors": 3,
+   "ler": 0.00016557205143771732,
+   "term_round_counts": [
+    0,
+    2,
+    83,
+    187,
+    264,
+    267,
+    279,
+    18918
+   ],
+   "mean_term_round": 6.861
+  },
+  {
+   "threshold": 87.3125,
+   "accepted": 18114,
+   "accepted_of_candidates": 0.9057,
+   "accepted_of_all": 0.9057,
+   "errors": 3,
+   "ler": 0.00016561775422325274,
+   "term_round_counts": [
+    0,
+    2,
+    84,
+    187,
+    265,
+    269,
+    279,
+    18914
+   ],
+   "mean_term_round": 6.8604
+  },
+  {
+   "threshold": 87.625,
+   "accepted": 18103,
+   "accepted_of_candidates": 0.90515,
+   "accepted_of_all": 0.90515,
+   "errors": 3,
+   "ler": 0.00016571838921725681,
+   "term_round_counts": [
+    0,
+    2,
+    84,
+    187,
+    265,
+    272,
+    281,
+    18909
+   ],
+   "mean_term_round": 6.86
+  },
+  {
+   "threshold": 87.8125,
+   "accepted": 18085,
+   "accepted_of_candidates": 0.90425,
+   "accepted_of_all": 0.90425,
+   "errors": 3,
+   "ler": 0.00016588332872546308,
+   "term_round_counts": [
+    0,
+    2,
+    85,
+    189,
+    267,
+    275,
+    282,
+    18900
+   ],
+   "mean_term_round": 6.8587
+  },
+  {
+   "threshold": 88.0625,
+   "accepted": 18073,
+   "accepted_of_candidates": 0.90365,
+   "accepted_of_all": 0.90365,
+   "errors": 3,
+   "ler": 0.00016599347092347702,
+   "term_round_counts": [
+    0,
+    2,
+    85,
+    191,
+    271,
+    276,
+    285,
+    18890
+   ],
+   "mean_term_round": 6.85745
+  },
+  {
+   "threshold": 88.375,
+   "accepted": 18062,
+   "accepted_of_candidates": 0.9031,
+   "accepted_of_all": 0.9031,
+   "errors": 3,
+   "ler": 0.00016609456317129886,
+   "term_round_counts": [
+    0,
+    2,
+    85,
+    193,
+    271,
+    277,
+    288,
+    18884
+   ],
+   "mean_term_round": 6.8568
+  },
+  {
+   "threshold": 88.6875,
+   "accepted": 18055,
+   "accepted_of_candidates": 0.90275,
+   "accepted_of_all": 0.90275,
+   "errors": 3,
+   "ler": 0.00016615895873719192,
+   "term_round_counts": [
+    0,
+    2,
+    87,
+    194,
+    271,
+    278,
+    289,
+    18879
+   ],
+   "mean_term_round": 6.85595
+  },
+  {
+   "threshold": 89.125,
+   "accepted": 18050,
+   "accepted_of_candidates": 0.9025,
+   "accepted_of_all": 0.9025,
+   "errors": 3,
+   "ler": 0.0001662049861495845,
+   "term_round_counts": [
+    0,
+    2,
+    87,
+    194,
+    271,
+    279,
+    291,
+    18876
+   ],
+   "mean_term_round": 6.85575
+  },
+  {
+   "threshold": 90.0625,
+   "accepted": 18046,
+   "accepted_of_candidates": 0.9023,
+   "accepted_of_all": 0.9023,
+   "errors": 3,
+   "ler": 0.0001662418264435332,
+   "term_round_counts": [
+    0,
+    2,
+    88,
+    195,
+    271,
+    280,
+    292,
+    18872
+   ],
+   "mean_term_round": 6.85515
+  },
+  {
+   "threshold": 90.5625,
+   "accepted": 18041,
+   "accepted_of_candidates": 0.90205,
+   "accepted_of_all": 0.90205,
+   "errors": 3,
+   "ler": 0.00016628789978382572,
+   "term_round_counts": [
+    0,
+    2,
+    89,
+    197,
+    271,
+    279,
+    292,
+    18870
+   ],
+   "mean_term_round": 6.8546
+  },
+  {
+   "threshold": 91.3125,
+   "accepted": 18038,
+   "accepted_of_candidates": 0.9019,
+   "accepted_of_all": 0.9019,
+   "errors": 3,
+   "ler": 0.00016631555604834238,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    197,
+    271,
+    279,
+    292,
+    18868
+   ],
+   "mean_term_round": 6.8541
+  },
+  {
+   "threshold": 91.75,
+   "accepted": 18033,
+   "accepted_of_candidates": 0.90165,
+   "accepted_of_all": 0.90165,
+   "errors": 3,
+   "ler": 0.00016636167027116953,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    272,
+    279,
+    293,
+    18865
+   ],
+   "mean_term_round": 6.8537
+  },
+  {
+   "threshold": 92.25,
+   "accepted": 18029,
+   "accepted_of_candidates": 0.90145,
+   "accepted_of_all": 0.90145,
+   "errors": 3,
+   "ler": 0.0001663985800654501,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    272,
+    280,
+    294,
+    18863
+   ],
+   "mean_term_round": 6.85355
+  },
+  {
+   "threshold": 92.8125,
+   "accepted": 18025,
+   "accepted_of_candidates": 0.90125,
+   "accepted_of_all": 0.90125,
+   "errors": 3,
+   "ler": 0.00016643550624133148,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    273,
+    282,
+    294,
+    18860
+   ],
+   "mean_term_round": 6.8532
+  },
+  {
+   "threshold": 93.25,
+   "accepted": 18018,
+   "accepted_of_candidates": 0.9009,
+   "accepted_of_all": 0.9009,
+   "errors": 3,
+   "ler": 0.0001665001665001665,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    273,
+    282,
+    296,
+    18858
+   ],
+   "mean_term_round": 6.8531
+  },
+  {
+   "threshold": 93.5,
+   "accepted": 18011,
+   "accepted_of_candidates": 0.90055,
+   "accepted_of_all": 0.90055,
+   "errors": 3,
+   "ler": 0.00016656487701959913,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    274,
+    284,
+    297,
+    18854
+   ],
+   "mean_term_round": 6.8527
+  },
+  {
+   "threshold": 93.8125,
+   "accepted": 18007,
+   "accepted_of_candidates": 0.90035,
+   "accepted_of_all": 0.90035,
+   "errors": 3,
+   "ler": 0.00016660187704781474,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    274,
+    284,
+    297,
+    18854
+   ],
+   "mean_term_round": 6.8527
+  },
+  {
+   "threshold": 94.0,
+   "accepted": 18004,
+   "accepted_of_candidates": 0.9002,
+   "accepted_of_all": 0.9002,
+   "errors": 3,
+   "ler": 0.00016662963785825372,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    274,
+    285,
+    298,
+    18852
+   ],
+   "mean_term_round": 6.85255
+  },
+  {
+   "threshold": 94.1875,
+   "accepted": 17998,
+   "accepted_of_candidates": 0.8999,
+   "accepted_of_all": 0.8999,
+   "errors": 3,
+   "ler": 0.000166685187243027,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    199,
+    275,
+    287,
+    298,
+    18848
+   ],
+   "mean_term_round": 6.852
+  },
+  {
+   "threshold": 94.5625,
+   "accepted": 17987,
+   "accepted_of_candidates": 0.89935,
+   "accepted_of_all": 0.89935,
+   "errors": 3,
+   "ler": 0.00016678712403402456,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    199,
+    277,
+    290,
+    300,
+    18841
+   ],
+   "mean_term_round": 6.8513
+  },
+  {
+   "threshold": 94.75,
+   "accepted": 17982,
+   "accepted_of_candidates": 0.8991,
+   "accepted_of_all": 0.8991,
+   "errors": 3,
+   "ler": 0.0001668335001668335,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    200,
+    278,
+    291,
+    300,
+    18838
+   ],
+   "mean_term_round": 6.85085
+  },
+  {
+   "threshold": 95.0625,
+   "accepted": 17976,
+   "accepted_of_candidates": 0.8988,
+   "accepted_of_all": 0.8988,
+   "errors": 3,
+   "ler": 0.00016688918558077436,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    201,
+    278,
+    292,
+    302,
+    18834
+   ],
+   "mean_term_round": 6.85045
+  },
+  {
+   "threshold": 95.5,
+   "accepted": 17972,
+   "accepted_of_candidates": 0.8986,
+   "accepted_of_all": 0.8986,
+   "errors": 3,
+   "ler": 0.00016692632984642778,
+   "term_round_counts": [
+    0,
+    2,
+    92,
+    202,
+    279,
+    293,
+    302,
+    18830
+   ],
+   "mean_term_round": 6.84975
+  },
+  {
+   "threshold": 96.0625,
+   "accepted": 17968,
+   "accepted_of_candidates": 0.8984,
+   "accepted_of_all": 0.8984,
+   "errors": 3,
+   "ler": 0.00016696349065004453,
+   "term_round_counts": [
+    0,
+    2,
+    93,
+    203,
+    279,
+    293,
+    302,
+    18828
+   ],
+   "mean_term_round": 6.8493
+  },
+  {
+   "threshold": 96.9375,
+   "accepted": 17964,
+   "accepted_of_candidates": 0.8982,
+   "accepted_of_all": 0.8982,
+   "errors": 3,
+   "ler": 0.00016700066800267202,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    204,
+    279,
+    293,
+    303,
+    18825
+   ],
+   "mean_term_round": 6.8488
+  },
+  {
+   "threshold": 97.9375,
+   "accepted": 17960,
+   "accepted_of_candidates": 0.898,
+   "accepted_of_all": 0.898,
+   "errors": 3,
+   "ler": 0.00016703786191536748,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    206,
+    279,
+    293,
+    304,
+    18822
+   ],
+   "mean_term_round": 6.84835
+  },
+  {
+   "threshold": 98.8125,
+   "accepted": 17956,
+   "accepted_of_candidates": 0.8978,
+   "accepted_of_all": 0.8978,
+   "errors": 2,
+   "ler": 0.00011138338159946537,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    207,
+    279,
+    295,
+    304,
+    18819
+   ],
+   "mean_term_round": 6.84795
+  },
+  {
+   "threshold": 99.0,
+   "accepted": 17951,
+   "accepted_of_candidates": 0.89755,
+   "accepted_of_all": 0.89755,
+   "errors": 2,
+   "ler": 0.00011141440588268063,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    207,
+    279,
+    296,
+    307,
+    18815
+   ],
+   "mean_term_round": 6.8477
+  },
+  {
+   "threshold": 99.25,
+   "accepted": 17946,
+   "accepted_of_candidates": 0.8973,
+   "accepted_of_all": 0.8973,
+   "errors": 2,
+   "ler": 0.00011144544745347152,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    296,
+    307,
+    18813
+   ],
+   "mean_term_round": 6.8473
+  },
+  {
+   "threshold": 99.625,
+   "accepted": 17942,
+   "accepted_of_candidates": 0.8971,
+   "accepted_of_all": 0.8971,
+   "errors": 2,
+   "ler": 0.00011147029316687103,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    297,
+    307,
+    18812
+   ],
+   "mean_term_round": 6.8472
+  },
+  {
+   "threshold": 99.9375,
+   "accepted": 17938,
+   "accepted_of_candidates": 0.8969,
+   "accepted_of_all": 0.8969,
+   "errors": 2,
+   "ler": 0.0001114951499609767,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    298,
+    307,
+    18811
+   ],
+   "mean_term_round": 6.8471
+  },
+  {
+   "threshold": 100.25,
+   "accepted": 17931,
+   "accepted_of_candidates": 0.89655,
+   "accepted_of_all": 0.89655,
+   "errors": 2,
+   "ler": 0.00011153867603591545,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    300,
+    309,
+    18807
+   ],
+   "mean_term_round": 6.8468
+  },
+  {
+   "threshold": 100.5625,
+   "accepted": 17926,
+   "accepted_of_candidates": 0.8963,
+   "accepted_of_all": 0.8963,
+   "errors": 2,
+   "ler": 0.00011156978690170702,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    208,
+    280,
+    301,
+    309,
+    18805
+   ],
+   "mean_term_round": 6.8465
+  },
+  {
+   "threshold": 100.875,
+   "accepted": 17920,
+   "accepted_of_candidates": 0.896,
+   "accepted_of_all": 0.896,
+   "errors": 2,
+   "ler": 0.00011160714285714285,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    209,
+    281,
+    301,
+    309,
+    18803
+   ],
+   "mean_term_round": 6.84615
+  },
+  {
+   "threshold": 101.0625,
+   "accepted": 17914,
+   "accepted_of_candidates": 0.8957,
+   "accepted_of_all": 0.8957,
+   "errors": 2,
+   "ler": 0.00011164452383610584,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    209,
+    282,
+    304,
+    311,
+    18796
+   ],
+   "mean_term_round": 6.84535
+  },
+  {
+   "threshold": 101.25,
+   "accepted": 17910,
+   "accepted_of_candidates": 0.8955,
+   "accepted_of_all": 0.8955,
+   "errors": 2,
+   "ler": 0.00011166945840312674,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    209,
+    282,
+    305,
+    311,
+    18795
+   ],
+   "mean_term_round": 6.84525
+  },
+  {
+   "threshold": 102.375,
+   "accepted": 17905,
+   "accepted_of_candidates": 0.89525,
+   "accepted_of_all": 0.89525,
+   "errors": 2,
+   "ler": 0.0001117006422786931,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    210,
+    285,
+    306,
+    311,
+    18790
+   ],
+   "mean_term_round": 6.8445
+  },
+  {
+   "threshold": 103.25,
+   "accepted": 17902,
+   "accepted_of_candidates": 0.8951,
+   "accepted_of_all": 0.8951,
+   "errors": 2,
+   "ler": 0.00011171936096525528,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    210,
+    286,
+    307,
+    312,
+    18787
+   ],
+   "mean_term_round": 6.8442
+  },
+  {
+   "threshold": 104.0,
+   "accepted": 17896,
+   "accepted_of_candidates": 0.8948,
+   "accepted_of_all": 0.8948,
+   "errors": 2,
+   "ler": 0.00011175681716584712,
+   "term_round_counts": [
+    0,
+    2,
+    97,
+    212,
+    286,
+    308,
+    312,
+    18783
+   ],
+   "mean_term_round": 6.84345
+  },
+  {
+   "threshold": 104.875,
+   "accepted": 17893,
+   "accepted_of_candidates": 0.89465,
+   "accepted_of_all": 0.89465,
+   "errors": 2,
+   "ler": 0.00011177555468619013,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    212,
+    286,
+    308,
+    312,
+    18782
+   ],
+   "mean_term_round": 6.8432
+  },
+  {
+   "threshold": 105.625,
+   "accepted": 17889,
+   "accepted_of_candidates": 0.89445,
+   "accepted_of_all": 0.89445,
+   "errors": 2,
+   "ler": 0.00011180054782268433,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    213,
+    287,
+    308,
+    312,
+    18780
+   ],
+   "mean_term_round": 6.84285
+  },
+  {
+   "threshold": 106.4375,
+   "accepted": 17885,
+   "accepted_of_candidates": 0.89425,
+   "accepted_of_all": 0.89425,
+   "errors": 2,
+   "ler": 0.00011182555213866368,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    213,
+    287,
+    309,
+    313,
+    18778
+   ],
+   "mean_term_round": 6.8427
+  },
+  {
+   "threshold": 106.875,
+   "accepted": 17881,
+   "accepted_of_candidates": 0.89405,
+   "accepted_of_all": 0.89405,
+   "errors": 2,
+   "ler": 0.00011185056764163078,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    213,
+    288,
+    309,
+    313,
+    18777
+   ],
+   "mean_term_round": 6.84255
+  },
+  {
+   "threshold": 107.125,
+   "accepted": 17877,
+   "accepted_of_candidates": 0.89385,
+   "accepted_of_all": 0.89385,
+   "errors": 2,
+   "ler": 0.00011187559433909493,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    214,
+    288,
+    309,
+    314,
+    18775
+   ],
+   "mean_term_round": 6.8423
+  },
+  {
+   "threshold": 107.4375,
+   "accepted": 17872,
+   "accepted_of_candidates": 0.8936,
+   "accepted_of_all": 0.8936,
+   "errors": 2,
+   "ler": 0.00011190689346463742,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    216,
+    289,
+    309,
+    314,
+    18772
+   ],
+   "mean_term_round": 6.84175
+  },
+  {
+   "threshold": 108.4375,
+   "accepted": 17868,
+   "accepted_of_candidates": 0.8934,
+   "accepted_of_all": 0.8934,
+   "errors": 2,
+   "ler": 0.00011193194537721066,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    217,
+    289,
+    311,
+    314,
+    18769
+   ],
+   "mean_term_round": 6.84135
+  },
+  {
+   "threshold": 108.9375,
+   "accepted": 17863,
+   "accepted_of_candidates": 0.89315,
+   "accepted_of_all": 0.89315,
+   "errors": 2,
+   "ler": 0.0001119632760454571,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    218,
+    291,
+    311,
+    314,
+    18766
+   ],
+   "mean_term_round": 6.84085
+  },
+  {
+   "threshold": 111.125,
+   "accepted": 17860,
+   "accepted_of_candidates": 0.893,
+   "accepted_of_all": 0.893,
+   "errors": 2,
+   "ler": 0.00011198208286674133,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    218,
+    291,
+    311,
+    315,
+    18765
+   ],
+   "mean_term_round": 6.8408
+  },
+  {
+   "threshold": 111.6875,
+   "accepted": 17855,
+   "accepted_of_candidates": 0.89275,
+   "accepted_of_all": 0.89275,
+   "errors": 2,
+   "ler": 0.00011201344161299356,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    311,
+    316,
+    18762
+   ],
+   "mean_term_round": 6.8404
+  },
+  {
+   "threshold": 112.4375,
+   "accepted": 17850,
+   "accepted_of_candidates": 0.8925,
+   "accepted_of_all": 0.8925,
+   "errors": 2,
+   "ler": 0.00011204481792717087,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    312,
+    316,
+    18761
+   ],
+   "mean_term_round": 6.8403
+  },
+  {
+   "threshold": 112.875,
+   "accepted": 17844,
+   "accepted_of_candidates": 0.8922,
+   "accepted_of_all": 0.8922,
+   "errors": 2,
+   "ler": 0.00011208249271463797,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    313,
+    317,
+    18759
+   ],
+   "mean_term_round": 6.84015
+  },
+  {
+   "threshold": 113.3125,
+   "accepted": 17841,
+   "accepted_of_candidates": 0.89205,
+   "accepted_of_all": 0.89205,
+   "errors": 2,
+   "ler": 0.00011210133961100834,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    314,
+    318,
+    18757
+   ],
+   "mean_term_round": 6.84
+  },
+  {
+   "threshold": 113.6875,
+   "accepted": 17838,
+   "accepted_of_candidates": 0.8919,
+   "accepted_of_all": 0.8919,
+   "errors": 2,
+   "ler": 0.0001121201928467317,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    293,
+    314,
+    318,
+    18756
+   ],
+   "mean_term_round": 6.83985
+  },
+  {
+   "threshold": 115.1875,
+   "accepted": 17834,
+   "accepted_of_candidates": 0.8917,
+   "accepted_of_all": 0.8917,
+   "errors": 2,
+   "ler": 0.000112145340361108,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    294,
+    316,
+    318,
+    18752
+   ],
+   "mean_term_round": 6.8393
+  },
+  {
+   "threshold": 117.6875,
+   "accepted": 17831,
+   "accepted_of_candidates": 0.89155,
+   "accepted_of_all": 0.89155,
+   "errors": 2,
+   "ler": 0.00011216420840109921,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    294,
+    316,
+    318,
+    18752
+   ],
+   "mean_term_round": 6.8393
+  },
+  {
+   "threshold": 118.0625,
+   "accepted": 17827,
+   "accepted_of_candidates": 0.89135,
+   "accepted_of_all": 0.89135,
+   "errors": 2,
+   "ler": 0.00011218937566612442,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    294,
+    318,
+    318,
+    18750
+   ],
+   "mean_term_round": 6.8391
+  },
+  {
+   "threshold": 118.6875,
+   "accepted": 17823,
+   "accepted_of_candidates": 0.89115,
+   "accepted_of_all": 0.89115,
+   "errors": 2,
+   "ler": 0.00011221455422768333,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    295,
+    318,
+    318,
+    18749
+   ],
+   "mean_term_round": 6.83895
+  },
+  {
+   "threshold": 119.125,
+   "accepted": 17820,
+   "accepted_of_candidates": 0.891,
+   "accepted_of_all": 0.891,
+   "errors": 2,
+   "ler": 0.0001122334455667789,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    296,
+    320,
+    318,
+    18746
+   ],
+   "mean_term_round": 6.8386
+  },
+  {
+   "threshold": 119.5,
+   "accepted": 17815,
+   "accepted_of_candidates": 0.89075,
+   "accepted_of_all": 0.89075,
+   "errors": 2,
+   "ler": 0.00011226494527083918,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    299,
+    320,
+    318,
+    18743
+   ],
+   "mean_term_round": 6.83815
+  },
+  {
+   "threshold": 120.0,
+   "accepted": 17812,
+   "accepted_of_candidates": 0.8906,
+   "accepted_of_all": 0.8906,
+   "errors": 2,
+   "ler": 0.00011228385358185493,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    221,
+    299,
+    321,
+    318,
+    18741
+   ],
+   "mean_term_round": 6.83785
+  },
+  {
+   "threshold": 120.75,
+   "accepted": 17808,
+   "accepted_of_candidates": 0.8904,
+   "accepted_of_all": 0.8904,
+   "errors": 2,
+   "ler": 0.00011230907457322552,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    221,
+    299,
+    322,
+    318,
+    18740
+   ],
+   "mean_term_round": 6.83775
+  },
+  {
+   "threshold": 124.5,
+   "accepted": 17805,
+   "accepted_of_candidates": 0.89025,
+   "accepted_of_all": 0.89025,
+   "errors": 2,
+   "ler": 0.00011232799775344005,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    221,
+    300,
+    322,
+    319,
+    18738
+   ],
+   "mean_term_round": 6.83755
+  },
+  {
+   "threshold": 125.8125,
+   "accepted": 17801,
+   "accepted_of_candidates": 0.89005,
+   "accepted_of_all": 0.89005,
+   "errors": 2,
+   "ler": 0.00011235323858210213,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    301,
+    322,
+    319,
+    18736
+   ],
+   "mean_term_round": 6.83715
+  },
+  {
+   "threshold": 128.9375,
+   "accepted": 17798,
+   "accepted_of_candidates": 0.8899,
+   "accepted_of_all": 0.8899,
+   "errors": 2,
+   "ler": 0.0001123721766490617,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    301,
+    323,
+    320,
+    18734
+   ],
+   "mean_term_round": 6.837
+  },
+  {
+   "threshold": 132.8125,
+   "accepted": 17795,
+   "accepted_of_candidates": 0.88975,
+   "accepted_of_all": 0.88975,
+   "errors": 2,
+   "ler": 0.00011239112110143299,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    302,
+    323,
+    320,
+    18733
+   ],
+   "mean_term_round": 6.83685
+  },
+  {
+   "threshold": 137.5,
+   "accepted": 17791,
+   "accepted_of_candidates": 0.88955,
+   "accepted_of_all": 0.88955,
+   "errors": 2,
+   "ler": 0.00011241639030970715,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    302,
+    324,
+    321,
+    18731
+   ],
+   "mean_term_round": 6.8367
+  },
+  {
+   "threshold": 144.625,
+   "accepted": 17788,
+   "accepted_of_candidates": 0.8894,
+   "accepted_of_all": 0.8894,
+   "errors": 2,
+   "ler": 0.00011243534967393749,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    321,
+    18729
+   ],
+   "mean_term_round": 6.8364
+  },
+  {
+   "threshold": 175.125,
+   "accepted": 17784,
+   "accepted_of_candidates": 0.8892,
+   "accepted_of_all": 0.8892,
+   "errors": 2,
+   "ler": 0.00011246063877642825,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    322,
+    18728
+   ],
+   "mean_term_round": 6.83635
+  },
+  {
+   "threshold": 200.125,
+   "accepted": 17781,
+   "accepted_of_candidates": 0.88905,
+   "accepted_of_all": 0.88905,
+   "errors": 2,
+   "ler": 0.00011247961307013104,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    322,
+    18728
+   ],
+   "mean_term_round": 6.83635
+  },
+  {
+   "threshold": Infinity,
+   "accepted": 17780,
+   "accepted_of_candidates": 0.889,
+   "accepted_of_all": 0.889,
+   "errors": 2,
+   "ler": 0.0001124859392575928,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    323,
+    18727
+   ],
+   "mean_term_round": 6.8363
+  }
+ ],
+ "block_cells": [
+  {
+   "threshold": -Infinity,
+   "accepted": 20000,
+   "accepted_of_candidates": 1.0,
+   "accepted_of_all": 1.0,
+   "errors": 6,
+   "ler": 0.0003
+  },
+  {
+   "threshold": 41.5,
+   "accepted": 20000,
+   "accepted_of_candidates": 1.0,
+   "accepted_of_all": 1.0,
+   "errors": 6,
+   "ler": 0.0003
+  },
+  {
+   "threshold": 42.0625,
+   "accepted": 19991,
+   "accepted_of_candidates": 0.99955,
+   "accepted_of_all": 0.99955,
+   "errors": 5,
+   "ler": 0.0002501125506477915
+  },
+  {
+   "threshold": 42.625,
+   "accepted": 19980,
+   "accepted_of_candidates": 0.999,
+   "accepted_of_all": 0.999,
+   "errors": 5,
+   "ler": 0.00025025025025025025
+  },
+  {
+   "threshold": 42.875,
+   "accepted": 19961,
+   "accepted_of_candidates": 0.99805,
+   "accepted_of_all": 0.99805,
+   "errors": 5,
+   "ler": 0.00025048845248234054
+  },
+  {
+   "threshold": 43.25,
+   "accepted": 19930,
+   "accepted_of_candidates": 0.9965,
+   "accepted_of_all": 0.9965,
+   "errors": 5,
+   "ler": 0.0002508780732563974
+  },
+  {
+   "threshold": 43.5,
+   "accepted": 19886,
+   "accepted_of_candidates": 0.9943,
+   "accepted_of_all": 0.9943,
+   "errors": 5,
+   "ler": 0.0002514331690636629
+  },
+  {
+   "threshold": 43.6875,
+   "accepted": 19874,
+   "accepted_of_candidates": 0.9937,
+   "accepted_of_all": 0.9937,
+   "errors": 5,
+   "ler": 0.00025158498540807085
+  },
+  {
+   "threshold": 44.1875,
+   "accepted": 19778,
+   "accepted_of_candidates": 0.9889,
+   "accepted_of_all": 0.9889,
+   "errors": 5,
+   "ler": 0.00025280614824552534
+  },
+  {
+   "threshold": 44.4375,
+   "accepted": 19774,
+   "accepted_of_candidates": 0.9887,
+   "accepted_of_all": 0.9887,
+   "errors": 5,
+   "ler": 0.00025285728734702133
+  },
+  {
+   "threshold": 44.875,
+   "accepted": 19766,
+   "accepted_of_candidates": 0.9883,
+   "accepted_of_all": 0.9883,
+   "errors": 5,
+   "ler": 0.0002529596276434281
+  },
+  {
+   "threshold": 47.6875,
+   "accepted": 19759,
+   "accepted_of_candidates": 0.98795,
+   "accepted_of_all": 0.98795,
+   "errors": 5,
+   "ler": 0.0002530492433827623
+  },
+  {
+   "threshold": 48.0625,
+   "accepted": 19748,
+   "accepted_of_candidates": 0.9874,
+   "accepted_of_all": 0.9874,
+   "errors": 5,
+   "ler": 0.00025319019647559245
+  },
+  {
+   "threshold": 48.25,
+   "accepted": 19736,
+   "accepted_of_candidates": 0.9868,
+   "accepted_of_all": 0.9868,
+   "errors": 5,
+   "ler": 0.00025334414268342114
+  },
+  {
+   "threshold": 48.4375,
+   "accepted": 19722,
+   "accepted_of_candidates": 0.9861,
+   "accepted_of_all": 0.9861,
+   "errors": 5,
+   "ler": 0.0002535239833688267
+  },
+  {
+   "threshold": 48.6875,
+   "accepted": 19714,
+   "accepted_of_candidates": 0.9857,
+   "accepted_of_all": 0.9857,
+   "errors": 5,
+   "ler": 0.00025362686415745156
+  },
+  {
+   "threshold": 48.875,
+   "accepted": 19705,
+   "accepted_of_candidates": 0.98525,
+   "accepted_of_all": 0.98525,
+   "errors": 5,
+   "ler": 0.0002537427048972342
+  },
+  {
+   "threshold": 49.125,
+   "accepted": 19683,
+   "accepted_of_candidates": 0.98415,
+   "accepted_of_all": 0.98415,
+   "errors": 5,
+   "ler": 0.0002540263171264543
+  },
+  {
+   "threshold": 49.3125,
+   "accepted": 19663,
+   "accepted_of_candidates": 0.98315,
+   "accepted_of_all": 0.98315,
+   "errors": 5,
+   "ler": 0.0002542846971469257
+  },
+  {
+   "threshold": 49.5,
+   "accepted": 19637,
+   "accepted_of_candidates": 0.98185,
+   "accepted_of_all": 0.98185,
+   "errors": 5,
+   "ler": 0.00025462137801089777
+  },
+  {
+   "threshold": 49.75,
+   "accepted": 19581,
+   "accepted_of_candidates": 0.97905,
+   "accepted_of_all": 0.97905,
+   "errors": 5,
+   "ler": 0.00025534957356621214
+  },
+  {
+   "threshold": 49.9375,
+   "accepted": 19563,
+   "accepted_of_candidates": 0.97815,
+   "accepted_of_all": 0.97815,
+   "errors": 5,
+   "ler": 0.0002555845218013597
+  },
+  {
+   "threshold": 50.1875,
+   "accepted": 19541,
+   "accepted_of_candidates": 0.97705,
+   "accepted_of_all": 0.97705,
+   "errors": 5,
+   "ler": 0.0002558722685635331
+  },
+  {
+   "threshold": 50.375,
+   "accepted": 19462,
+   "accepted_of_candidates": 0.9731,
+   "accepted_of_all": 0.9731,
+   "errors": 5,
+   "ler": 0.000256910903298736
+  },
+  {
+   "threshold": 50.5625,
+   "accepted": 19451,
+   "accepted_of_candidates": 0.97255,
+   "accepted_of_all": 0.97255,
+   "errors": 5,
+   "ler": 0.0002570561924836769
+  },
+  {
+   "threshold": 51.25,
+   "accepted": 19445,
+   "accepted_of_candidates": 0.97225,
+   "accepted_of_all": 0.97225,
+   "errors": 5,
+   "ler": 0.00025713551041398817
+  },
+  {
+   "threshold": 51.6875,
+   "accepted": 19442,
+   "accepted_of_candidates": 0.9721,
+   "accepted_of_all": 0.9721,
+   "errors": 4,
+   "ler": 0.00020574015019030964
+  },
+  {
+   "threshold": 52.4375,
+   "accepted": 19437,
+   "accepted_of_candidates": 0.97185,
+   "accepted_of_all": 0.97185,
+   "errors": 4,
+   "ler": 0.00020579307506302414
+  },
+  {
+   "threshold": 53.625,
+   "accepted": 19434,
+   "accepted_of_candidates": 0.9717,
+   "accepted_of_all": 0.9717,
+   "errors": 4,
+   "ler": 0.00020582484305855717
+  },
+  {
+   "threshold": 54.0,
+   "accepted": 19428,
+   "accepted_of_candidates": 0.9714,
+   "accepted_of_all": 0.9714,
+   "errors": 4,
+   "ler": 0.00020588840848260242
+  },
+  {
+   "threshold": 54.1875,
+   "accepted": 19413,
+   "accepted_of_candidates": 0.97065,
+   "accepted_of_all": 0.97065,
+   "errors": 4,
+   "ler": 0.00020604749394735486
+  },
+  {
+   "threshold": 54.375,
+   "accepted": 19409,
+   "accepted_of_candidates": 0.97045,
+   "accepted_of_all": 0.97045,
+   "errors": 4,
+   "ler": 0.00020608995826678345
+  },
+  {
+   "threshold": 54.625,
+   "accepted": 19394,
+   "accepted_of_candidates": 0.9697,
+   "accepted_of_all": 0.9697,
+   "errors": 4,
+   "ler": 0.00020624935547076416
+  },
+  {
+   "threshold": 54.8125,
+   "accepted": 19379,
+   "accepted_of_candidates": 0.96895,
+   "accepted_of_all": 0.96895,
+   "errors": 4,
+   "ler": 0.00020640899943237526
+  },
+  {
+   "threshold": 55.0625,
+   "accepted": 19363,
+   "accepted_of_candidates": 0.96815,
+   "accepted_of_all": 0.96815,
+   "errors": 4,
+   "ler": 0.00020657955895264163
+  },
+  {
+   "threshold": 55.25,
+   "accepted": 19345,
+   "accepted_of_candidates": 0.96725,
+   "accepted_of_all": 0.96725,
+   "errors": 4,
+   "ler": 0.00020677177565262342
+  },
+  {
+   "threshold": 55.4375,
+   "accepted": 19318,
+   "accepted_of_candidates": 0.9659,
+   "accepted_of_all": 0.9659,
+   "errors": 4,
+   "ler": 0.00020706077233668082
+  },
+  {
+   "threshold": 55.6875,
+   "accepted": 19297,
+   "accepted_of_candidates": 0.96485,
+   "accepted_of_all": 0.96485,
+   "errors": 4,
+   "ler": 0.00020728610664870188
+  },
+  {
+   "threshold": 55.875,
+   "accepted": 19268,
+   "accepted_of_candidates": 0.9634,
+   "accepted_of_all": 0.9634,
+   "errors": 4,
+   "ler": 0.00020759809009757111
+  },
+  {
+   "threshold": 56.125,
+   "accepted": 19225,
+   "accepted_of_candidates": 0.96125,
+   "accepted_of_all": 0.96125,
+   "errors": 4,
+   "ler": 0.0002080624187256177
+  },
+  {
+   "threshold": 56.3125,
+   "accepted": 19204,
+   "accepted_of_candidates": 0.9602,
+   "accepted_of_all": 0.9602,
+   "errors": 4,
+   "ler": 0.00020828993959591752
+  },
+  {
+   "threshold": 56.5,
+   "accepted": 19185,
+   "accepted_of_candidates": 0.95925,
+   "accepted_of_all": 0.95925,
+   "errors": 4,
+   "ler": 0.00020849622100599426
+  },
+  {
+   "threshold": 56.75,
+   "accepted": 19111,
+   "accepted_of_candidates": 0.95555,
+   "accepted_of_all": 0.95555,
+   "errors": 4,
+   "ler": 0.00020930354246245618
+  },
+  {
+   "threshold": 57.0,
+   "accepted": 19103,
+   "accepted_of_candidates": 0.95515,
+   "accepted_of_all": 0.95515,
+   "errors": 4,
+   "ler": 0.00020939119510024603
+  },
+  {
+   "threshold": 57.25,
+   "accepted": 19098,
+   "accepted_of_candidates": 0.9549,
+   "accepted_of_all": 0.9549,
+   "errors": 4,
+   "ler": 0.00020944601528955913
+  },
+  {
+   "threshold": 57.5625,
+   "accepted": 19094,
+   "accepted_of_candidates": 0.9547,
+   "accepted_of_all": 0.9547,
+   "errors": 4,
+   "ler": 0.00020948989211270555
+  },
+  {
+   "threshold": 58.375,
+   "accepted": 19088,
+   "accepted_of_candidates": 0.9544,
+   "accepted_of_all": 0.9544,
+   "errors": 4,
+   "ler": 0.00020955574182732607
+  },
+  {
+   "threshold": 59.625,
+   "accepted": 19083,
+   "accepted_of_candidates": 0.95415,
+   "accepted_of_all": 0.95415,
+   "errors": 4,
+   "ler": 0.00020961064822092962
+  },
+  {
+   "threshold": 59.875,
+   "accepted": 19080,
+   "accepted_of_candidates": 0.954,
+   "accepted_of_all": 0.954,
+   "errors": 4,
+   "ler": 0.00020964360587002095
+  },
+  {
+   "threshold": 60.3125,
+   "accepted": 19074,
+   "accepted_of_candidates": 0.9537,
+   "accepted_of_all": 0.9537,
+   "errors": 4,
+   "ler": 0.0002097095522701059
+  },
+  {
+   "threshold": 60.5,
+   "accepted": 19067,
+   "accepted_of_candidates": 0.95335,
+   "accepted_of_all": 0.95335,
+   "errors": 4,
+   "ler": 0.0002097865421933183
+  },
+  {
+   "threshold": 60.75,
+   "accepted": 19052,
+   "accepted_of_candidates": 0.9526,
+   "accepted_of_all": 0.9526,
+   "errors": 4,
+   "ler": 0.0002099517111064455
+  },
+  {
+   "threshold": 61.0,
+   "accepted": 19039,
+   "accepted_of_candidates": 0.95195,
+   "accepted_of_all": 0.95195,
+   "errors": 4,
+   "ler": 0.00021009506801827828
+  },
+  {
+   "threshold": 61.1875,
+   "accepted": 19029,
+   "accepted_of_candidates": 0.95145,
+   "accepted_of_all": 0.95145,
+   "errors": 4,
+   "ler": 0.00021020547585264595
+  },
+  {
+   "threshold": 61.4375,
+   "accepted": 19011,
+   "accepted_of_candidates": 0.95055,
+   "accepted_of_all": 0.95055,
+   "errors": 4,
+   "ler": 0.00021040450265635686
+  },
+  {
+   "threshold": 61.6875,
+   "accepted": 18988,
+   "accepted_of_candidates": 0.9494,
+   "accepted_of_all": 0.9494,
+   "errors": 4,
+   "ler": 0.0002106593638087213
+  },
+  {
+   "threshold": 61.9375,
+   "accepted": 18958,
+   "accepted_of_candidates": 0.9479,
+   "accepted_of_all": 0.9479,
+   "errors": 4,
+   "ler": 0.00021099272075113408
+  },
+  {
+   "threshold": 62.125,
+   "accepted": 18940,
+   "accepted_of_candidates": 0.947,
+   "accepted_of_all": 0.947,
+   "errors": 4,
+   "ler": 0.00021119324181626187
+  },
+  {
+   "threshold": 62.3125,
+   "accepted": 18914,
+   "accepted_of_candidates": 0.9457,
+   "accepted_of_all": 0.9457,
+   "errors": 4,
+   "ler": 0.00021148355715343132
+  },
+  {
+   "threshold": 62.5625,
+   "accepted": 18875,
+   "accepted_of_candidates": 0.94375,
+   "accepted_of_all": 0.94375,
+   "errors": 4,
+   "ler": 0.0002119205298013245
+  },
+  {
+   "threshold": 62.75,
+   "accepted": 18860,
+   "accepted_of_candidates": 0.943,
+   "accepted_of_all": 0.943,
+   "errors": 4,
+   "ler": 0.00021208907741251324
+  },
+  {
+   "threshold": 63.0,
+   "accepted": 18814,
+   "accepted_of_candidates": 0.9407,
+   "accepted_of_all": 0.9407,
+   "errors": 4,
+   "ler": 0.00021260763261401084
+  },
+  {
+   "threshold": 63.1875,
+   "accepted": 18794,
+   "accepted_of_candidates": 0.9397,
+   "accepted_of_all": 0.9397,
+   "errors": 4,
+   "ler": 0.00021283388315419816
+  },
+  {
+   "threshold": 63.5,
+   "accepted": 18783,
+   "accepted_of_candidates": 0.93915,
+   "accepted_of_all": 0.93915,
+   "errors": 4,
+   "ler": 0.00021295852632699782
+  },
+  {
+   "threshold": 63.8125,
+   "accepted": 18779,
+   "accepted_of_candidates": 0.93895,
+   "accepted_of_all": 0.93895,
+   "errors": 4,
+   "ler": 0.0002130038873209436
+  },
+  {
+   "threshold": 64.0625,
+   "accepted": 18774,
+   "accepted_of_candidates": 0.9387,
+   "accepted_of_all": 0.9387,
+   "errors": 4,
+   "ler": 0.0002130606157451795
+  },
+  {
+   "threshold": 64.375,
+   "accepted": 18767,
+   "accepted_of_candidates": 0.93835,
+   "accepted_of_all": 0.93835,
+   "errors": 4,
+   "ler": 0.00021314008632173495
+  },
+  {
+   "threshold": 64.875,
+   "accepted": 18762,
+   "accepted_of_candidates": 0.9381,
+   "accepted_of_all": 0.9381,
+   "errors": 4,
+   "ler": 0.00021319688732544505
+  },
+  {
+   "threshold": 65.5,
+   "accepted": 18758,
+   "accepted_of_candidates": 0.9379,
+   "accepted_of_all": 0.9379,
+   "errors": 4,
+   "ler": 0.00021324234993069622
+  },
+  {
+   "threshold": 66.25,
+   "accepted": 18755,
+   "accepted_of_candidates": 0.93775,
+   "accepted_of_all": 0.93775,
+   "errors": 4,
+   "ler": 0.00021327645961077046
+  },
+  {
+   "threshold": 66.4375,
+   "accepted": 18747,
+   "accepted_of_candidates": 0.93735,
+   "accepted_of_all": 0.93735,
+   "errors": 4,
+   "ler": 0.00021336747212887395
+  },
+  {
+   "threshold": 66.6875,
+   "accepted": 18740,
+   "accepted_of_candidates": 0.937,
+   "accepted_of_all": 0.937,
+   "errors": 4,
+   "ler": 0.00021344717182497332
+  },
+  {
+   "threshold": 67.25,
+   "accepted": 18729,
+   "accepted_of_candidates": 0.93645,
+   "accepted_of_all": 0.93645,
+   "errors": 4,
+   "ler": 0.00021357253457205403
+  },
+  {
+   "threshold": 67.5,
+   "accepted": 18718,
+   "accepted_of_candidates": 0.9359,
+   "accepted_of_all": 0.9359,
+   "errors": 4,
+   "ler": 0.00021369804466289135
+  },
+  {
+   "threshold": 67.6875,
+   "accepted": 18707,
+   "accepted_of_candidates": 0.93535,
+   "accepted_of_all": 0.93535,
+   "errors": 4,
+   "ler": 0.00021382370235740631
+  },
+  {
+   "threshold": 67.875,
+   "accepted": 18699,
+   "accepted_of_candidates": 0.93495,
+   "accepted_of_all": 0.93495,
+   "errors": 4,
+   "ler": 0.00021391518263008717
+  },
+  {
+   "threshold": 68.125,
+   "accepted": 18680,
+   "accepted_of_candidates": 0.934,
+   "accepted_of_all": 0.934,
+   "errors": 4,
+   "ler": 0.00021413276231263382
+  },
+  {
+   "threshold": 68.3125,
+   "accepted": 18663,
+   "accepted_of_candidates": 0.93315,
+   "accepted_of_all": 0.93315,
+   "errors": 4,
+   "ler": 0.00021432781439211274
+  },
+  {
+   "threshold": 68.5625,
+   "accepted": 18639,
+   "accepted_of_candidates": 0.93195,
+   "accepted_of_all": 0.93195,
+   "errors": 4,
+   "ler": 0.00021460378775685392
+  },
+  {
+   "threshold": 68.75,
+   "accepted": 18623,
+   "accepted_of_candidates": 0.93115,
+   "accepted_of_all": 0.93115,
+   "errors": 4,
+   "ler": 0.00021478816517209902
+  },
+  {
+   "threshold": 69.0,
+   "accepted": 18594,
+   "accepted_of_candidates": 0.9297,
+   "accepted_of_all": 0.9297,
+   "errors": 4,
+   "ler": 0.00021512315800795956
+  },
+  {
+   "threshold": 69.1875,
+   "accepted": 18577,
+   "accepted_of_candidates": 0.92885,
+   "accepted_of_all": 0.92885,
+   "errors": 4,
+   "ler": 0.00021532001937880175
+  },
+  {
+   "threshold": 69.375,
+   "accepted": 18548,
+   "accepted_of_candidates": 0.9274,
+   "accepted_of_all": 0.9274,
+   "errors": 4,
+   "ler": 0.00021565667457407807
+  },
+  {
+   "threshold": 69.625,
+   "accepted": 18525,
+   "accepted_of_candidates": 0.92625,
+   "accepted_of_all": 0.92625,
+   "errors": 4,
+   "ler": 0.00021592442645074225
+  },
+  {
+   "threshold": 69.8125,
+   "accepted": 18521,
+   "accepted_of_candidates": 0.92605,
+   "accepted_of_all": 0.92605,
+   "errors": 4,
+   "ler": 0.00021597105987797635
+  },
+  {
+   "threshold": 70.0625,
+   "accepted": 18515,
+   "accepted_of_candidates": 0.92575,
+   "accepted_of_all": 0.92575,
+   "errors": 4,
+   "ler": 0.00021604104779908182
+  },
+  {
+   "threshold": 70.5625,
+   "accepted": 18507,
+   "accepted_of_candidates": 0.92535,
+   "accepted_of_all": 0.92535,
+   "errors": 4,
+   "ler": 0.00021613443561895499
+  },
+  {
+   "threshold": 71.4375,
+   "accepted": 18502,
+   "accepted_of_candidates": 0.9251,
+   "accepted_of_all": 0.9251,
+   "errors": 4,
+   "ler": 0.00021619284401686305
+  },
+  {
+   "threshold": 72.25,
+   "accepted": 18497,
+   "accepted_of_candidates": 0.92485,
+   "accepted_of_all": 0.92485,
+   "errors": 4,
+   "ler": 0.00021625128399199871
+  },
+  {
+   "threshold": 72.5625,
+   "accepted": 18493,
+   "accepted_of_candidates": 0.92465,
+   "accepted_of_all": 0.92465,
+   "errors": 4,
+   "ler": 0.00021629805872492295
+  },
+  {
+   "threshold": 72.8125,
+   "accepted": 18489,
+   "accepted_of_candidates": 0.92445,
+   "accepted_of_all": 0.92445,
+   "errors": 4,
+   "ler": 0.0002163448536967927
+  },
+  {
+   "threshold": 73.0,
+   "accepted": 18483,
+   "accepted_of_candidates": 0.92415,
+   "accepted_of_all": 0.92415,
+   "errors": 4,
+   "ler": 0.00021641508413136395
+  },
+  {
+   "threshold": 73.25,
+   "accepted": 18476,
+   "accepted_of_candidates": 0.9238,
+   "accepted_of_all": 0.9238,
+   "errors": 4,
+   "ler": 0.00021649707728945658
+  },
+  {
+   "threshold": 73.5625,
+   "accepted": 18471,
+   "accepted_of_candidates": 0.92355,
+   "accepted_of_all": 0.92355,
+   "errors": 4,
+   "ler": 0.0002165556818797033
+  },
+  {
+   "threshold": 73.75,
+   "accepted": 18463,
+   "accepted_of_candidates": 0.92315,
+   "accepted_of_all": 0.92315,
+   "errors": 4,
+   "ler": 0.00021664951524670963
+  },
+  {
+   "threshold": 74.0,
+   "accepted": 18451,
+   "accepted_of_candidates": 0.92255,
+   "accepted_of_all": 0.92255,
+   "errors": 4,
+   "ler": 0.00021679041786353044
+  },
+  {
+   "threshold": 74.25,
+   "accepted": 18440,
+   "accepted_of_candidates": 0.922,
+   "accepted_of_all": 0.922,
+   "errors": 4,
+   "ler": 0.00021691973969631235
+  },
+  {
+   "threshold": 74.5,
+   "accepted": 18416,
+   "accepted_of_candidates": 0.9208,
+   "accepted_of_all": 0.9208,
+   "errors": 4,
+   "ler": 0.00021720243266724586
+  },
+  {
+   "threshold": 74.6875,
+   "accepted": 18397,
+   "accepted_of_candidates": 0.91985,
+   "accepted_of_all": 0.91985,
+   "errors": 4,
+   "ler": 0.00021742675436212425
+  },
+  {
+   "threshold": 74.875,
+   "accepted": 18381,
+   "accepted_of_candidates": 0.91905,
+   "accepted_of_all": 0.91905,
+   "errors": 4,
+   "ler": 0.00021761601653881726
+  },
+  {
+   "threshold": 75.125,
+   "accepted": 18356,
+   "accepted_of_candidates": 0.9178,
+   "accepted_of_all": 0.9178,
+   "errors": 4,
+   "ler": 0.00021791239921551536
+  },
+  {
+   "threshold": 75.3125,
+   "accepted": 18338,
+   "accepted_of_candidates": 0.9169,
+   "accepted_of_all": 0.9169,
+   "errors": 4,
+   "ler": 0.0002181262951248773
+  },
+  {
+   "threshold": 75.625,
+   "accepted": 18319,
+   "accepted_of_candidates": 0.91595,
+   "accepted_of_all": 0.91595,
+   "errors": 4,
+   "ler": 0.00021835253015994323
+  },
+  {
+   "threshold": 75.8125,
+   "accepted": 18303,
+   "accepted_of_candidates": 0.91515,
+   "accepted_of_all": 0.91515,
+   "errors": 4,
+   "ler": 0.00021854340818445065
+  },
+  {
+   "threshold": 76.0,
+   "accepted": 18299,
+   "accepted_of_candidates": 0.91495,
+   "accepted_of_all": 0.91495,
+   "errors": 4,
+   "ler": 0.00021859117984589322
+  },
+  {
+   "threshold": 76.375,
+   "accepted": 18292,
+   "accepted_of_candidates": 0.9146,
+   "accepted_of_all": 0.9146,
+   "errors": 4,
+   "ler": 0.00021867483052700635
+  },
+  {
+   "threshold": 76.625,
+   "accepted": 18289,
+   "accepted_of_candidates": 0.91445,
+   "accepted_of_all": 0.91445,
+   "errors": 4,
+   "ler": 0.00021871070042101809
+  },
+  {
+   "threshold": 77.3125,
+   "accepted": 18285,
+   "accepted_of_candidates": 0.91425,
+   "accepted_of_all": 0.91425,
+   "errors": 4,
+   "ler": 0.00021875854525567405
+  },
+  {
+   "threshold": 77.875,
+   "accepted": 18282,
+   "accepted_of_candidates": 0.9141,
+   "accepted_of_all": 0.9141,
+   "errors": 4,
+   "ler": 0.0002187944426211574
+  },
+  {
+   "threshold": 78.4375,
+   "accepted": 18278,
+   "accepted_of_candidates": 0.9139,
+   "accepted_of_all": 0.9139,
+   "errors": 4,
+   "ler": 0.000218842324105482
+  },
+  {
+   "threshold": 78.75,
+   "accepted": 18274,
+   "accepted_of_candidates": 0.9137,
+   "accepted_of_all": 0.9137,
+   "errors": 4,
+   "ler": 0.0002188902265513845
+  },
+  {
+   "threshold": 79.1875,
+   "accepted": 18271,
+   "accepted_of_candidates": 0.91355,
+   "accepted_of_all": 0.91355,
+   "errors": 4,
+   "ler": 0.00021892616715012863
+  },
+  {
+   "threshold": 79.6875,
+   "accepted": 18264,
+   "accepted_of_candidates": 0.9132,
+   "accepted_of_all": 0.9132,
+   "errors": 4,
+   "ler": 0.0002190100744634253
+  },
+  {
+   "threshold": 80.0,
+   "accepted": 18257,
+   "accepted_of_candidates": 0.91285,
+   "accepted_of_all": 0.91285,
+   "errors": 4,
+   "ler": 0.0002190940461192967
+  },
+  {
+   "threshold": 80.3125,
+   "accepted": 18250,
+   "accepted_of_candidates": 0.9125,
+   "accepted_of_all": 0.9125,
+   "errors": 4,
+   "ler": 0.00021917808219178083
+  },
+  {
+   "threshold": 80.5,
+   "accepted": 18244,
+   "accepted_of_candidates": 0.9122,
+   "accepted_of_all": 0.9122,
+   "errors": 4,
+   "ler": 0.00021925016443762334
+  },
+  {
+   "threshold": 80.6875,
+   "accepted": 18233,
+   "accepted_of_candidates": 0.91165,
+   "accepted_of_all": 0.91165,
+   "errors": 4,
+   "ler": 0.00021938243843580321
+  },
+  {
+   "threshold": 80.9375,
+   "accepted": 18219,
+   "accepted_of_candidates": 0.91095,
+   "accepted_of_all": 0.91095,
+   "errors": 3,
+   "ler": 0.00016466326362588507
+  },
+  {
+   "threshold": 81.1875,
+   "accepted": 18208,
+   "accepted_of_candidates": 0.9104,
+   "accepted_of_all": 0.9104,
+   "errors": 3,
+   "ler": 0.0001647627416520211
+  },
+  {
+   "threshold": 81.5,
+   "accepted": 18195,
+   "accepted_of_candidates": 0.90975,
+   "accepted_of_all": 0.90975,
+   "errors": 3,
+   "ler": 0.00016488046166529267
+  },
+  {
+   "threshold": 81.75,
+   "accepted": 18189,
+   "accepted_of_candidates": 0.90945,
+   "accepted_of_all": 0.90945,
+   "errors": 3,
+   "ler": 0.00016493485073396007
+  },
+  {
+   "threshold": 82.0,
+   "accepted": 18183,
+   "accepted_of_candidates": 0.90915,
+   "accepted_of_all": 0.90915,
+   "errors": 3,
+   "ler": 0.00016498927569707968
+  },
+  {
+   "threshold": 82.4375,
+   "accepted": 18170,
+   "accepted_of_candidates": 0.9085,
+   "accepted_of_all": 0.9085,
+   "errors": 3,
+   "ler": 0.0001651073197578426
+  },
+  {
+   "threshold": 82.75,
+   "accepted": 18163,
+   "accepted_of_candidates": 0.90815,
+   "accepted_of_all": 0.90815,
+   "errors": 3,
+   "ler": 0.00016517095193525297
+  },
+  {
+   "threshold": 84.0625,
+   "accepted": 18158,
+   "accepted_of_candidates": 0.9079,
+   "accepted_of_all": 0.9079,
+   "errors": 3,
+   "ler": 0.00016521643352792158
+  },
+  {
+   "threshold": 84.4375,
+   "accepted": 18155,
+   "accepted_of_candidates": 0.90775,
+   "accepted_of_all": 0.90775,
+   "errors": 3,
+   "ler": 0.00016524373450839988
+  },
+  {
+   "threshold": 84.75,
+   "accepted": 18150,
+   "accepted_of_candidates": 0.9075,
+   "accepted_of_all": 0.9075,
+   "errors": 3,
+   "ler": 0.00016528925619834712
+  },
+  {
+   "threshold": 85.3125,
+   "accepted": 18147,
+   "accepted_of_candidates": 0.90735,
+   "accepted_of_all": 0.90735,
+   "errors": 3,
+   "ler": 0.00016531658125309968
+  },
+  {
+   "threshold": 86.1875,
+   "accepted": 18143,
+   "accepted_of_candidates": 0.90715,
+   "accepted_of_all": 0.90715,
+   "errors": 3,
+   "ler": 0.00016535302871630933
+  },
+  {
+   "threshold": 86.4375,
+   "accepted": 18134,
+   "accepted_of_candidates": 0.9067,
+   "accepted_of_all": 0.9067,
+   "errors": 3,
+   "ler": 0.00016543509429800375
+  },
+  {
+   "threshold": 86.625,
+   "accepted": 18128,
+   "accepted_of_candidates": 0.9064,
+   "accepted_of_all": 0.9064,
+   "errors": 3,
+   "ler": 0.00016548984995586939
+  },
+  {
+   "threshold": 86.9375,
+   "accepted": 18123,
+   "accepted_of_candidates": 0.90615,
+   "accepted_of_all": 0.90615,
+   "errors": 3,
+   "ler": 0.00016553550736633007
+  },
+  {
+   "threshold": 87.125,
+   "accepted": 18119,
+   "accepted_of_candidates": 0.90595,
+   "accepted_of_all": 0.90595,
+   "errors": 3,
+   "ler": 0.00016557205143771732
+  },
+  {
+   "threshold": 87.3125,
+   "accepted": 18114,
+   "accepted_of_candidates": 0.9057,
+   "accepted_of_all": 0.9057,
+   "errors": 3,
+   "ler": 0.00016561775422325274
+  },
+  {
+   "threshold": 87.625,
+   "accepted": 18103,
+   "accepted_of_candidates": 0.90515,
+   "accepted_of_all": 0.90515,
+   "errors": 3,
+   "ler": 0.00016571838921725681
+  },
+  {
+   "threshold": 87.8125,
+   "accepted": 18085,
+   "accepted_of_candidates": 0.90425,
+   "accepted_of_all": 0.90425,
+   "errors": 3,
+   "ler": 0.00016588332872546308
+  },
+  {
+   "threshold": 88.0625,
+   "accepted": 18073,
+   "accepted_of_candidates": 0.90365,
+   "accepted_of_all": 0.90365,
+   "errors": 3,
+   "ler": 0.00016599347092347702
+  },
+  {
+   "threshold": 88.375,
+   "accepted": 18062,
+   "accepted_of_candidates": 0.9031,
+   "accepted_of_all": 0.9031,
+   "errors": 3,
+   "ler": 0.00016609456317129886
+  },
+  {
+   "threshold": 88.6875,
+   "accepted": 18055,
+   "accepted_of_candidates": 0.90275,
+   "accepted_of_all": 0.90275,
+   "errors": 3,
+   "ler": 0.00016615895873719192
+  },
+  {
+   "threshold": 89.125,
+   "accepted": 18050,
+   "accepted_of_candidates": 0.9025,
+   "accepted_of_all": 0.9025,
+   "errors": 3,
+   "ler": 0.0001662049861495845
+  },
+  {
+   "threshold": 90.0625,
+   "accepted": 18046,
+   "accepted_of_candidates": 0.9023,
+   "accepted_of_all": 0.9023,
+   "errors": 3,
+   "ler": 0.0001662418264435332
+  },
+  {
+   "threshold": 90.5625,
+   "accepted": 18041,
+   "accepted_of_candidates": 0.90205,
+   "accepted_of_all": 0.90205,
+   "errors": 3,
+   "ler": 0.00016628789978382572
+  },
+  {
+   "threshold": 91.3125,
+   "accepted": 18038,
+   "accepted_of_candidates": 0.9019,
+   "accepted_of_all": 0.9019,
+   "errors": 3,
+   "ler": 0.00016631555604834238
+  },
+  {
+   "threshold": 91.75,
+   "accepted": 18033,
+   "accepted_of_candidates": 0.90165,
+   "accepted_of_all": 0.90165,
+   "errors": 3,
+   "ler": 0.00016636167027116953
+  },
+  {
+   "threshold": 92.25,
+   "accepted": 18029,
+   "accepted_of_candidates": 0.90145,
+   "accepted_of_all": 0.90145,
+   "errors": 3,
+   "ler": 0.0001663985800654501
+  },
+  {
+   "threshold": 92.8125,
+   "accepted": 18025,
+   "accepted_of_candidates": 0.90125,
+   "accepted_of_all": 0.90125,
+   "errors": 3,
+   "ler": 0.00016643550624133148
+  },
+  {
+   "threshold": 93.25,
+   "accepted": 18018,
+   "accepted_of_candidates": 0.9009,
+   "accepted_of_all": 0.9009,
+   "errors": 3,
+   "ler": 0.0001665001665001665
+  },
+  {
+   "threshold": 93.5,
+   "accepted": 18011,
+   "accepted_of_candidates": 0.90055,
+   "accepted_of_all": 0.90055,
+   "errors": 3,
+   "ler": 0.00016656487701959913
+  },
+  {
+   "threshold": 93.8125,
+   "accepted": 18007,
+   "accepted_of_candidates": 0.90035,
+   "accepted_of_all": 0.90035,
+   "errors": 3,
+   "ler": 0.00016660187704781474
+  },
+  {
+   "threshold": 94.0,
+   "accepted": 18004,
+   "accepted_of_candidates": 0.9002,
+   "accepted_of_all": 0.9002,
+   "errors": 3,
+   "ler": 0.00016662963785825372
+  },
+  {
+   "threshold": 94.1875,
+   "accepted": 17998,
+   "accepted_of_candidates": 0.8999,
+   "accepted_of_all": 0.8999,
+   "errors": 3,
+   "ler": 0.000166685187243027
+  },
+  {
+   "threshold": 94.5625,
+   "accepted": 17987,
+   "accepted_of_candidates": 0.89935,
+   "accepted_of_all": 0.89935,
+   "errors": 3,
+   "ler": 0.00016678712403402456
+  },
+  {
+   "threshold": 94.75,
+   "accepted": 17982,
+   "accepted_of_candidates": 0.8991,
+   "accepted_of_all": 0.8991,
+   "errors": 3,
+   "ler": 0.0001668335001668335
+  },
+  {
+   "threshold": 95.0625,
+   "accepted": 17976,
+   "accepted_of_candidates": 0.8988,
+   "accepted_of_all": 0.8988,
+   "errors": 3,
+   "ler": 0.00016688918558077436
+  },
+  {
+   "threshold": 95.5,
+   "accepted": 17972,
+   "accepted_of_candidates": 0.8986,
+   "accepted_of_all": 0.8986,
+   "errors": 3,
+   "ler": 0.00016692632984642778
+  },
+  {
+   "threshold": 96.0625,
+   "accepted": 17968,
+   "accepted_of_candidates": 0.8984,
+   "accepted_of_all": 0.8984,
+   "errors": 3,
+   "ler": 0.00016696349065004453
+  },
+  {
+   "threshold": 96.9375,
+   "accepted": 17964,
+   "accepted_of_candidates": 0.8982,
+   "accepted_of_all": 0.8982,
+   "errors": 3,
+   "ler": 0.00016700066800267202
+  },
+  {
+   "threshold": 97.9375,
+   "accepted": 17960,
+   "accepted_of_candidates": 0.898,
+   "accepted_of_all": 0.898,
+   "errors": 3,
+   "ler": 0.00016703786191536748
+  },
+  {
+   "threshold": 98.8125,
+   "accepted": 17956,
+   "accepted_of_candidates": 0.8978,
+   "accepted_of_all": 0.8978,
+   "errors": 2,
+   "ler": 0.00011138338159946537
+  },
+  {
+   "threshold": 99.0,
+   "accepted": 17951,
+   "accepted_of_candidates": 0.89755,
+   "accepted_of_all": 0.89755,
+   "errors": 2,
+   "ler": 0.00011141440588268063
+  },
+  {
+   "threshold": 99.25,
+   "accepted": 17946,
+   "accepted_of_candidates": 0.8973,
+   "accepted_of_all": 0.8973,
+   "errors": 2,
+   "ler": 0.00011144544745347152
+  },
+  {
+   "threshold": 99.625,
+   "accepted": 17942,
+   "accepted_of_candidates": 0.8971,
+   "accepted_of_all": 0.8971,
+   "errors": 2,
+   "ler": 0.00011147029316687103
+  },
+  {
+   "threshold": 99.9375,
+   "accepted": 17938,
+   "accepted_of_candidates": 0.8969,
+   "accepted_of_all": 0.8969,
+   "errors": 2,
+   "ler": 0.0001114951499609767
+  },
+  {
+   "threshold": 100.25,
+   "accepted": 17931,
+   "accepted_of_candidates": 0.89655,
+   "accepted_of_all": 0.89655,
+   "errors": 2,
+   "ler": 0.00011153867603591545
+  },
+  {
+   "threshold": 100.5625,
+   "accepted": 17926,
+   "accepted_of_candidates": 0.8963,
+   "accepted_of_all": 0.8963,
+   "errors": 2,
+   "ler": 0.00011156978690170702
+  },
+  {
+   "threshold": 100.875,
+   "accepted": 17920,
+   "accepted_of_candidates": 0.896,
+   "accepted_of_all": 0.896,
+   "errors": 2,
+   "ler": 0.00011160714285714285
+  },
+  {
+   "threshold": 101.0625,
+   "accepted": 17914,
+   "accepted_of_candidates": 0.8957,
+   "accepted_of_all": 0.8957,
+   "errors": 2,
+   "ler": 0.00011164452383610584
+  },
+  {
+   "threshold": 101.25,
+   "accepted": 17910,
+   "accepted_of_candidates": 0.8955,
+   "accepted_of_all": 0.8955,
+   "errors": 2,
+   "ler": 0.00011166945840312674
+  },
+  {
+   "threshold": 102.375,
+   "accepted": 17905,
+   "accepted_of_candidates": 0.89525,
+   "accepted_of_all": 0.89525,
+   "errors": 2,
+   "ler": 0.0001117006422786931
+  },
+  {
+   "threshold": 103.25,
+   "accepted": 17902,
+   "accepted_of_candidates": 0.8951,
+   "accepted_of_all": 0.8951,
+   "errors": 2,
+   "ler": 0.00011171936096525528
+  },
+  {
+   "threshold": 104.0,
+   "accepted": 17896,
+   "accepted_of_candidates": 0.8948,
+   "accepted_of_all": 0.8948,
+   "errors": 2,
+   "ler": 0.00011175681716584712
+  },
+  {
+   "threshold": 104.875,
+   "accepted": 17893,
+   "accepted_of_candidates": 0.89465,
+   "accepted_of_all": 0.89465,
+   "errors": 2,
+   "ler": 0.00011177555468619013
+  },
+  {
+   "threshold": 105.625,
+   "accepted": 17889,
+   "accepted_of_candidates": 0.89445,
+   "accepted_of_all": 0.89445,
+   "errors": 2,
+   "ler": 0.00011180054782268433
+  },
+  {
+   "threshold": 106.4375,
+   "accepted": 17885,
+   "accepted_of_candidates": 0.89425,
+   "accepted_of_all": 0.89425,
+   "errors": 2,
+   "ler": 0.00011182555213866368
+  },
+  {
+   "threshold": 106.875,
+   "accepted": 17881,
+   "accepted_of_candidates": 0.89405,
+   "accepted_of_all": 0.89405,
+   "errors": 2,
+   "ler": 0.00011185056764163078
+  },
+  {
+   "threshold": 107.125,
+   "accepted": 17877,
+   "accepted_of_candidates": 0.89385,
+   "accepted_of_all": 0.89385,
+   "errors": 2,
+   "ler": 0.00011187559433909493
+  },
+  {
+   "threshold": 107.4375,
+   "accepted": 17872,
+   "accepted_of_candidates": 0.8936,
+   "accepted_of_all": 0.8936,
+   "errors": 2,
+   "ler": 0.00011190689346463742
+  },
+  {
+   "threshold": 108.4375,
+   "accepted": 17868,
+   "accepted_of_candidates": 0.8934,
+   "accepted_of_all": 0.8934,
+   "errors": 2,
+   "ler": 0.00011193194537721066
+  },
+  {
+   "threshold": 108.9375,
+   "accepted": 17863,
+   "accepted_of_candidates": 0.89315,
+   "accepted_of_all": 0.89315,
+   "errors": 2,
+   "ler": 0.0001119632760454571
+  },
+  {
+   "threshold": 111.125,
+   "accepted": 17860,
+   "accepted_of_candidates": 0.893,
+   "accepted_of_all": 0.893,
+   "errors": 2,
+   "ler": 0.00011198208286674133
+  },
+  {
+   "threshold": 111.6875,
+   "accepted": 17855,
+   "accepted_of_candidates": 0.89275,
+   "accepted_of_all": 0.89275,
+   "errors": 2,
+   "ler": 0.00011201344161299356
+  },
+  {
+   "threshold": 112.4375,
+   "accepted": 17850,
+   "accepted_of_candidates": 0.8925,
+   "accepted_of_all": 0.8925,
+   "errors": 2,
+   "ler": 0.00011204481792717087
+  },
+  {
+   "threshold": 112.875,
+   "accepted": 17844,
+   "accepted_of_candidates": 0.8922,
+   "accepted_of_all": 0.8922,
+   "errors": 2,
+   "ler": 0.00011208249271463797
+  },
+  {
+   "threshold": 113.3125,
+   "accepted": 17841,
+   "accepted_of_candidates": 0.89205,
+   "accepted_of_all": 0.89205,
+   "errors": 2,
+   "ler": 0.00011210133961100834
+  },
+  {
+   "threshold": 113.6875,
+   "accepted": 17838,
+   "accepted_of_candidates": 0.8919,
+   "accepted_of_all": 0.8919,
+   "errors": 2,
+   "ler": 0.0001121201928467317
+  },
+  {
+   "threshold": 115.1875,
+   "accepted": 17834,
+   "accepted_of_candidates": 0.8917,
+   "accepted_of_all": 0.8917,
+   "errors": 2,
+   "ler": 0.000112145340361108
+  },
+  {
+   "threshold": 117.6875,
+   "accepted": 17831,
+   "accepted_of_candidates": 0.89155,
+   "accepted_of_all": 0.89155,
+   "errors": 2,
+   "ler": 0.00011216420840109921
+  },
+  {
+   "threshold": 118.0625,
+   "accepted": 17827,
+   "accepted_of_candidates": 0.89135,
+   "accepted_of_all": 0.89135,
+   "errors": 2,
+   "ler": 0.00011218937566612442
+  },
+  {
+   "threshold": 118.6875,
+   "accepted": 17823,
+   "accepted_of_candidates": 0.89115,
+   "accepted_of_all": 0.89115,
+   "errors": 2,
+   "ler": 0.00011221455422768333
+  },
+  {
+   "threshold": 119.125,
+   "accepted": 17820,
+   "accepted_of_candidates": 0.891,
+   "accepted_of_all": 0.891,
+   "errors": 2,
+   "ler": 0.0001122334455667789
+  },
+  {
+   "threshold": 119.5,
+   "accepted": 17815,
+   "accepted_of_candidates": 0.89075,
+   "accepted_of_all": 0.89075,
+   "errors": 2,
+   "ler": 0.00011226494527083918
+  },
+  {
+   "threshold": 120.0,
+   "accepted": 17812,
+   "accepted_of_candidates": 0.8906,
+   "accepted_of_all": 0.8906,
+   "errors": 2,
+   "ler": 0.00011228385358185493
+  },
+  {
+   "threshold": 120.75,
+   "accepted": 17808,
+   "accepted_of_candidates": 0.8904,
+   "accepted_of_all": 0.8904,
+   "errors": 2,
+   "ler": 0.00011230907457322552
+  },
+  {
+   "threshold": 124.5,
+   "accepted": 17805,
+   "accepted_of_candidates": 0.89025,
+   "accepted_of_all": 0.89025,
+   "errors": 2,
+   "ler": 0.00011232799775344005
+  },
+  {
+   "threshold": 125.8125,
+   "accepted": 17801,
+   "accepted_of_candidates": 0.89005,
+   "accepted_of_all": 0.89005,
+   "errors": 2,
+   "ler": 0.00011235323858210213
+  },
+  {
+   "threshold": 128.9375,
+   "accepted": 17798,
+   "accepted_of_candidates": 0.8899,
+   "accepted_of_all": 0.8899,
+   "errors": 2,
+   "ler": 0.0001123721766490617
+  },
+  {
+   "threshold": 132.8125,
+   "accepted": 17795,
+   "accepted_of_candidates": 0.88975,
+   "accepted_of_all": 0.88975,
+   "errors": 2,
+   "ler": 0.00011239112110143299
+  },
+  {
+   "threshold": 137.5,
+   "accepted": 17791,
+   "accepted_of_candidates": 0.88955,
+   "accepted_of_all": 0.88955,
+   "errors": 2,
+   "ler": 0.00011241639030970715
+  },
+  {
+   "threshold": 144.625,
+   "accepted": 17788,
+   "accepted_of_candidates": 0.8894,
+   "accepted_of_all": 0.8894,
+   "errors": 2,
+   "ler": 0.00011243534967393749
+  },
+  {
+   "threshold": 175.125,
+   "accepted": 17784,
+   "accepted_of_candidates": 0.8892,
+   "accepted_of_all": 0.8892,
+   "errors": 2,
+   "ler": 0.00011246063877642825
+  },
+  {
+   "threshold": 200.125,
+   "accepted": 17781,
+   "accepted_of_candidates": 0.88905,
+   "accepted_of_all": 0.88905,
+   "errors": 2,
+   "ler": 0.00011247961307013104
+  },
+  {
+   "threshold": Infinity,
+   "accepted": 17780,
+   "accepted_of_candidates": 0.889,
+   "accepted_of_all": 0.889,
+   "errors": 2,
+   "ler": 0.0001124859392575928
+  }
+ ],
+ "per_obs_cells": [
+  {
+   "threshold": -Infinity,
+   "accepted": 20000,
+   "accepted_of_candidates": 1.0,
+   "accepted_of_all": 1.0,
+   "errors": 6,
+   "ler": 0.0003,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20000
+   ],
+   "mean_term_round": 7.0
+  },
+  {
+   "threshold": 41.5,
+   "accepted": 20000,
+   "accepted_of_candidates": 1.0,
+   "accepted_of_all": 1.0,
+   "errors": 6,
+   "ler": 0.0003,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20000
+   ],
+   "mean_term_round": 7.0
+  },
+  {
+   "threshold": 42.0625,
+   "accepted": 19991,
+   "accepted_of_candidates": 0.99955,
+   "accepted_of_all": 0.99955,
+   "errors": 5,
+   "ler": 0.0002501125506477915,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    0,
+    19996
+   ],
+   "mean_term_round": 6.9994
+  },
+  {
+   "threshold": 42.625,
+   "accepted": 19980,
+   "accepted_of_candidates": 0.999,
+   "accepted_of_all": 0.999,
+   "errors": 5,
+   "ler": 0.00025025025025025025,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    4,
+    2,
+    19989
+   ],
+   "mean_term_round": 6.9987
+  },
+  {
+   "threshold": 42.875,
+   "accepted": 19961,
+   "accepted_of_candidates": 0.99805,
+   "accepted_of_all": 0.99805,
+   "errors": 5,
+   "ler": 0.00025048845248234054,
+   "term_round_counts": [
+    0,
+    0,
+    0,
+    2,
+    5,
+    8,
+    5,
+    19980
+   ],
+   "mean_term_round": 6.9978
+  },
+  {
+   "threshold": 43.25,
+   "accepted": 19930,
+   "accepted_of_candidates": 0.9965,
+   "accepted_of_all": 0.9965,
+   "errors": 5,
+   "ler": 0.0002508780732563974,
+   "term_round_counts": [
+    0,
+    0,
+    2,
+    6,
+    8,
+    12,
+    8,
+    19964
+   ],
+   "mean_term_round": 6.9955
+  },
+  {
+   "threshold": 43.5,
+   "accepted": 19886,
+   "accepted_of_candidates": 0.9943,
+   "accepted_of_all": 0.9943,
+   "errors": 5,
+   "ler": 0.0002514331690636629,
+   "term_round_counts": [
+    0,
+    0,
+    2,
+    10,
+    14,
+    20,
+    17,
+    19937
+   ],
+   "mean_term_round": 6.99255
+  },
+  {
+   "threshold": 43.6875,
+   "accepted": 19874,
+   "accepted_of_candidates": 0.9937,
+   "accepted_of_all": 0.9937,
+   "errors": 5,
+   "ler": 0.00025158498540807085,
+   "term_round_counts": [
+    0,
+    0,
+    2,
+    10,
+    16,
+    22,
+    20,
+    19930
+   ],
+   "mean_term_round": 6.9919
+  },
+  {
+   "threshold": 44.1875,
+   "accepted": 19778,
+   "accepted_of_candidates": 0.9889,
+   "accepted_of_all": 0.9889,
+   "errors": 5,
+   "ler": 0.00025280614824552534,
+   "term_round_counts": [
+    0,
+    0,
+    6,
+    20,
+    29,
+    35,
+    34,
+    19876
+   ],
+   "mean_term_round": 6.98495
+  },
+  {
+   "threshold": 44.4375,
+   "accepted": 19774,
+   "accepted_of_candidates": 0.9887,
+   "accepted_of_all": 0.9887,
+   "errors": 5,
+   "ler": 0.00025285728734702133,
+   "term_round_counts": [
+    0,
+    0,
+    6,
+    20,
+    29,
+    37,
+    35,
+    19873
+   ],
+   "mean_term_round": 6.9847
+  },
+  {
+   "threshold": 44.875,
+   "accepted": 19766,
+   "accepted_of_candidates": 0.9883,
+   "accepted_of_all": 0.9883,
+   "errors": 5,
+   "ler": 0.0002529596276434281,
+   "term_round_counts": [
+    0,
+    0,
+    8,
+    21,
+    29,
+    38,
+    36,
+    19868
+   ],
+   "mean_term_round": 6.98385
+  },
+  {
+   "threshold": 47.6875,
+   "accepted": 19759,
+   "accepted_of_candidates": 0.98795,
+   "accepted_of_all": 0.98795,
+   "errors": 5,
+   "ler": 0.0002530492433827623,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    23,
+    30,
+    39,
+    36,
+    19862
+   ],
+   "mean_term_round": 6.9827
+  },
+  {
+   "threshold": 48.0625,
+   "accepted": 19748,
+   "accepted_of_candidates": 0.9874,
+   "accepted_of_all": 0.9874,
+   "errors": 5,
+   "ler": 0.00025319019647559245,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    23,
+    30,
+    41,
+    37,
+    19859
+   ],
+   "mean_term_round": 6.98245
+  },
+  {
+   "threshold": 48.25,
+   "accepted": 19736,
+   "accepted_of_candidates": 0.9868,
+   "accepted_of_all": 0.9868,
+   "errors": 5,
+   "ler": 0.00025334414268342114,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    25,
+    34,
+    43,
+    38,
+    19850
+   ],
+   "mean_term_round": 6.9812
+  },
+  {
+   "threshold": 48.4375,
+   "accepted": 19722,
+   "accepted_of_candidates": 0.9861,
+   "accepted_of_all": 0.9861,
+   "errors": 5,
+   "ler": 0.0002535239833688267,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    27,
+    37,
+    44,
+    41,
+    19841
+   ],
+   "mean_term_round": 6.9801
+  },
+  {
+   "threshold": 48.6875,
+   "accepted": 19714,
+   "accepted_of_candidates": 0.9857,
+   "accepted_of_all": 0.9857,
+   "errors": 5,
+   "ler": 0.00025362686415745156,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    28,
+    37,
+    45,
+    43,
+    19837
+   ],
+   "mean_term_round": 6.9797
+  },
+  {
+   "threshold": 48.875,
+   "accepted": 19705,
+   "accepted_of_candidates": 0.98525,
+   "accepted_of_all": 0.98525,
+   "errors": 5,
+   "ler": 0.0002537427048972342,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    28,
+    39,
+    46,
+    45,
+    19832
+   ],
+   "mean_term_round": 6.9792
+  },
+  {
+   "threshold": 49.125,
+   "accepted": 19683,
+   "accepted_of_candidates": 0.98415,
+   "accepted_of_all": 0.98415,
+   "errors": 5,
+   "ler": 0.0002540263171264543,
+   "term_round_counts": [
+    0,
+    0,
+    10,
+    31,
+    42,
+    48,
+    48,
+    19821
+   ],
+   "mean_term_round": 6.9778
+  },
+  {
+   "threshold": 49.3125,
+   "accepted": 19663,
+   "accepted_of_candidates": 0.98315,
+   "accepted_of_all": 0.98315,
+   "errors": 5,
+   "ler": 0.0002542846971469257,
+   "term_round_counts": [
+    0,
+    0,
+    11,
+    33,
+    43,
+    52,
+    51,
+    19810
+   ],
+   "mean_term_round": 6.97645
+  },
+  {
+   "threshold": 49.5,
+   "accepted": 19637,
+   "accepted_of_candidates": 0.98185,
+   "accepted_of_all": 0.98185,
+   "errors": 5,
+   "ler": 0.00025462137801089777,
+   "term_round_counts": [
+    0,
+    0,
+    13,
+    35,
+    45,
+    56,
+    54,
+    19797
+   ],
+   "mean_term_round": 6.9747
+  },
+  {
+   "threshold": 49.75,
+   "accepted": 19581,
+   "accepted_of_candidates": 0.97905,
+   "accepted_of_all": 0.97905,
+   "errors": 5,
+   "ler": 0.00025534957356621214,
+   "term_round_counts": [
+    0,
+    0,
+    16,
+    40,
+    51,
+    64,
+    60,
+    19769
+   ],
+   "mean_term_round": 6.97095
+  },
+  {
+   "threshold": 49.9375,
+   "accepted": 19563,
+   "accepted_of_candidates": 0.97815,
+   "accepted_of_all": 0.97815,
+   "errors": 5,
+   "ler": 0.0002555845218013597,
+   "term_round_counts": [
+    0,
+    0,
+    16,
+    43,
+    55,
+    65,
+    63,
+    19758
+   ],
+   "mean_term_round": 6.9695
+  },
+  {
+   "threshold": 50.1875,
+   "accepted": 19541,
+   "accepted_of_candidates": 0.97705,
+   "accepted_of_all": 0.97705,
+   "errors": 5,
+   "ler": 0.0002558722685635331,
+   "term_round_counts": [
+    0,
+    0,
+    18,
+    45,
+    58,
+    67,
+    66,
+    19746
+   ],
+   "mean_term_round": 6.9678
+  },
+  {
+   "threshold": 50.375,
+   "accepted": 19462,
+   "accepted_of_candidates": 0.9731,
+   "accepted_of_all": 0.9731,
+   "errors": 5,
+   "ler": 0.000256910903298736,
+   "term_round_counts": [
+    0,
+    0,
+    21,
+    50,
+    70,
+    74,
+    85,
+    19700
+   ],
+   "mean_term_round": 6.9626
+  },
+  {
+   "threshold": 50.5625,
+   "accepted": 19451,
+   "accepted_of_candidates": 0.97255,
+   "accepted_of_all": 0.97255,
+   "errors": 5,
+   "ler": 0.0002570561924836769,
+   "term_round_counts": [
+    0,
+    0,
+    21,
+    51,
+    75,
+    74,
+    85,
+    19694
+   ],
+   "mean_term_round": 6.96165
+  },
+  {
+   "threshold": 51.25,
+   "accepted": 19445,
+   "accepted_of_candidates": 0.97225,
+   "accepted_of_all": 0.97225,
+   "errors": 5,
+   "ler": 0.00025713551041398817,
+   "term_round_counts": [
+    0,
+    0,
+    21,
+    56,
+    76,
+    74,
+    85,
+    19688
+   ],
+   "mean_term_round": 6.9605
+  },
+  {
+   "threshold": 51.6875,
+   "accepted": 19442,
+   "accepted_of_candidates": 0.9721,
+   "accepted_of_all": 0.9721,
+   "errors": 4,
+   "ler": 0.00020574015019030964,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    56,
+    76,
+    76,
+    85,
+    19685
+   ],
+   "mean_term_round": 6.96005
+  },
+  {
+   "threshold": 52.4375,
+   "accepted": 19437,
+   "accepted_of_candidates": 0.97185,
+   "accepted_of_all": 0.97185,
+   "errors": 4,
+   "ler": 0.00020579307506302414,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    58,
+    77,
+    77,
+    85,
+    19681
+   ],
+   "mean_term_round": 6.9594
+  },
+  {
+   "threshold": 53.625,
+   "accepted": 19434,
+   "accepted_of_candidates": 0.9717,
+   "accepted_of_all": 0.9717,
+   "errors": 4,
+   "ler": 0.00020582484305855717,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    78,
+    77,
+    85,
+    19679
+   ],
+   "mean_term_round": 6.95905
+  },
+  {
+   "threshold": 54.0,
+   "accepted": 19428,
+   "accepted_of_candidates": 0.9714,
+   "accepted_of_all": 0.9714,
+   "errors": 4,
+   "ler": 0.00020588840848260242,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    79,
+    77,
+    86,
+    19677
+   ],
+   "mean_term_round": 6.95885
+  },
+  {
+   "threshold": 54.1875,
+   "accepted": 19413,
+   "accepted_of_candidates": 0.97065,
+   "accepted_of_all": 0.97065,
+   "errors": 4,
+   "ler": 0.00020604749394735486,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    81,
+    80,
+    88,
+    19670
+   ],
+   "mean_term_round": 6.95815
+  },
+  {
+   "threshold": 54.375,
+   "accepted": 19409,
+   "accepted_of_candidates": 0.97045,
+   "accepted_of_all": 0.97045,
+   "errors": 4,
+   "ler": 0.00020608995826678345,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    59,
+    81,
+    80,
+    89,
+    19669
+   ],
+   "mean_term_round": 6.9581
+  },
+  {
+   "threshold": 54.625,
+   "accepted": 19394,
+   "accepted_of_candidates": 0.9697,
+   "accepted_of_all": 0.9697,
+   "errors": 4,
+   "ler": 0.00020624935547076416,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    60,
+    84,
+    83,
+    90,
+    19661
+   ],
+   "mean_term_round": 6.9571
+  },
+  {
+   "threshold": 54.8125,
+   "accepted": 19379,
+   "accepted_of_candidates": 0.96895,
+   "accepted_of_all": 0.96895,
+   "errors": 4,
+   "ler": 0.00020640899943237526,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    63,
+    84,
+    87,
+    92,
+    19652
+   ],
+   "mean_term_round": 6.956
+  },
+  {
+   "threshold": 55.0625,
+   "accepted": 19363,
+   "accepted_of_candidates": 0.96815,
+   "accepted_of_all": 0.96815,
+   "errors": 4,
+   "ler": 0.00020657955895264163,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    64,
+    84,
+    91,
+    94,
+    19645
+   ],
+   "mean_term_round": 6.9553
+  },
+  {
+   "threshold": 55.25,
+   "accepted": 19345,
+   "accepted_of_candidates": 0.96725,
+   "accepted_of_all": 0.96725,
+   "errors": 4,
+   "ler": 0.00020677177565262342,
+   "term_round_counts": [
+    0,
+    0,
+    22,
+    64,
+    88,
+    92,
+    97,
+    19637
+   ],
+   "mean_term_round": 6.95445
+  },
+  {
+   "threshold": 55.4375,
+   "accepted": 19318,
+   "accepted_of_candidates": 0.9659,
+   "accepted_of_all": 0.9659,
+   "errors": 4,
+   "ler": 0.00020706077233668082,
+   "term_round_counts": [
+    0,
+    0,
+    23,
+    66,
+    93,
+    98,
+    101,
+    19619
+   ],
+   "mean_term_round": 6.95225
+  },
+  {
+   "threshold": 55.6875,
+   "accepted": 19297,
+   "accepted_of_candidates": 0.96485,
+   "accepted_of_all": 0.96485,
+   "errors": 4,
+   "ler": 0.00020728610664870188,
+   "term_round_counts": [
+    0,
+    0,
+    23,
+    69,
+    96,
+    100,
+    106,
+    19606
+   ],
+   "mean_term_round": 6.95075
+  },
+  {
+   "threshold": 55.875,
+   "accepted": 19268,
+   "accepted_of_candidates": 0.9634,
+   "accepted_of_all": 0.9634,
+   "errors": 4,
+   "ler": 0.00020759809009757111,
+   "term_round_counts": [
+    0,
+    0,
+    24,
+    72,
+    101,
+    105,
+    109,
+    19589
+   ],
+   "mean_term_round": 6.9485
+  },
+  {
+   "threshold": 56.125,
+   "accepted": 19225,
+   "accepted_of_candidates": 0.96125,
+   "accepted_of_all": 0.96125,
+   "errors": 4,
+   "ler": 0.0002080624187256177,
+   "term_round_counts": [
+    0,
+    0,
+    25,
+    75,
+    105,
+    113,
+    117,
+    19565
+   ],
+   "mean_term_round": 6.94585
+  },
+  {
+   "threshold": 56.3125,
+   "accepted": 19204,
+   "accepted_of_candidates": 0.9602,
+   "accepted_of_all": 0.9602,
+   "errors": 4,
+   "ler": 0.00020828993959591752,
+   "term_round_counts": [
+    0,
+    0,
+    25,
+    76,
+    109,
+    115,
+    119,
+    19556
+   ],
+   "mean_term_round": 6.94475
+  },
+  {
+   "threshold": 56.5,
+   "accepted": 19185,
+   "accepted_of_candidates": 0.95925,
+   "accepted_of_all": 0.95925,
+   "errors": 4,
+   "ler": 0.00020849622100599426,
+   "term_round_counts": [
+    0,
+    0,
+    27,
+    78,
+    110,
+    121,
+    119,
+    19545
+   ],
+   "mean_term_round": 6.9431
+  },
+  {
+   "threshold": 56.75,
+   "accepted": 19111,
+   "accepted_of_candidates": 0.95555,
+   "accepted_of_all": 0.95555,
+   "errors": 4,
+   "ler": 0.00020930354246245618,
+   "term_round_counts": [
+    0,
+    0,
+    28,
+    84,
+    124,
+    133,
+    128,
+    19503
+   ],
+   "mean_term_round": 6.9379
+  },
+  {
+   "threshold": 57.0,
+   "accepted": 19103,
+   "accepted_of_candidates": 0.95515,
+   "accepted_of_all": 0.95515,
+   "errors": 4,
+   "ler": 0.00020939119510024603,
+   "term_round_counts": [
+    0,
+    0,
+    29,
+    85,
+    126,
+    134,
+    130,
+    19496
+   ],
+   "mean_term_round": 6.93695
+  },
+  {
+   "threshold": 57.25,
+   "accepted": 19098,
+   "accepted_of_candidates": 0.9549,
+   "accepted_of_all": 0.9549,
+   "errors": 4,
+   "ler": 0.00020944601528955913,
+   "term_round_counts": [
+    0,
+    0,
+    30,
+    85,
+    127,
+    136,
+    130,
+    19492
+   ],
+   "mean_term_round": 6.93635
+  },
+  {
+   "threshold": 57.5625,
+   "accepted": 19094,
+   "accepted_of_candidates": 0.9547,
+   "accepted_of_all": 0.9547,
+   "errors": 4,
+   "ler": 0.00020948989211270555,
+   "term_round_counts": [
+    0,
+    0,
+    30,
+    87,
+    128,
+    137,
+    130,
+    19488
+   ],
+   "mean_term_round": 6.9357
+  },
+  {
+   "threshold": 58.375,
+   "accepted": 19088,
+   "accepted_of_candidates": 0.9544,
+   "accepted_of_all": 0.9544,
+   "errors": 4,
+   "ler": 0.00020955574182732607,
+   "term_round_counts": [
+    0,
+    0,
+    31,
+    88,
+    130,
+    137,
+    130,
+    19484
+   ],
+   "mean_term_round": 6.93495
+  },
+  {
+   "threshold": 59.625,
+   "accepted": 19083,
+   "accepted_of_candidates": 0.95415,
+   "accepted_of_all": 0.95415,
+   "errors": 4,
+   "ler": 0.00020961064822092962,
+   "term_round_counts": [
+    0,
+    0,
+    32,
+    89,
+    130,
+    137,
+    131,
+    19481
+   ],
+   "mean_term_round": 6.93445
+  },
+  {
+   "threshold": 59.875,
+   "accepted": 19080,
+   "accepted_of_candidates": 0.954,
+   "accepted_of_all": 0.954,
+   "errors": 4,
+   "ler": 0.00020964360587002095,
+   "term_round_counts": [
+    0,
+    0,
+    33,
+    90,
+    130,
+    137,
+    131,
+    19479
+   ],
+   "mean_term_round": 6.934
+  },
+  {
+   "threshold": 60.3125,
+   "accepted": 19074,
+   "accepted_of_candidates": 0.9537,
+   "accepted_of_all": 0.9537,
+   "errors": 4,
+   "ler": 0.0002097095522701059,
+   "term_round_counts": [
+    0,
+    0,
+    33,
+    90,
+    131,
+    139,
+    131,
+    19476
+   ],
+   "mean_term_round": 6.93365
+  },
+  {
+   "threshold": 60.5,
+   "accepted": 19067,
+   "accepted_of_candidates": 0.95335,
+   "accepted_of_all": 0.95335,
+   "errors": 4,
+   "ler": 0.0002097865421933183,
+   "term_round_counts": [
+    0,
+    0,
+    33,
+    90,
+    132,
+    141,
+    132,
+    19472
+   ],
+   "mean_term_round": 6.93325
+  },
+  {
+   "threshold": 60.75,
+   "accepted": 19052,
+   "accepted_of_candidates": 0.9526,
+   "accepted_of_all": 0.9526,
+   "errors": 4,
+   "ler": 0.0002099517111064455,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    90,
+    133,
+    142,
+    134,
+    19467
+   ],
+   "mean_term_round": 6.9326
+  },
+  {
+   "threshold": 61.0,
+   "accepted": 19039,
+   "accepted_of_candidates": 0.95195,
+   "accepted_of_all": 0.95195,
+   "errors": 4,
+   "ler": 0.00021009506801827828,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    92,
+    138,
+    142,
+    135,
+    19459
+   ],
+   "mean_term_round": 6.9314
+  },
+  {
+   "threshold": 61.1875,
+   "accepted": 19029,
+   "accepted_of_candidates": 0.95145,
+   "accepted_of_all": 0.95145,
+   "errors": 4,
+   "ler": 0.00021020547585264595,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    93,
+    139,
+    143,
+    138,
+    19453
+   ],
+   "mean_term_round": 6.9308
+  },
+  {
+   "threshold": 61.4375,
+   "accepted": 19011,
+   "accepted_of_candidates": 0.95055,
+   "accepted_of_all": 0.95055,
+   "errors": 4,
+   "ler": 0.00021040450265635686,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    93,
+    141,
+    145,
+    140,
+    19447
+   ],
+   "mean_term_round": 6.9302
+  },
+  {
+   "threshold": 61.6875,
+   "accepted": 18988,
+   "accepted_of_candidates": 0.9494,
+   "accepted_of_all": 0.9494,
+   "errors": 4,
+   "ler": 0.0002106593638087213,
+   "term_round_counts": [
+    0,
+    1,
+    33,
+    95,
+    145,
+    146,
+    144,
+    19436
+   ],
+   "mean_term_round": 6.9289
+  },
+  {
+   "threshold": 61.9375,
+   "accepted": 18958,
+   "accepted_of_candidates": 0.9479,
+   "accepted_of_all": 0.9479,
+   "errors": 4,
+   "ler": 0.00021099272075113408,
+   "term_round_counts": [
+    0,
+    1,
+    35,
+    99,
+    150,
+    148,
+    148,
+    19419
+   ],
+   "mean_term_round": 6.92645
+  },
+  {
+   "threshold": 62.125,
+   "accepted": 18940,
+   "accepted_of_candidates": 0.947,
+   "accepted_of_all": 0.947,
+   "errors": 4,
+   "ler": 0.00021119324181626187,
+   "term_round_counts": [
+    0,
+    1,
+    35,
+    100,
+    151,
+    153,
+    152,
+    19408
+   ],
+   "mean_term_round": 6.9254
+  },
+  {
+   "threshold": 62.3125,
+   "accepted": 18914,
+   "accepted_of_candidates": 0.9457,
+   "accepted_of_all": 0.9457,
+   "errors": 4,
+   "ler": 0.00021148355715343132,
+   "term_round_counts": [
+    0,
+    1,
+    36,
+    103,
+    152,
+    158,
+    156,
+    19394
+   ],
+   "mean_term_round": 6.9237
+  },
+  {
+   "threshold": 62.5625,
+   "accepted": 18875,
+   "accepted_of_candidates": 0.94375,
+   "accepted_of_all": 0.94375,
+   "errors": 4,
+   "ler": 0.0002119205298013245,
+   "term_round_counts": [
+    0,
+    1,
+    38,
+    107,
+    159,
+    166,
+    160,
+    19369
+   ],
+   "mean_term_round": 6.92035
+  },
+  {
+   "threshold": 62.75,
+   "accepted": 18860,
+   "accepted_of_candidates": 0.943,
+   "accepted_of_all": 0.943,
+   "errors": 4,
+   "ler": 0.00021208907741251324,
+   "term_round_counts": [
+    0,
+    1,
+    41,
+    108,
+    164,
+    168,
+    160,
+    19358
+   ],
+   "mean_term_round": 6.91845
+  },
+  {
+   "threshold": 63.0,
+   "accepted": 18814,
+   "accepted_of_candidates": 0.9407,
+   "accepted_of_all": 0.9407,
+   "errors": 4,
+   "ler": 0.00021260763261401084,
+   "term_round_counts": [
+    0,
+    1,
+    42,
+    116,
+    166,
+    177,
+    167,
+    19331
+   ],
+   "mean_term_round": 6.91505
+  },
+  {
+   "threshold": 63.1875,
+   "accepted": 18794,
+   "accepted_of_candidates": 0.9397,
+   "accepted_of_all": 0.9397,
+   "errors": 4,
+   "ler": 0.00021283388315419816,
+   "term_round_counts": [
+    0,
+    1,
+    45,
+    118,
+    167,
+    178,
+    171,
+    19320
+   ],
+   "mean_term_round": 6.91345
+  },
+  {
+   "threshold": 63.5,
+   "accepted": 18783,
+   "accepted_of_candidates": 0.93915,
+   "accepted_of_all": 0.93915,
+   "errors": 4,
+   "ler": 0.00021295852632699782,
+   "term_round_counts": [
+    0,
+    1,
+    48,
+    120,
+    169,
+    179,
+    172,
+    19311
+   ],
+   "mean_term_round": 6.91185
+  },
+  {
+   "threshold": 63.8125,
+   "accepted": 18779,
+   "accepted_of_candidates": 0.93895,
+   "accepted_of_all": 0.93895,
+   "errors": 4,
+   "ler": 0.0002130038873209436,
+   "term_round_counts": [
+    0,
+    1,
+    49,
+    123,
+    169,
+    179,
+    172,
+    19307
+   ],
+   "mean_term_round": 6.911
+  },
+  {
+   "threshold": 64.0625,
+   "accepted": 18774,
+   "accepted_of_candidates": 0.9387,
+   "accepted_of_all": 0.9387,
+   "errors": 4,
+   "ler": 0.0002130606157451795,
+   "term_round_counts": [
+    0,
+    1,
+    50,
+    124,
+    170,
+    179,
+    172,
+    19304
+   ],
+   "mean_term_round": 6.9104
+  },
+  {
+   "threshold": 64.375,
+   "accepted": 18767,
+   "accepted_of_candidates": 0.93835,
+   "accepted_of_all": 0.93835,
+   "errors": 4,
+   "ler": 0.00021314008632173495,
+   "term_round_counts": [
+    0,
+    1,
+    51,
+    126,
+    173,
+    179,
+    172,
+    19298
+   ],
+   "mean_term_round": 6.9093
+  },
+  {
+   "threshold": 64.875,
+   "accepted": 18762,
+   "accepted_of_candidates": 0.9381,
+   "accepted_of_all": 0.9381,
+   "errors": 4,
+   "ler": 0.00021319688732544505,
+   "term_round_counts": [
+    0,
+    1,
+    51,
+    127,
+    174,
+    180,
+    173,
+    19294
+   ],
+   "mean_term_round": 6.9088
+  },
+  {
+   "threshold": 65.5,
+   "accepted": 18758,
+   "accepted_of_candidates": 0.9379,
+   "accepted_of_all": 0.9379,
+   "errors": 4,
+   "ler": 0.00021324234993069622,
+   "term_round_counts": [
+    0,
+    1,
+    53,
+    128,
+    174,
+    180,
+    174,
+    19290
+   ],
+   "mean_term_round": 6.90805
+  },
+  {
+   "threshold": 66.25,
+   "accepted": 18755,
+   "accepted_of_candidates": 0.93775,
+   "accepted_of_all": 0.93775,
+   "errors": 4,
+   "ler": 0.00021327645961077046,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    129,
+    174,
+    181,
+    174,
+    19287
+   ],
+   "mean_term_round": 6.9075
+  },
+  {
+   "threshold": 66.4375,
+   "accepted": 18747,
+   "accepted_of_candidates": 0.93735,
+   "accepted_of_all": 0.93735,
+   "errors": 4,
+   "ler": 0.00021336747212887395,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    130,
+    174,
+    181,
+    176,
+    19284
+   ],
+   "mean_term_round": 6.9072
+  },
+  {
+   "threshold": 66.6875,
+   "accepted": 18740,
+   "accepted_of_candidates": 0.937,
+   "accepted_of_all": 0.937,
+   "errors": 4,
+   "ler": 0.00021344717182497332,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    130,
+    175,
+    181,
+    178,
+    19281
+   ],
+   "mean_term_round": 6.90695
+  },
+  {
+   "threshold": 67.25,
+   "accepted": 18729,
+   "accepted_of_candidates": 0.93645,
+   "accepted_of_all": 0.93645,
+   "errors": 4,
+   "ler": 0.00021357253457205403,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    131,
+    177,
+    181,
+    181,
+    19275
+   ],
+   "mean_term_round": 6.9063
+  },
+  {
+   "threshold": 67.5,
+   "accepted": 18718,
+   "accepted_of_candidates": 0.9359,
+   "accepted_of_all": 0.9359,
+   "errors": 4,
+   "ler": 0.00021369804466289135,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    131,
+    177,
+    183,
+    182,
+    19272
+   ],
+   "mean_term_round": 6.90605
+  },
+  {
+   "threshold": 67.6875,
+   "accepted": 18707,
+   "accepted_of_candidates": 0.93535,
+   "accepted_of_all": 0.93535,
+   "errors": 4,
+   "ler": 0.00021382370235740631,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    132,
+    177,
+    185,
+    184,
+    19267
+   ],
+   "mean_term_round": 6.90555
+  },
+  {
+   "threshold": 67.875,
+   "accepted": 18699,
+   "accepted_of_candidates": 0.93495,
+   "accepted_of_all": 0.93495,
+   "errors": 4,
+   "ler": 0.00021391518263008717,
+   "term_round_counts": [
+    0,
+    1,
+    54,
+    133,
+    178,
+    185,
+    186,
+    19263
+   ],
+   "mean_term_round": 6.9051
+  },
+  {
+   "threshold": 68.125,
+   "accepted": 18680,
+   "accepted_of_candidates": 0.934,
+   "accepted_of_all": 0.934,
+   "errors": 4,
+   "ler": 0.00021413276231263382,
+   "term_round_counts": [
+    0,
+    1,
+    55,
+    136,
+    181,
+    188,
+    186,
+    19253
+   ],
+   "mean_term_round": 6.9035
+  },
+  {
+   "threshold": 68.3125,
+   "accepted": 18663,
+   "accepted_of_candidates": 0.93315,
+   "accepted_of_all": 0.93315,
+   "errors": 4,
+   "ler": 0.00021432781439211274,
+   "term_round_counts": [
+    0,
+    1,
+    55,
+    138,
+    184,
+    189,
+    190,
+    19243
+   ],
+   "mean_term_round": 6.90235
+  },
+  {
+   "threshold": 68.5625,
+   "accepted": 18639,
+   "accepted_of_candidates": 0.93195,
+   "accepted_of_all": 0.93195,
+   "errors": 4,
+   "ler": 0.00021460378775685392,
+   "term_round_counts": [
+    0,
+    1,
+    57,
+    141,
+    187,
+    192,
+    195,
+    19227
+   ],
+   "mean_term_round": 6.90025
+  },
+  {
+   "threshold": 68.75,
+   "accepted": 18623,
+   "accepted_of_candidates": 0.93115,
+   "accepted_of_all": 0.93115,
+   "errors": 4,
+   "ler": 0.00021478816517209902,
+   "term_round_counts": [
+    0,
+    1,
+    57,
+    143,
+    189,
+    194,
+    196,
+    19220
+   ],
+   "mean_term_round": 6.8993
+  },
+  {
+   "threshold": 69.0,
+   "accepted": 18594,
+   "accepted_of_candidates": 0.9297,
+   "accepted_of_all": 0.9297,
+   "errors": 4,
+   "ler": 0.00021512315800795956,
+   "term_round_counts": [
+    0,
+    1,
+    58,
+    146,
+    192,
+    201,
+    201,
+    19201
+   ],
+   "mean_term_round": 6.89705
+  },
+  {
+   "threshold": 69.1875,
+   "accepted": 18577,
+   "accepted_of_candidates": 0.92885,
+   "accepted_of_all": 0.92885,
+   "errors": 4,
+   "ler": 0.00021532001937880175,
+   "term_round_counts": [
+    0,
+    1,
+    58,
+    147,
+    194,
+    204,
+    207,
+    19189
+   ],
+   "mean_term_round": 6.89595
+  },
+  {
+   "threshold": 69.375,
+   "accepted": 18548,
+   "accepted_of_candidates": 0.9274,
+   "accepted_of_all": 0.9274,
+   "errors": 4,
+   "ler": 0.00021565667457407807,
+   "term_round_counts": [
+    0,
+    1,
+    58,
+    149,
+    202,
+    208,
+    210,
+    19172
+   ],
+   "mean_term_round": 6.8938
+  },
+  {
+   "threshold": 69.625,
+   "accepted": 18525,
+   "accepted_of_candidates": 0.92625,
+   "accepted_of_all": 0.92625,
+   "errors": 4,
+   "ler": 0.00021592442645074225,
+   "term_round_counts": [
+    0,
+    1,
+    60,
+    152,
+    206,
+    214,
+    211,
+    19156
+   ],
+   "mean_term_round": 6.89145
+  },
+  {
+   "threshold": 69.8125,
+   "accepted": 18521,
+   "accepted_of_candidates": 0.92605,
+   "accepted_of_all": 0.92605,
+   "errors": 4,
+   "ler": 0.00021597105987797635,
+   "term_round_counts": [
+    0,
+    1,
+    61,
+    152,
+    206,
+    214,
+    211,
+    19155
+   ],
+   "mean_term_round": 6.8912
+  },
+  {
+   "threshold": 70.0625,
+   "accepted": 18515,
+   "accepted_of_candidates": 0.92575,
+   "accepted_of_all": 0.92575,
+   "errors": 4,
+   "ler": 0.00021604104779908182,
+   "term_round_counts": [
+    0,
+    1,
+    61,
+    153,
+    210,
+    214,
+    211,
+    19150
+   ],
+   "mean_term_round": 6.8904
+  },
+  {
+   "threshold": 70.5625,
+   "accepted": 18507,
+   "accepted_of_candidates": 0.92535,
+   "accepted_of_all": 0.92535,
+   "errors": 4,
+   "ler": 0.00021613443561895499,
+   "term_round_counts": [
+    0,
+    1,
+    63,
+    156,
+    211,
+    213,
+    211,
+    19145
+   ],
+   "mean_term_round": 6.88925
+  },
+  {
+   "threshold": 71.4375,
+   "accepted": 18502,
+   "accepted_of_candidates": 0.9251,
+   "accepted_of_all": 0.9251,
+   "errors": 4,
+   "ler": 0.00021619284401686305,
+   "term_round_counts": [
+    0,
+    1,
+    66,
+    156,
+    212,
+    213,
+    212,
+    19140
+   ],
+   "mean_term_round": 6.8883
+  },
+  {
+   "threshold": 72.25,
+   "accepted": 18497,
+   "accepted_of_candidates": 0.92485,
+   "accepted_of_all": 0.92485,
+   "errors": 4,
+   "ler": 0.00021625128399199871,
+   "term_round_counts": [
+    0,
+    1,
+    67,
+    156,
+    214,
+    213,
+    212,
+    19137
+   ],
+   "mean_term_round": 6.88775
+  },
+  {
+   "threshold": 72.5625,
+   "accepted": 18493,
+   "accepted_of_candidates": 0.92465,
+   "accepted_of_all": 0.92465,
+   "errors": 4,
+   "ler": 0.00021629805872492295,
+   "term_round_counts": [
+    0,
+    1,
+    68,
+    156,
+    214,
+    214,
+    214,
+    19133
+   ],
+   "mean_term_round": 6.8873
+  },
+  {
+   "threshold": 72.8125,
+   "accepted": 18489,
+   "accepted_of_candidates": 0.92445,
+   "accepted_of_all": 0.92445,
+   "errors": 4,
+   "ler": 0.0002163448536967927,
+   "term_round_counts": [
+    0,
+    1,
+    68,
+    157,
+    215,
+    214,
+    216,
+    19129
+   ],
+   "mean_term_round": 6.88685
+  },
+  {
+   "threshold": 73.0,
+   "accepted": 18483,
+   "accepted_of_candidates": 0.92415,
+   "accepted_of_all": 0.92415,
+   "errors": 4,
+   "ler": 0.00021641508413136395,
+   "term_round_counts": [
+    0,
+    1,
+    68,
+    158,
+    215,
+    216,
+    217,
+    19125
+   ],
+   "mean_term_round": 6.8864
+  },
+  {
+   "threshold": 73.25,
+   "accepted": 18476,
+   "accepted_of_candidates": 0.9238,
+   "accepted_of_all": 0.9238,
+   "errors": 4,
+   "ler": 0.00021649707728945658,
+   "term_round_counts": [
+    0,
+    1,
+    69,
+    159,
+    215,
+    216,
+    219,
+    19121
+   ],
+   "mean_term_round": 6.88585
+  },
+  {
+   "threshold": 73.5625,
+   "accepted": 18471,
+   "accepted_of_candidates": 0.92355,
+   "accepted_of_all": 0.92355,
+   "errors": 4,
+   "ler": 0.0002165556818797033,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    159,
+    216,
+    216,
+    219,
+    19119
+   ],
+   "mean_term_round": 6.88545
+  },
+  {
+   "threshold": 73.75,
+   "accepted": 18463,
+   "accepted_of_candidates": 0.92315,
+   "accepted_of_all": 0.92315,
+   "errors": 4,
+   "ler": 0.00021664951524670963,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    159,
+    217,
+    219,
+    221,
+    19113
+   ],
+   "mean_term_round": 6.8849
+  },
+  {
+   "threshold": 74.0,
+   "accepted": 18451,
+   "accepted_of_candidates": 0.92255,
+   "accepted_of_all": 0.92255,
+   "errors": 4,
+   "ler": 0.00021679041786353044,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    159,
+    218,
+    220,
+    224,
+    19108
+   ],
+   "mean_term_round": 6.8845
+  },
+  {
+   "threshold": 74.25,
+   "accepted": 18440,
+   "accepted_of_candidates": 0.922,
+   "accepted_of_all": 0.922,
+   "errors": 4,
+   "ler": 0.00021691973969631235,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    161,
+    218,
+    223,
+    226,
+    19101
+   ],
+   "mean_term_round": 6.8837
+  },
+  {
+   "threshold": 74.5,
+   "accepted": 18416,
+   "accepted_of_candidates": 0.9208,
+   "accepted_of_all": 0.9208,
+   "errors": 4,
+   "ler": 0.00021720243266724586,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    162,
+    221,
+    225,
+    235,
+    19086
+   ],
+   "mean_term_round": 6.8824
+  },
+  {
+   "threshold": 74.6875,
+   "accepted": 18397,
+   "accepted_of_candidates": 0.91985,
+   "accepted_of_all": 0.91985,
+   "errors": 4,
+   "ler": 0.00021742675436212425,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    163,
+    223,
+    228,
+    236,
+    19079
+   ],
+   "mean_term_round": 6.88155
+  },
+  {
+   "threshold": 74.875,
+   "accepted": 18381,
+   "accepted_of_candidates": 0.91905,
+   "accepted_of_all": 0.91905,
+   "errors": 4,
+   "ler": 0.00021761601653881726,
+   "term_round_counts": [
+    0,
+    1,
+    70,
+    164,
+    228,
+    229,
+    238,
+    19070
+   ],
+   "mean_term_round": 6.8804
+  },
+  {
+   "threshold": 75.125,
+   "accepted": 18356,
+   "accepted_of_candidates": 0.9178,
+   "accepted_of_all": 0.9178,
+   "errors": 4,
+   "ler": 0.00021791239921551536,
+   "term_round_counts": [
+    0,
+    1,
+    71,
+    166,
+    232,
+    232,
+    240,
+    19058
+   ],
+   "mean_term_round": 6.87875
+  },
+  {
+   "threshold": 75.3125,
+   "accepted": 18338,
+   "accepted_of_candidates": 0.9169,
+   "accepted_of_all": 0.9169,
+   "errors": 4,
+   "ler": 0.0002181262951248773,
+   "term_round_counts": [
+    0,
+    1,
+    71,
+    168,
+    236,
+    234,
+    242,
+    19048
+   ],
+   "mean_term_round": 6.87745
+  },
+  {
+   "threshold": 75.625,
+   "accepted": 18319,
+   "accepted_of_candidates": 0.91595,
+   "accepted_of_all": 0.91595,
+   "errors": 4,
+   "ler": 0.00021835253015994323,
+   "term_round_counts": [
+    0,
+    1,
+    73,
+    170,
+    238,
+    238,
+    244,
+    19036
+   ],
+   "mean_term_round": 6.87575
+  },
+  {
+   "threshold": 75.8125,
+   "accepted": 18303,
+   "accepted_of_candidates": 0.91515,
+   "accepted_of_all": 0.91515,
+   "errors": 4,
+   "ler": 0.00021854340818445065,
+   "term_round_counts": [
+    0,
+    1,
+    74,
+    170,
+    241,
+    240,
+    249,
+    19025
+   ],
+   "mean_term_round": 6.8746
+  },
+  {
+   "threshold": 76.0,
+   "accepted": 18299,
+   "accepted_of_candidates": 0.91495,
+   "accepted_of_all": 0.91495,
+   "errors": 4,
+   "ler": 0.00021859117984589322,
+   "term_round_counts": [
+    0,
+    1,
+    74,
+    170,
+    242,
+    240,
+    249,
+    19024
+   ],
+   "mean_term_round": 6.87445
+  },
+  {
+   "threshold": 76.375,
+   "accepted": 18292,
+   "accepted_of_candidates": 0.9146,
+   "accepted_of_all": 0.9146,
+   "errors": 4,
+   "ler": 0.00021867483052700635,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    172,
+    243,
+    240,
+    250,
+    19019
+   ],
+   "mean_term_round": 6.8736
+  },
+  {
+   "threshold": 76.625,
+   "accepted": 18289,
+   "accepted_of_candidates": 0.91445,
+   "accepted_of_all": 0.91445,
+   "errors": 4,
+   "ler": 0.00021871070042101809,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    172,
+    243,
+    242,
+    250,
+    19017
+   ],
+   "mean_term_round": 6.8734
+  },
+  {
+   "threshold": 77.3125,
+   "accepted": 18285,
+   "accepted_of_candidates": 0.91425,
+   "accepted_of_all": 0.91425,
+   "errors": 4,
+   "ler": 0.00021875854525567405,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    173,
+    245,
+    242,
+    251,
+    19013
+   ],
+   "mean_term_round": 6.87285
+  },
+  {
+   "threshold": 77.875,
+   "accepted": 18282,
+   "accepted_of_candidates": 0.9141,
+   "accepted_of_all": 0.9141,
+   "errors": 4,
+   "ler": 0.0002187944426211574,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    173,
+    247,
+    242,
+    251,
+    19011
+   ],
+   "mean_term_round": 6.87255
+  },
+  {
+   "threshold": 78.4375,
+   "accepted": 18278,
+   "accepted_of_candidates": 0.9139,
+   "accepted_of_all": 0.9139,
+   "errors": 4,
+   "ler": 0.000218842324105482,
+   "term_round_counts": [
+    0,
+    1,
+    75,
+    173,
+    248,
+    243,
+    251,
+    19009
+   ],
+   "mean_term_round": 6.8723
+  },
+  {
+   "threshold": 78.75,
+   "accepted": 18274,
+   "accepted_of_candidates": 0.9137,
+   "accepted_of_all": 0.9137,
+   "errors": 4,
+   "ler": 0.0002188902265513845,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    173,
+    248,
+    243,
+    251,
+    19006
+   ],
+   "mean_term_round": 6.8715
+  },
+  {
+   "threshold": 79.1875,
+   "accepted": 18271,
+   "accepted_of_candidates": 0.91355,
+   "accepted_of_all": 0.91355,
+   "errors": 4,
+   "ler": 0.00021892616715012863,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    173,
+    248,
+    244,
+    251,
+    19005
+   ],
+   "mean_term_round": 6.8714
+  },
+  {
+   "threshold": 79.6875,
+   "accepted": 18264,
+   "accepted_of_candidates": 0.9132,
+   "accepted_of_all": 0.9132,
+   "errors": 4,
+   "ler": 0.0002190100744634253,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    174,
+    248,
+    246,
+    253,
+    19000
+   ],
+   "mean_term_round": 6.8709
+  },
+  {
+   "threshold": 80.0,
+   "accepted": 18257,
+   "accepted_of_candidates": 0.91285,
+   "accepted_of_all": 0.91285,
+   "errors": 4,
+   "ler": 0.0002190940461192967,
+   "term_round_counts": [
+    0,
+    2,
+    77,
+    174,
+    248,
+    247,
+    257,
+    18995
+   ],
+   "mean_term_round": 6.8706
+  },
+  {
+   "threshold": 80.3125,
+   "accepted": 18250,
+   "accepted_of_candidates": 0.9125,
+   "accepted_of_all": 0.9125,
+   "errors": 4,
+   "ler": 0.00021917808219178083,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    175,
+    249,
+    247,
+    258,
+    18991
+   ],
+   "mean_term_round": 6.86995
+  },
+  {
+   "threshold": 80.5,
+   "accepted": 18244,
+   "accepted_of_candidates": 0.9122,
+   "accepted_of_all": 0.9122,
+   "errors": 4,
+   "ler": 0.00021925016443762334,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    176,
+    249,
+    249,
+    259,
+    18987
+   ],
+   "mean_term_round": 6.8695
+  },
+  {
+   "threshold": 80.6875,
+   "accepted": 18233,
+   "accepted_of_candidates": 0.91165,
+   "accepted_of_all": 0.91165,
+   "errors": 4,
+   "ler": 0.00021938243843580321,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    176,
+    250,
+    250,
+    262,
+    18982
+   ],
+   "mean_term_round": 6.8691
+  },
+  {
+   "threshold": 80.9375,
+   "accepted": 18219,
+   "accepted_of_candidates": 0.91095,
+   "accepted_of_all": 0.91095,
+   "errors": 3,
+   "ler": 0.00016466326362588507,
+   "term_round_counts": [
+    0,
+    2,
+    78,
+    177,
+    252,
+    252,
+    267,
+    18972
+   ],
+   "mean_term_round": 6.86815
+  },
+  {
+   "threshold": 81.1875,
+   "accepted": 18208,
+   "accepted_of_candidates": 0.9104,
+   "accepted_of_all": 0.9104,
+   "errors": 3,
+   "ler": 0.0001647627416520211,
+   "term_round_counts": [
+    0,
+    2,
+    79,
+    178,
+    252,
+    254,
+    269,
+    18966
+   ],
+   "mean_term_round": 6.8674
+  },
+  {
+   "threshold": 81.5,
+   "accepted": 18195,
+   "accepted_of_candidates": 0.90975,
+   "accepted_of_all": 0.90975,
+   "errors": 3,
+   "ler": 0.00016488046166529267,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    178,
+    253,
+    258,
+    272,
+    18957
+   ],
+   "mean_term_round": 6.86645
+  },
+  {
+   "threshold": 81.75,
+   "accepted": 18189,
+   "accepted_of_candidates": 0.90945,
+   "accepted_of_all": 0.90945,
+   "errors": 3,
+   "ler": 0.00016493485073396007,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    178,
+    254,
+    259,
+    275,
+    18952
+   ],
+   "mean_term_round": 6.86605
+  },
+  {
+   "threshold": 82.0,
+   "accepted": 18183,
+   "accepted_of_candidates": 0.90915,
+   "accepted_of_all": 0.90915,
+   "errors": 3,
+   "ler": 0.00016498927569707968,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    180,
+    254,
+    260,
+    275,
+    18949
+   ],
+   "mean_term_round": 6.86555
+  },
+  {
+   "threshold": 82.4375,
+   "accepted": 18170,
+   "accepted_of_candidates": 0.9085,
+   "accepted_of_all": 0.9085,
+   "errors": 3,
+   "ler": 0.0001651073197578426,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    181,
+    256,
+    263,
+    275,
+    18943
+   ],
+   "mean_term_round": 6.86475
+  },
+  {
+   "threshold": 82.75,
+   "accepted": 18163,
+   "accepted_of_candidates": 0.90815,
+   "accepted_of_all": 0.90815,
+   "errors": 3,
+   "ler": 0.00016517095193525297,
+   "term_round_counts": [
+    0,
+    2,
+    80,
+    181,
+    257,
+    264,
+    276,
+    18940
+   ],
+   "mean_term_round": 6.86445
+  },
+  {
+   "threshold": 84.0625,
+   "accepted": 18158,
+   "accepted_of_candidates": 0.9079,
+   "accepted_of_all": 0.9079,
+   "errors": 3,
+   "ler": 0.00016521643352792158,
+   "term_round_counts": [
+    0,
+    2,
+    81,
+    182,
+    257,
+    265,
+    277,
+    18936
+   ],
+   "mean_term_round": 6.86385
+  },
+  {
+   "threshold": 84.4375,
+   "accepted": 18155,
+   "accepted_of_candidates": 0.90775,
+   "accepted_of_all": 0.90775,
+   "errors": 3,
+   "ler": 0.00016524373450839988,
+   "term_round_counts": [
+    0,
+    2,
+    81,
+    184,
+    257,
+    265,
+    277,
+    18934
+   ],
+   "mean_term_round": 6.86345
+  },
+  {
+   "threshold": 84.75,
+   "accepted": 18150,
+   "accepted_of_candidates": 0.9075,
+   "accepted_of_all": 0.9075,
+   "errors": 3,
+   "ler": 0.00016528925619834712,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    185,
+    259,
+    266,
+    277,
+    18929
+   ],
+   "mean_term_round": 6.8626
+  },
+  {
+   "threshold": 85.3125,
+   "accepted": 18147,
+   "accepted_of_candidates": 0.90735,
+   "accepted_of_all": 0.90735,
+   "errors": 3,
+   "ler": 0.00016531658125309968,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    185,
+    260,
+    266,
+    277,
+    18928
+   ],
+   "mean_term_round": 6.86245
+  },
+  {
+   "threshold": 86.1875,
+   "accepted": 18143,
+   "accepted_of_candidates": 0.90715,
+   "accepted_of_all": 0.90715,
+   "errors": 3,
+   "ler": 0.00016535302871630933,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    185,
+    261,
+    267,
+    276,
+    18927
+   ],
+   "mean_term_round": 6.86225
+  },
+  {
+   "threshold": 86.4375,
+   "accepted": 18134,
+   "accepted_of_candidates": 0.9067,
+   "accepted_of_all": 0.9067,
+   "errors": 3,
+   "ler": 0.00016543509429800375,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    186,
+    263,
+    267,
+    278,
+    18922
+   ],
+   "mean_term_round": 6.86165
+  },
+  {
+   "threshold": 86.625,
+   "accepted": 18128,
+   "accepted_of_candidates": 0.9064,
+   "accepted_of_all": 0.9064,
+   "errors": 3,
+   "ler": 0.00016548984995586939,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    186,
+    263,
+    267,
+    278,
+    18922
+   ],
+   "mean_term_round": 6.86165
+  },
+  {
+   "threshold": 86.9375,
+   "accepted": 18123,
+   "accepted_of_candidates": 0.90615,
+   "accepted_of_all": 0.90615,
+   "errors": 3,
+   "ler": 0.00016553550736633007,
+   "term_round_counts": [
+    0,
+    2,
+    82,
+    186,
+    263,
+    267,
+    279,
+    18921
+   ],
+   "mean_term_round": 6.8616
+  },
+  {
+   "threshold": 87.125,
+   "accepted": 18119,
+   "accepted_of_candidates": 0.90595,
+   "accepted_of_all": 0.90595,
+   "errors": 3,
+   "ler": 0.00016557205143771732,
+   "term_round_counts": [
+    0,
+    2,
+    83,
+    187,
+    264,
+    267,
+    279,
+    18918
+   ],
+   "mean_term_round": 6.861
+  },
+  {
+   "threshold": 87.3125,
+   "accepted": 18114,
+   "accepted_of_candidates": 0.9057,
+   "accepted_of_all": 0.9057,
+   "errors": 3,
+   "ler": 0.00016561775422325274,
+   "term_round_counts": [
+    0,
+    2,
+    84,
+    187,
+    265,
+    269,
+    279,
+    18914
+   ],
+   "mean_term_round": 6.8604
+  },
+  {
+   "threshold": 87.625,
+   "accepted": 18103,
+   "accepted_of_candidates": 0.90515,
+   "accepted_of_all": 0.90515,
+   "errors": 3,
+   "ler": 0.00016571838921725681,
+   "term_round_counts": [
+    0,
+    2,
+    84,
+    187,
+    265,
+    272,
+    281,
+    18909
+   ],
+   "mean_term_round": 6.86
+  },
+  {
+   "threshold": 87.8125,
+   "accepted": 18085,
+   "accepted_of_candidates": 0.90425,
+   "accepted_of_all": 0.90425,
+   "errors": 3,
+   "ler": 0.00016588332872546308,
+   "term_round_counts": [
+    0,
+    2,
+    85,
+    189,
+    267,
+    275,
+    282,
+    18900
+   ],
+   "mean_term_round": 6.8587
+  },
+  {
+   "threshold": 88.0625,
+   "accepted": 18073,
+   "accepted_of_candidates": 0.90365,
+   "accepted_of_all": 0.90365,
+   "errors": 3,
+   "ler": 0.00016599347092347702,
+   "term_round_counts": [
+    0,
+    2,
+    85,
+    191,
+    271,
+    276,
+    285,
+    18890
+   ],
+   "mean_term_round": 6.85745
+  },
+  {
+   "threshold": 88.375,
+   "accepted": 18062,
+   "accepted_of_candidates": 0.9031,
+   "accepted_of_all": 0.9031,
+   "errors": 3,
+   "ler": 0.00016609456317129886,
+   "term_round_counts": [
+    0,
+    2,
+    85,
+    193,
+    271,
+    277,
+    288,
+    18884
+   ],
+   "mean_term_round": 6.8568
+  },
+  {
+   "threshold": 88.6875,
+   "accepted": 18055,
+   "accepted_of_candidates": 0.90275,
+   "accepted_of_all": 0.90275,
+   "errors": 3,
+   "ler": 0.00016615895873719192,
+   "term_round_counts": [
+    0,
+    2,
+    87,
+    194,
+    271,
+    278,
+    289,
+    18879
+   ],
+   "mean_term_round": 6.85595
+  },
+  {
+   "threshold": 89.125,
+   "accepted": 18050,
+   "accepted_of_candidates": 0.9025,
+   "accepted_of_all": 0.9025,
+   "errors": 3,
+   "ler": 0.0001662049861495845,
+   "term_round_counts": [
+    0,
+    2,
+    87,
+    194,
+    271,
+    279,
+    291,
+    18876
+   ],
+   "mean_term_round": 6.85575
+  },
+  {
+   "threshold": 90.0625,
+   "accepted": 18046,
+   "accepted_of_candidates": 0.9023,
+   "accepted_of_all": 0.9023,
+   "errors": 3,
+   "ler": 0.0001662418264435332,
+   "term_round_counts": [
+    0,
+    2,
+    88,
+    195,
+    271,
+    280,
+    292,
+    18872
+   ],
+   "mean_term_round": 6.85515
+  },
+  {
+   "threshold": 90.5625,
+   "accepted": 18041,
+   "accepted_of_candidates": 0.90205,
+   "accepted_of_all": 0.90205,
+   "errors": 3,
+   "ler": 0.00016628789978382572,
+   "term_round_counts": [
+    0,
+    2,
+    89,
+    197,
+    271,
+    279,
+    292,
+    18870
+   ],
+   "mean_term_round": 6.8546
+  },
+  {
+   "threshold": 91.3125,
+   "accepted": 18038,
+   "accepted_of_candidates": 0.9019,
+   "accepted_of_all": 0.9019,
+   "errors": 3,
+   "ler": 0.00016631555604834238,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    197,
+    271,
+    279,
+    292,
+    18868
+   ],
+   "mean_term_round": 6.8541
+  },
+  {
+   "threshold": 91.75,
+   "accepted": 18033,
+   "accepted_of_candidates": 0.90165,
+   "accepted_of_all": 0.90165,
+   "errors": 3,
+   "ler": 0.00016636167027116953,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    272,
+    279,
+    293,
+    18865
+   ],
+   "mean_term_round": 6.8537
+  },
+  {
+   "threshold": 92.25,
+   "accepted": 18029,
+   "accepted_of_candidates": 0.90145,
+   "accepted_of_all": 0.90145,
+   "errors": 3,
+   "ler": 0.0001663985800654501,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    272,
+    280,
+    294,
+    18863
+   ],
+   "mean_term_round": 6.85355
+  },
+  {
+   "threshold": 92.8125,
+   "accepted": 18025,
+   "accepted_of_candidates": 0.90125,
+   "accepted_of_all": 0.90125,
+   "errors": 3,
+   "ler": 0.00016643550624133148,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    273,
+    282,
+    294,
+    18860
+   ],
+   "mean_term_round": 6.8532
+  },
+  {
+   "threshold": 93.25,
+   "accepted": 18018,
+   "accepted_of_candidates": 0.9009,
+   "accepted_of_all": 0.9009,
+   "errors": 3,
+   "ler": 0.0001665001665001665,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    273,
+    282,
+    296,
+    18858
+   ],
+   "mean_term_round": 6.8531
+  },
+  {
+   "threshold": 93.5,
+   "accepted": 18011,
+   "accepted_of_candidates": 0.90055,
+   "accepted_of_all": 0.90055,
+   "errors": 3,
+   "ler": 0.00016656487701959913,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    274,
+    284,
+    297,
+    18854
+   ],
+   "mean_term_round": 6.8527
+  },
+  {
+   "threshold": 93.8125,
+   "accepted": 18007,
+   "accepted_of_candidates": 0.90035,
+   "accepted_of_all": 0.90035,
+   "errors": 3,
+   "ler": 0.00016660187704781474,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    274,
+    284,
+    297,
+    18854
+   ],
+   "mean_term_round": 6.8527
+  },
+  {
+   "threshold": 94.0,
+   "accepted": 18004,
+   "accepted_of_candidates": 0.9002,
+   "accepted_of_all": 0.9002,
+   "errors": 3,
+   "ler": 0.00016662963785825372,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    198,
+    274,
+    285,
+    298,
+    18852
+   ],
+   "mean_term_round": 6.85255
+  },
+  {
+   "threshold": 94.1875,
+   "accepted": 17998,
+   "accepted_of_candidates": 0.8999,
+   "accepted_of_all": 0.8999,
+   "errors": 3,
+   "ler": 0.000166685187243027,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    199,
+    275,
+    287,
+    298,
+    18848
+   ],
+   "mean_term_round": 6.852
+  },
+  {
+   "threshold": 94.5625,
+   "accepted": 17987,
+   "accepted_of_candidates": 0.89935,
+   "accepted_of_all": 0.89935,
+   "errors": 3,
+   "ler": 0.00016678712403402456,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    199,
+    277,
+    290,
+    300,
+    18841
+   ],
+   "mean_term_round": 6.8513
+  },
+  {
+   "threshold": 94.75,
+   "accepted": 17982,
+   "accepted_of_candidates": 0.8991,
+   "accepted_of_all": 0.8991,
+   "errors": 3,
+   "ler": 0.0001668335001668335,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    200,
+    278,
+    291,
+    300,
+    18838
+   ],
+   "mean_term_round": 6.85085
+  },
+  {
+   "threshold": 95.0625,
+   "accepted": 17976,
+   "accepted_of_candidates": 0.8988,
+   "accepted_of_all": 0.8988,
+   "errors": 3,
+   "ler": 0.00016688918558077436,
+   "term_round_counts": [
+    0,
+    2,
+    91,
+    201,
+    278,
+    292,
+    302,
+    18834
+   ],
+   "mean_term_round": 6.85045
+  },
+  {
+   "threshold": 95.5,
+   "accepted": 17972,
+   "accepted_of_candidates": 0.8986,
+   "accepted_of_all": 0.8986,
+   "errors": 3,
+   "ler": 0.00016692632984642778,
+   "term_round_counts": [
+    0,
+    2,
+    92,
+    202,
+    279,
+    293,
+    302,
+    18830
+   ],
+   "mean_term_round": 6.84975
+  },
+  {
+   "threshold": 96.0625,
+   "accepted": 17968,
+   "accepted_of_candidates": 0.8984,
+   "accepted_of_all": 0.8984,
+   "errors": 3,
+   "ler": 0.00016696349065004453,
+   "term_round_counts": [
+    0,
+    2,
+    93,
+    203,
+    279,
+    293,
+    302,
+    18828
+   ],
+   "mean_term_round": 6.8493
+  },
+  {
+   "threshold": 96.9375,
+   "accepted": 17964,
+   "accepted_of_candidates": 0.8982,
+   "accepted_of_all": 0.8982,
+   "errors": 3,
+   "ler": 0.00016700066800267202,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    204,
+    279,
+    293,
+    303,
+    18825
+   ],
+   "mean_term_round": 6.8488
+  },
+  {
+   "threshold": 97.9375,
+   "accepted": 17960,
+   "accepted_of_candidates": 0.898,
+   "accepted_of_all": 0.898,
+   "errors": 3,
+   "ler": 0.00016703786191536748,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    206,
+    279,
+    293,
+    304,
+    18822
+   ],
+   "mean_term_round": 6.84835
+  },
+  {
+   "threshold": 98.8125,
+   "accepted": 17956,
+   "accepted_of_candidates": 0.8978,
+   "accepted_of_all": 0.8978,
+   "errors": 2,
+   "ler": 0.00011138338159946537,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    207,
+    279,
+    295,
+    304,
+    18819
+   ],
+   "mean_term_round": 6.84795
+  },
+  {
+   "threshold": 99.0,
+   "accepted": 17951,
+   "accepted_of_candidates": 0.89755,
+   "accepted_of_all": 0.89755,
+   "errors": 2,
+   "ler": 0.00011141440588268063,
+   "term_round_counts": [
+    0,
+    2,
+    94,
+    207,
+    279,
+    296,
+    307,
+    18815
+   ],
+   "mean_term_round": 6.8477
+  },
+  {
+   "threshold": 99.25,
+   "accepted": 17946,
+   "accepted_of_candidates": 0.8973,
+   "accepted_of_all": 0.8973,
+   "errors": 2,
+   "ler": 0.00011144544745347152,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    296,
+    307,
+    18813
+   ],
+   "mean_term_round": 6.8473
+  },
+  {
+   "threshold": 99.625,
+   "accepted": 17942,
+   "accepted_of_candidates": 0.8971,
+   "accepted_of_all": 0.8971,
+   "errors": 2,
+   "ler": 0.00011147029316687103,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    297,
+    307,
+    18812
+   ],
+   "mean_term_round": 6.8472
+  },
+  {
+   "threshold": 99.9375,
+   "accepted": 17938,
+   "accepted_of_candidates": 0.8969,
+   "accepted_of_all": 0.8969,
+   "errors": 2,
+   "ler": 0.0001114951499609767,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    298,
+    307,
+    18811
+   ],
+   "mean_term_round": 6.8471
+  },
+  {
+   "threshold": 100.25,
+   "accepted": 17931,
+   "accepted_of_candidates": 0.89655,
+   "accepted_of_all": 0.89655,
+   "errors": 2,
+   "ler": 0.00011153867603591545,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    207,
+    280,
+    300,
+    309,
+    18807
+   ],
+   "mean_term_round": 6.8468
+  },
+  {
+   "threshold": 100.5625,
+   "accepted": 17926,
+   "accepted_of_candidates": 0.8963,
+   "accepted_of_all": 0.8963,
+   "errors": 2,
+   "ler": 0.00011156978690170702,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    208,
+    280,
+    301,
+    309,
+    18805
+   ],
+   "mean_term_round": 6.8465
+  },
+  {
+   "threshold": 100.875,
+   "accepted": 17920,
+   "accepted_of_candidates": 0.896,
+   "accepted_of_all": 0.896,
+   "errors": 2,
+   "ler": 0.00011160714285714285,
+   "term_round_counts": [
+    0,
+    2,
+    95,
+    209,
+    281,
+    301,
+    309,
+    18803
+   ],
+   "mean_term_round": 6.84615
+  },
+  {
+   "threshold": 101.0625,
+   "accepted": 17914,
+   "accepted_of_candidates": 0.8957,
+   "accepted_of_all": 0.8957,
+   "errors": 2,
+   "ler": 0.00011164452383610584,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    209,
+    282,
+    304,
+    311,
+    18796
+   ],
+   "mean_term_round": 6.84535
+  },
+  {
+   "threshold": 101.25,
+   "accepted": 17910,
+   "accepted_of_candidates": 0.8955,
+   "accepted_of_all": 0.8955,
+   "errors": 2,
+   "ler": 0.00011166945840312674,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    209,
+    282,
+    305,
+    311,
+    18795
+   ],
+   "mean_term_round": 6.84525
+  },
+  {
+   "threshold": 102.375,
+   "accepted": 17905,
+   "accepted_of_candidates": 0.89525,
+   "accepted_of_all": 0.89525,
+   "errors": 2,
+   "ler": 0.0001117006422786931,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    210,
+    285,
+    306,
+    311,
+    18790
+   ],
+   "mean_term_round": 6.8445
+  },
+  {
+   "threshold": 103.25,
+   "accepted": 17902,
+   "accepted_of_candidates": 0.8951,
+   "accepted_of_all": 0.8951,
+   "errors": 2,
+   "ler": 0.00011171936096525528,
+   "term_round_counts": [
+    0,
+    2,
+    96,
+    210,
+    286,
+    307,
+    312,
+    18787
+   ],
+   "mean_term_round": 6.8442
+  },
+  {
+   "threshold": 104.0,
+   "accepted": 17896,
+   "accepted_of_candidates": 0.8948,
+   "accepted_of_all": 0.8948,
+   "errors": 2,
+   "ler": 0.00011175681716584712,
+   "term_round_counts": [
+    0,
+    2,
+    97,
+    212,
+    286,
+    308,
+    312,
+    18783
+   ],
+   "mean_term_round": 6.84345
+  },
+  {
+   "threshold": 104.875,
+   "accepted": 17893,
+   "accepted_of_candidates": 0.89465,
+   "accepted_of_all": 0.89465,
+   "errors": 2,
+   "ler": 0.00011177555468619013,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    212,
+    286,
+    308,
+    312,
+    18782
+   ],
+   "mean_term_round": 6.8432
+  },
+  {
+   "threshold": 105.625,
+   "accepted": 17889,
+   "accepted_of_candidates": 0.89445,
+   "accepted_of_all": 0.89445,
+   "errors": 2,
+   "ler": 0.00011180054782268433,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    213,
+    287,
+    308,
+    312,
+    18780
+   ],
+   "mean_term_round": 6.84285
+  },
+  {
+   "threshold": 106.4375,
+   "accepted": 17885,
+   "accepted_of_candidates": 0.89425,
+   "accepted_of_all": 0.89425,
+   "errors": 2,
+   "ler": 0.00011182555213866368,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    213,
+    287,
+    309,
+    313,
+    18778
+   ],
+   "mean_term_round": 6.8427
+  },
+  {
+   "threshold": 106.875,
+   "accepted": 17881,
+   "accepted_of_candidates": 0.89405,
+   "accepted_of_all": 0.89405,
+   "errors": 2,
+   "ler": 0.00011185056764163078,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    213,
+    288,
+    309,
+    313,
+    18777
+   ],
+   "mean_term_round": 6.84255
+  },
+  {
+   "threshold": 107.125,
+   "accepted": 17877,
+   "accepted_of_candidates": 0.89385,
+   "accepted_of_all": 0.89385,
+   "errors": 2,
+   "ler": 0.00011187559433909493,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    214,
+    288,
+    309,
+    314,
+    18775
+   ],
+   "mean_term_round": 6.8423
+  },
+  {
+   "threshold": 107.4375,
+   "accepted": 17872,
+   "accepted_of_candidates": 0.8936,
+   "accepted_of_all": 0.8936,
+   "errors": 2,
+   "ler": 0.00011190689346463742,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    216,
+    289,
+    309,
+    314,
+    18772
+   ],
+   "mean_term_round": 6.84175
+  },
+  {
+   "threshold": 108.4375,
+   "accepted": 17868,
+   "accepted_of_candidates": 0.8934,
+   "accepted_of_all": 0.8934,
+   "errors": 2,
+   "ler": 0.00011193194537721066,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    217,
+    289,
+    311,
+    314,
+    18769
+   ],
+   "mean_term_round": 6.84135
+  },
+  {
+   "threshold": 108.9375,
+   "accepted": 17863,
+   "accepted_of_candidates": 0.89315,
+   "accepted_of_all": 0.89315,
+   "errors": 2,
+   "ler": 0.0001119632760454571,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    218,
+    291,
+    311,
+    314,
+    18766
+   ],
+   "mean_term_round": 6.84085
+  },
+  {
+   "threshold": 111.125,
+   "accepted": 17860,
+   "accepted_of_candidates": 0.893,
+   "accepted_of_all": 0.893,
+   "errors": 2,
+   "ler": 0.00011198208286674133,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    218,
+    291,
+    311,
+    315,
+    18765
+   ],
+   "mean_term_round": 6.8408
+  },
+  {
+   "threshold": 111.6875,
+   "accepted": 17855,
+   "accepted_of_candidates": 0.89275,
+   "accepted_of_all": 0.89275,
+   "errors": 2,
+   "ler": 0.00011201344161299356,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    311,
+    316,
+    18762
+   ],
+   "mean_term_round": 6.8404
+  },
+  {
+   "threshold": 112.4375,
+   "accepted": 17850,
+   "accepted_of_candidates": 0.8925,
+   "accepted_of_all": 0.8925,
+   "errors": 2,
+   "ler": 0.00011204481792717087,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    312,
+    316,
+    18761
+   ],
+   "mean_term_round": 6.8403
+  },
+  {
+   "threshold": 112.875,
+   "accepted": 17844,
+   "accepted_of_candidates": 0.8922,
+   "accepted_of_all": 0.8922,
+   "errors": 2,
+   "ler": 0.00011208249271463797,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    313,
+    317,
+    18759
+   ],
+   "mean_term_round": 6.84015
+  },
+  {
+   "threshold": 113.3125,
+   "accepted": 17841,
+   "accepted_of_candidates": 0.89205,
+   "accepted_of_all": 0.89205,
+   "errors": 2,
+   "ler": 0.00011210133961100834,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    292,
+    314,
+    318,
+    18757
+   ],
+   "mean_term_round": 6.84
+  },
+  {
+   "threshold": 113.6875,
+   "accepted": 17838,
+   "accepted_of_candidates": 0.8919,
+   "accepted_of_all": 0.8919,
+   "errors": 2,
+   "ler": 0.0001121201928467317,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    219,
+    293,
+    314,
+    318,
+    18756
+   ],
+   "mean_term_round": 6.83985
+  },
+  {
+   "threshold": 115.1875,
+   "accepted": 17834,
+   "accepted_of_candidates": 0.8917,
+   "accepted_of_all": 0.8917,
+   "errors": 2,
+   "ler": 0.000112145340361108,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    294,
+    316,
+    318,
+    18752
+   ],
+   "mean_term_round": 6.8393
+  },
+  {
+   "threshold": 117.6875,
+   "accepted": 17831,
+   "accepted_of_candidates": 0.89155,
+   "accepted_of_all": 0.89155,
+   "errors": 2,
+   "ler": 0.00011216420840109921,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    294,
+    316,
+    318,
+    18752
+   ],
+   "mean_term_round": 6.8393
+  },
+  {
+   "threshold": 118.0625,
+   "accepted": 17827,
+   "accepted_of_candidates": 0.89135,
+   "accepted_of_all": 0.89135,
+   "errors": 2,
+   "ler": 0.00011218937566612442,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    294,
+    318,
+    318,
+    18750
+   ],
+   "mean_term_round": 6.8391
+  },
+  {
+   "threshold": 118.6875,
+   "accepted": 17823,
+   "accepted_of_candidates": 0.89115,
+   "accepted_of_all": 0.89115,
+   "errors": 2,
+   "ler": 0.00011221455422768333,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    295,
+    318,
+    318,
+    18749
+   ],
+   "mean_term_round": 6.83895
+  },
+  {
+   "threshold": 119.125,
+   "accepted": 17820,
+   "accepted_of_candidates": 0.891,
+   "accepted_of_all": 0.891,
+   "errors": 2,
+   "ler": 0.0001122334455667789,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    296,
+    320,
+    318,
+    18746
+   ],
+   "mean_term_round": 6.8386
+  },
+  {
+   "threshold": 119.5,
+   "accepted": 17815,
+   "accepted_of_candidates": 0.89075,
+   "accepted_of_all": 0.89075,
+   "errors": 2,
+   "ler": 0.00011226494527083918,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    220,
+    299,
+    320,
+    318,
+    18743
+   ],
+   "mean_term_round": 6.83815
+  },
+  {
+   "threshold": 120.0,
+   "accepted": 17812,
+   "accepted_of_candidates": 0.8906,
+   "accepted_of_all": 0.8906,
+   "errors": 2,
+   "ler": 0.00011228385358185493,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    221,
+    299,
+    321,
+    318,
+    18741
+   ],
+   "mean_term_round": 6.83785
+  },
+  {
+   "threshold": 120.75,
+   "accepted": 17808,
+   "accepted_of_candidates": 0.8904,
+   "accepted_of_all": 0.8904,
+   "errors": 2,
+   "ler": 0.00011230907457322552,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    221,
+    299,
+    322,
+    318,
+    18740
+   ],
+   "mean_term_round": 6.83775
+  },
+  {
+   "threshold": 124.5,
+   "accepted": 17805,
+   "accepted_of_candidates": 0.89025,
+   "accepted_of_all": 0.89025,
+   "errors": 2,
+   "ler": 0.00011232799775344005,
+   "term_round_counts": [
+    0,
+    2,
+    98,
+    221,
+    300,
+    322,
+    319,
+    18738
+   ],
+   "mean_term_round": 6.83755
+  },
+  {
+   "threshold": 125.8125,
+   "accepted": 17801,
+   "accepted_of_candidates": 0.89005,
+   "accepted_of_all": 0.89005,
+   "errors": 2,
+   "ler": 0.00011235323858210213,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    301,
+    322,
+    319,
+    18736
+   ],
+   "mean_term_round": 6.83715
+  },
+  {
+   "threshold": 128.9375,
+   "accepted": 17798,
+   "accepted_of_candidates": 0.8899,
+   "accepted_of_all": 0.8899,
+   "errors": 2,
+   "ler": 0.0001123721766490617,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    301,
+    323,
+    320,
+    18734
+   ],
+   "mean_term_round": 6.837
+  },
+  {
+   "threshold": 132.8125,
+   "accepted": 17795,
+   "accepted_of_candidates": 0.88975,
+   "accepted_of_all": 0.88975,
+   "errors": 2,
+   "ler": 0.00011239112110143299,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    302,
+    323,
+    320,
+    18733
+   ],
+   "mean_term_round": 6.83685
+  },
+  {
+   "threshold": 137.5,
+   "accepted": 17791,
+   "accepted_of_candidates": 0.88955,
+   "accepted_of_all": 0.88955,
+   "errors": 2,
+   "ler": 0.00011241639030970715,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    221,
+    302,
+    324,
+    321,
+    18731
+   ],
+   "mean_term_round": 6.8367
+  },
+  {
+   "threshold": 144.625,
+   "accepted": 17788,
+   "accepted_of_candidates": 0.8894,
+   "accepted_of_all": 0.8894,
+   "errors": 2,
+   "ler": 0.00011243534967393749,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    321,
+    18729
+   ],
+   "mean_term_round": 6.8364
+  },
+  {
+   "threshold": 175.125,
+   "accepted": 17784,
+   "accepted_of_candidates": 0.8892,
+   "accepted_of_all": 0.8892,
+   "errors": 2,
+   "ler": 0.00011246063877642825,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    322,
+    18728
+   ],
+   "mean_term_round": 6.83635
+  },
+  {
+   "threshold": 200.125,
+   "accepted": 17781,
+   "accepted_of_candidates": 0.88905,
+   "accepted_of_all": 0.88905,
+   "errors": 2,
+   "ler": 0.00011247961307013104,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    322,
+    18728
+   ],
+   "mean_term_round": 6.83635
+  },
+  {
+   "threshold": Infinity,
+   "accepted": 17780,
+   "accepted_of_candidates": 0.889,
+   "accepted_of_all": 0.889,
+   "errors": 2,
+   "ler": 0.0001124859392575928,
+   "term_round_counts": [
+    0,
+    2,
+    99,
+    222,
+    302,
+    325,
+    323,
+    18727
+   ],
+   "mean_term_round": 6.8363
+  }
+ ],
+ "tier2": null,
+ "created": "2026-11-02T22:50:44"
+}

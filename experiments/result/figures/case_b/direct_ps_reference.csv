@@ -1,0 +1,9 @@
+circuit,cell,view,mask,rounds,accepted,errors,rejected,reject_pct,ler_accepted,mean_reject_round,rounds_saved_pct
+"Colour+surface 3/9, p = 0.0005",cultivation_d3d9r0p0.0005,s1_n2000000,protocol,8,1590760,691,409240,20.462000,4.343836e-04,2.279643,71.5045
+"Colour+surface 3/9, p = 0.0007",cultivation_d3d9r0p0.0007,s1_n1000000,protocol,8,726357,693,273643,27.364300,9.540763e-04,2.244936,71.9383
+"Colour+surface 3/9, p = 0.001",cultivation_d3d9r0p0.001,s1_n1000000,protocol,8,633127,1404,366873,36.687300,2.217565e-03,2.205551,72.4306
+"Colour+surface 3/9, p = 0.0015",cultivation_d3d9r0p0.0015,s1_n1000000,protocol,8,503780,3040,496220,49.622000,6.034380e-03,2.126130,73.4234
+"Colour+surface 3/9, p = 0.002",cultivation_d3d9r0p0.002,s1_n500000,protocol,8,200579,2543,299421,59.884200,1.267830e-02,2.050618,74.3673
+Colour+surface 5/11,cultivation_d5d11r0p0.001,s1_n1000000,protocol,16,116634,30,883366,88.336600,2.572149e-04,5.162171,67.7364
+Fold-transversal f3,fold_f3p0.001,s1_n2000000,protocol,8,1332617,2693,667383,33.369150,2.020836e-03,2.582429,67.7196
+Fold-transversal f5,fold_f5p0.001,s1_n2000000,protocol,16,529021,266,1470979,73.548950,5.028156e-04,4.913827,69.2886

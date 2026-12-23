@@ -1,0 +1,240 @@
+{
+ "circuit": "surface_d3r3p0.001.stim",
+ "config": "config_b16_m4_q16.json",
+ "mem_format": "bin",
+ "layout": "physical",
+ "grow_tables": true,
+ "circuit_stats": {
+  "source": "protocols/surface_code_memory/stim_circuit/surface_d3r3p0.001.stim",
+  "n_det": 24,
+  "n_fault": 219,
+  "n_obs": 1,
+  "max_fault_degree": 4,
+  "max_check_degree": 48,
+  "total_rounds": 4,
+  "time_round_source": "dem-coords",
+  "time_round_check": null,
+  "n_logical_check_nodes": 0
+ },
+ "partition": {
+  "banks": 8,
+  "ports_per_bank": 1,
+  "max_depth": 3,
+  "min_depth": 3,
+  "width": 24,
+  "n_checks": 24,
+  "n_holes": 0,
+  "padding_frac": 0.0,
+  "bank_depths": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "lower_bound": 4,
+  "status": "OPTIMAL",
+  "reproducible": true,
+  "solve_time": 0.036932532209903,
+  "objective": 3
+ },
+ "engine": {
+  "max_bits_per_step": 4,
+  "max_clusters": 24,
+  "quant": {
+   "frac_bits": 4,
+   "weight_bits": 16,
+   "vw_bits": 16,
+   "gap_bits": 16
+  }
+ },
+ "memories": {
+  "fault_to_checks": {
+   "generated": true,
+   "indexed_by": "fault",
+   "banks": 1,
+   "depth": 219,
+   "word_bits": 24,
+   "total_bits": 5256,
+   "entry": {
+    "slots": 4,
+    "slot_bits": 6,
+    "valid_bit_pos": 0,
+    "index_bit_pos": 1,
+    "index_bits": 5,
+    "slot0_at_lsb": true,
+    "word_bits": 24
+   }
+  },
+  "M_T": {
+   "generated": false,
+   "indexed_by": "check",
+   "banks": 8,
+   "depth": 3,
+   "word_bits": 24,
+   "total_bits": 576,
+   "addressing": {
+    "bank_bits": 3,
+    "offset_bits": 2,
+    "index_bits": 5,
+    "bank_is_low_bits": true
+   }
+  },
+  "fault_id_store": {
+   "generated": true,
+   "indexed_by": "entry",
+   "banks": 8,
+   "depth": 94,
+   "word_bits": 8,
+   "total_bits": 6016,
+   "entry": {
+    "banks": 8,
+    "bank_depth": [
+     32,
+     44,
+     79,
+     94,
+     81,
+     81,
+     68,
+     85
+    ],
+    "max_depth": 94,
+    "address_bits": 7,
+    "fault_id_bits": 8,
+    "weight_bits": 16
+   },
+   "files": "one per bank"
+  },
+  "weight_store": {
+   "generated": true,
+   "indexed_by": "entry",
+   "banks": 8,
+   "depth": 94,
+   "word_bits": 16,
+   "total_bits": 12032,
+   "entry": {
+    "banks": 8,
+    "bank_depth": [
+     32,
+     44,
+     79,
+     94,
+     81,
+     81,
+     68,
+     85
+    ],
+    "max_depth": 94,
+    "address_bits": 7,
+    "fault_id_bits": 8,
+    "weight_bits": 16
+   },
+   "files": "one per bank"
+  },
+  "base": {
+   "generated": true,
+   "indexed_by": "check",
+   "banks": 8,
+   "depth": 3,
+   "word_bits": 7,
+   "total_bits": 168,
+   "addressing": {
+    "bank_bits": 3,
+    "offset_bits": 2,
+    "index_bits": 5,
+    "bank_is_low_bits": true
+   },
+   "files": "one per bank"
+  },
+  "available": {
+   "generated": true,
+   "indexed_by": "check",
+   "banks": 8,
+   "depth": 3,
+   "word_bits": 48,
+   "total_bits": 1152,
+   "addressing": {
+    "bank_bits": 3,
+    "offset_bits": 2,
+    "index_bits": 5,
+    "bank_is_low_bits": true
+   },
+   "files": "one per bank"
+  },
+  "has_available": {
+   "generated": true,
+   "indexed_by": "check",
+   "banks": 1,
+   "depth": 1,
+   "word_bits": 24,
+   "total_bits": 24,
+   "bit_is_check_index": true
+  },
+  "fault_positions": {
+   "generated": true,
+   "indexed_by": "fault",
+   "banks": 1,
+   "depth": 219,
+   "word_bits": 24,
+   "total_bits": 5256,
+   "entry": {
+    "indexed_by": "fault",
+    "depth": 219,
+    "slots": 4,
+    "slot_bits": 6,
+    "slot0_at_lsb": true,
+    "word_bits": 24,
+    "aligned_with": "fault_to_checks"
+   }
+  },
+  "fault_info": {
+   "generated": true,
+   "indexed_by": "fault",
+   "banks": 1,
+   "depth": 219,
+   "word_bits": 3,
+   "total_bits": 657,
+   "entry": {
+    "indexed_by": "fault",
+    "depth": 219,
+    "L_bit_pos": 0,
+    "L_bits": 1,
+    "round_bit_pos": 1,
+    "round_bits": 2,
+    "word_bits": 3
+   }
+  }
+ },
+ "total_bits": 31137,
+ "total_bits_generated": 30561,
+ "relabel": [
+  7,
+  3,
+  2,
+  6,
+  14,
+  15,
+  11,
+  1,
+  5,
+  22,
+  13,
+  4,
+  21,
+  12,
+  23,
+  20,
+  10,
+  19,
+  18,
+  0,
+  9,
+  8,
+  17,
+  16
+ ]
+}

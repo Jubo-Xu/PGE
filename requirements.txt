@@ -1,0 +1,17 @@
+# pip alternative to environment.yml (Python 3.12).
+stim==1.15.0
+sinter==1.15.0
+pymatching==2.3.1
+numpy==2.4.4
+scipy==1.17.1
+ldpc==2.4.1
+ortools==9.15.6755
+matplotlib==3.10.8
+chromobius==1.1.1
+pygltflib==1.16.5
+pybind11==3.0.4
+joblib==1.6.0
+python-igraph==1.0.0
+numba==0.68.1
+pytest==9.0.3
+hypothesis==6.152.3

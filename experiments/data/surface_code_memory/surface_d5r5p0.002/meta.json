@@ -1,0 +1,30 @@
+{
+ "protocol": "surface_code_memory",
+ "name": "surface_d5r5p0.002",
+ "created": "2026-11-03",
+ "generate": {
+  "script": "protocols/surface_code_memory/generate.py",
+  "args": [
+   "--d",
+   "5",
+   "--p",
+   "0.002"
+  ]
+ },
+ "circuit": {
+  "file": "circuit.stim",
+  "n_qubits": 64,
+  "n_detectors": 120,
+  "n_observables": 1
+ },
+ "dems": {
+  "raw": {
+   "file": "dem.dem",
+   "n_detectors": 120,
+   "n_observables": 1,
+   "n_faults": 1677,
+   "total_rounds": 6
+  }
+ },
+ "postselect": null
+}

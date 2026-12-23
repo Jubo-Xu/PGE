@@ -1,0 +1,41 @@
+{
+ "name": "bb_pool_ogs8",
+ "note": "2026-11-10. Grow the over-grow 8 PGE runs of bb72 / bb90 at p 0.001 to the full 22M-shot stream (chunks 1..10 of s1, collected for ogs 1/2/3 by bb_more) so batch_sweep --all-shots can pool every over-grow value. Samples and decoder runs exist for all chunks and are skipped.",
+ "seed": 1,
+ "pge": {
+  "backend": "python_sync_hardware",
+  "gap_type": "prior_weight",
+  "aggregate": "min",
+  "normalize": false,
+  "over_grow_step": 8,
+  "bits_per_step": 4,
+  "quant": null
+ },
+ "groups": [
+  {
+   "protocol": "bb_code_memory",
+   "decoders": [
+    "bposd",
+    "bplsd_cluster"
+   ],
+   "points": [
+    {
+     "args": [
+      "--code",
+      "[[72,12,6]]"
+     ],
+     "p": 0.001,
+     "shots": 22000000
+    },
+    {
+     "args": [
+      "--code",
+      "[[90,8,10]]"
+     ],
+     "p": 0.001,
+     "shots": 22000000
+    }
+   ]
+  }
+ ]
+}

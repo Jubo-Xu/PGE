@@ -1,0 +1,120 @@
+{
+ "name": "quant_ogs1",
+ "note": "2026-11-15. Quantisation ablation: the cells of the paper figures (case A, case C, per-observable) rerun with the hardware's fixed point, quant (4, 8, 16) = 4 fraction bits, 8-bit weights, 16-bit gap (virtual-weight width defaults to the gap width: hardware 4,8,16,16). Same s1 streams as the float runs (paired, same shots): full samples, BB72 / BB90 the first 2M of their 22M streams. PGE only (decode runs exist). BB90 and BB144 only at over-grow 1, 5, 20 (the per-observable figure).",
+ "seed": 1,
+ "pge": {
+  "backend": "python_sync_hardware",
+  "gap_type": "prior_weight",
+  "aggregate": "min",
+  "normalize": false,
+  "over_grow_step": 1,
+  "bits_per_step": 4,
+  "quant": [
+   4,
+   8,
+   16
+  ]
+ },
+ "groups": [
+  {
+   "protocol": "color_code_memory",
+   "decoders": [],
+   "points": [
+    {
+     "args": [
+      "--d",
+      "3"
+     ],
+     "p": 0.001,
+     "shots": 200000
+    }
+   ]
+  },
+  {
+   "protocol": "surface_code_memory",
+   "decoders": [],
+   "points": [
+    {
+     "args": [
+      "--d",
+      "5"
+     ],
+     "p": 0.002,
+     "shots": 500000
+    },
+    {
+     "args": [
+      "--d",
+      "3"
+     ],
+     "p": 0.001,
+     "shots": 1000000
+    },
+    {
+     "args": [
+      "--d",
+      "7"
+     ],
+     "p": 0.002,
+     "shots": 1000000
+    },
+    {
+     "args": [
+      "--d",
+      "7"
+     ],
+     "p": 0.001,
+     "shots": 2000000
+    }
+   ]
+  },
+  {
+   "protocol": "magic_state_cultivation",
+   "decoders": [],
+   "points": [
+    {
+     "args": [
+      "--d1",
+      "3",
+      "--d2",
+      "9",
+      "--rounds",
+      "0"
+     ],
+     "p": 0.001,
+     "shots": 1000000
+    }
+   ]
+  },
+  {
+   "protocol": "bb_code_memory",
+   "decoders": [],
+   "points": [
+    {
+     "args": [
+      "--code",
+      "[[72,12,6]]"
+     ],
+     "p": 0.001,
+     "shots": 2000000
+    },
+    {
+     "args": [
+      "--code",
+      "[[90,8,10]]"
+     ],
+     "p": 0.001,
+     "shots": 2000000
+    },
+    {
+     "args": [
+      "--code",
+      "[[144,12,12]]"
+     ],
+     "p": 0.001,
+     "shots": 2000000
+    }
+   ]
+  }
+ ]
+}

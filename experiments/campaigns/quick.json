@@ -1,0 +1,33 @@
+{
+ "name": "quick",
+ "note": "Artifact evaluation, quick level: one small cell end to end (surface d3, p 0.001, 20000 shots of stream s7, C++ backend, pymatching and its complementary gap). About a minute.",
+ "seed": 7,
+ "pge": {
+  "backend": "cpp",
+  "gap_type": "prior_weight",
+  "aggregate": "min",
+  "normalize": false,
+  "over_grow_step": 15,
+  "bits_per_step": 4,
+  "quant": null
+ },
+ "groups": [
+  {
+   "protocol": "surface_code_memory",
+   "decoders": [
+    "pymatching",
+    "pymatching_gap"
+   ],
+   "points": [
+    {
+     "args": [
+      "--d",
+      "3"
+     ],
+     "p": 0.001,
+     "shots": 20000
+    }
+   ]
+  }
+ ]
+}

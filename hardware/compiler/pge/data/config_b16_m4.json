@@ -1,0 +1,23 @@
+{
+  "name": "pge_b16_m4",
+  "version": 1,
+
+  "memory": {
+    "banks": 16,
+    "ports_per_bank": 1
+  },
+
+  "engine": {
+    "max_bits_per_step": 4,
+    "max_clusters": null
+  },
+
+  "quant": {
+    "frac_bits": null
+  },
+
+  "cpsat": {
+    "time_limit_s": 60.0,
+    "num_workers": 8
+  }
+}

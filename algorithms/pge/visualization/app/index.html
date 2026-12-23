@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="topbar">
+    <h1>PGE growth</h1>
+    <span class="name" id="traceName"></span>
+    <span class="seg"><button id="view3d" class="on" title="3D view (S toggles)">3D</button><button id="viewSlice" title="one round as a 2D slice (S toggles)">Slice</button></span>
+    <span class="spacer"></span>
+    <label class="btn">Open trace&hellip;<input type="file" id="openTrace" accept=".json,application/json"></label>
+    <button id="exportPng">Export PNG</button>
+  </div>
+  <div id="viewport">
+    <canvas id="sliceCanvas" style="display:none"></canvas>
+    <div id="sliceBar" style="display:none">
+      <button id="slicePrev" title="previous round ([)">&lsaquo;</button>
+      <span id="sliceRounds"></span>
+      <button id="sliceNext" title="next round (])">&rsaquo;</button>
+      <label><input type="checkbox" id="optSliceFollow" checked> follow the event</label>
+    </div>
+    <div id="labels"></div>
+    <div id="hover"></div>
+  </div>
+  <div id="panel">
+    <h2>Shots</h2>
+    <div id="timelineBox"><canvas id="timeline"></canvas></div>
+    <div id="shots"></div>
+    <div id="verdict"></div>
+    <h2>Event</h2>
+    <div id="event"></div>
+    <div class="row" style="margin-top:6px">
+      <button id="prevRound" title="previous round">&laquo; round</button>
+      <button id="prevEvent" title="previous event">&lsaquo; event</button>
+      <button id="nextEvent" title="next event">event &rsaquo;</button>
+      <button id="nextRound" title="next round">round &raquo;</button>
+    </div>
+    <h2>Clusters</h2>
+    <div id="clusters"></div>
+    <h2>View</h2>
+    <div class="row">
+      <button id="viewIso">Iso</button>
+      <button id="viewTop">Top</button>
+      <button id="viewSide">Side</button>
+      <button id="viewFit">Fit</button>
+    </div>
+    <label><input type="checkbox" id="optFuture" checked> show rounds not yet arrived</label>
+    <label><input type="checkbox" id="optBoundary" checked> boundary halos</label>
+    <label><input type="checkbox" id="optLabels" checked> cluster labels</label>
+    <label><input type="checkbox" id="optNull" checked> highlight null vectors of this step</label>
+    <label><input type="checkbox" id="optKeepNull"> keep every logical null vector shown</label>
+    <label><input type="checkbox" id="optFrontier" checked> syndrome frontier plane</label>
+    <label>boundary of valid clusters (when they became valid)
+      <select id="optEnvelope" style="width:auto">
+        <option value="3d" selected>one 3D envelope per cluster</option>
+        <option value="rounds">outline per round</option>
+        <option value="none">none</option>
+      </select>
+    </label>
+    <label>hyperedges of the model
+      <select id="optBackground" style="width:auto">
+        <option value="all" selected>all (faded above the frontier)</option>
+        <option value="arrived">arrived rounds only</option>
+        <option value="none">none</option>
+      </select>
+    </label>
+    <label>colour by
+      <select id="optColour" style="width:auto">
+        <option value="cluster" selected>cluster</option>
+        <option value="phase">phase</option>
+      </select>
+    </label>
+    <div class="row"><span>round spacing</span><input type="range" id="optZ" min="0.2" max="3" step="0.1" value="1"></div>
+    <div class="row"><span>node size</span><input type="range" id="optSize" min="0.3" max="3" step="0.1" value="1"></div>
+    <h2>Legend</h2>
+    <div id="legend"></div>
+    <h2>Trace</h2>
+    <div id="traceInfo" class="small"></div>
+  </div>
+  <div id="timebar">
+    <button id="playPause">Play</button>
+    <select id="speed">
+      <option value="4">0.25x</option><option value="2">0.5x</option><option value="1" selected>1x</option><option value="0.5">2x</option><option value="0.25">4x</option>
+    </select>
+    <input type="range" id="timeSlider" min="0" max="0" value="0">
+    <span class="pos" id="timePos"></span>
+  </div>
+</div>
+<script id="trace" type="application/json">__TRACE_JSON__</script>
+<script>
+/*__THREE__*/
+</script>
+<script>
+/*__ORBIT__*/
+</script>
+<script>
+/*__APP__*/
+</script>
+</body>
+</html>

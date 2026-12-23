@@ -1,0 +1,38 @@
+PGE compiler report
+===================
+circuit : bb_n72d6r6p0.001.stim
+config  : pge_b16_m4_q16 (v1)
+
+Circuit
+-------
+  detectors                252
+  faults                  2232
+  observables               12
+  rounds                     7
+  max fault degree           6
+  max check degree          35
+  time_round source   dem-coords
+
+Partition (B=16, P=1)
+---------------------
+  status               OPTIMAL   (4.39 s)
+  max_depth                 16   lower bound 6
+  width                    256   = 16 x 16
+  holes                      4   (1.6%)
+  bank depths           14..16  
+  index bits                 8   = bank 4 | offset 4
+
+Memories
+--------
+  name              idx     banks   depth   word        size
+  fault_to_checks   fault       1    2232    54b      14.7 KiB
+  M_T               check      16      16   256b       8.0 KiB   (params only)
+  fault_id_store    entry      16     541    12b      12.7 KiB
+  weight_store      entry      16     541    16b      16.9 KiB
+  base              check      16      16    10b       0.3 KiB
+  available         check      16      16    35b       1.1 KiB
+  has_available     check       1       1   256b       0.0 KiB
+  fault_positions   fault       1    2232    36b       9.8 KiB
+  fault_info        fault       1    2232    15b       4.1 KiB
+                                                 -----------
+  total                                               67.6 KiB

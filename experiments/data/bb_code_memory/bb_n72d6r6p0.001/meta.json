@@ -1,0 +1,30 @@
+{
+ "protocol": "bb_code_memory",
+ "name": "bb_n72d6r6p0.001",
+ "created": "2026-11-01",
+ "generate": {
+  "script": "protocols/bb_code_memory/generate.py",
+  "args": [
+   "--code",
+   "[[72,12,6]]",
+   "--p",
+   "0.001"
+  ]
+ },
+ "circuit": {
+  "file": "circuit.stim",
+  "n_qubits": 144,
+  "n_detectors": 252,
+  "n_observables": 12
+ },
+ "dems": {
+  "raw": {
+   "file": "dem.dem",
+   "n_detectors": 252,
+   "n_observables": 12,
+   "n_faults": 2232,
+   "total_rounds": 7
+  }
+ },
+ "postselect": null
+}

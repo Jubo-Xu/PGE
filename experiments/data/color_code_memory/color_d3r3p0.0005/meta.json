@@ -1,0 +1,30 @@
+{
+ "protocol": "color_code_memory",
+ "name": "color_d3r3p0.0005",
+ "created": "2026-11-03",
+ "generate": {
+  "script": "protocols/color_code_memory/generate.py",
+  "args": [
+   "--d",
+   "3",
+   "--p",
+   "0.0005"
+  ]
+ },
+ "circuit": {
+  "file": "circuit.stim",
+  "n_qubits": 13,
+  "n_detectors": 24,
+  "n_observables": 1
+ },
+ "dems": {
+  "raw": {
+   "file": "dem.dem",
+   "n_detectors": 24,
+   "n_observables": 1,
+   "n_faults": 591,
+   "total_rounds": 4
+  }
+ },
+ "postselect": null
+}

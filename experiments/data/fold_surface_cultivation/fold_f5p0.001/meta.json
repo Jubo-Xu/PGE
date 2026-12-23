@@ -1,0 +1,30 @@
+{
+ "protocol": "fold_surface_cultivation",
+ "name": "fold_f5p0.001",
+ "created": "2026-11-12",
+ "generate": {
+  "script": "protocols/fold_surface_cultivation/generate.py",
+  "args": [
+   "--f",
+   "5",
+   "--p",
+   "0.001"
+  ]
+ },
+ "circuit": {
+  "file": "circuit.stim",
+  "n_qubits": 527,
+  "n_detectors": 881,
+  "n_observables": 1
+ },
+ "dems": {
+  "raw": {
+   "file": "dem.dem",
+   "n_detectors": 881,
+   "n_observables": 1,
+   "n_faults": 15151,
+   "total_rounds": 16
+  }
+ },
+ "postselect": "postselect.json"
+}

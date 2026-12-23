@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "pybind11>=2.12"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pge"
+version = "0.1.0.dev0"
+description = "Prior Gap Estimator: clustering-based decoding gap estimation for post-selected quantum protocols"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+stim = ["stim>=1.13"]
+visualization = ["matplotlib>=3.8", "scipy>=1.10"]
+test = ["pytest", "stim>=1.13"]
+
+[tool.setuptools]
+packages = ["pge", "pge.visualization"]
+
+[tool.setuptools.package-data]
+pge = ["_core/*.hpp", "_core/*.cpp", "visualization/app/*", "visualization/app/vendor/*"]

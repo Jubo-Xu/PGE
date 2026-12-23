@@ -1,0 +1,52 @@
+{
+  "_README": {
+    "about": "Configuration for the PGE accelerator compiler. Describes the HARDWARE only — it is circuit-agnostic. Everything circuit-dependent (detector/fault counts, degrees, the bank partition, the detector relabelling, and therefore the bit-vector width) is DERIVED by the compiler and written to manifest.json; never put it here.",
+    "name": "free-text name of this configuration",
+    "version": "config format version (integer; currently 1)",
+
+    "memory": "geometry of the banked T-column memory",
+    "memory.banks": "B — number of memory banks. MUST BE A POWER OF TWO: the offline relabelling assigns pi(c) = offset(c)*B + bank(c), so 'bank' is a bit-slice of the index (bank = low log2(B) bits, offset = the rest) only when B is a power of two; otherwise the hardware would need a real modulo on every address. B must also be >= ceil(max_fault_degree / ports_per_bank) for the target circuit — that bound needs the DEM, so the compiler checks it and reports the floor if it fails. Larger B gives shallower banks and a narrower width, at the cost of more physical banks.",
+    "memory.ports_per_bank": "P — reads one bank can serve per cycle. 1 = single-port. 2 = true dual-port RAM, which lets two of a fault's checks share a bank and so roughly halves the bank count needed. The partition constraint is: for every fault and every bank, at most P of that fault's checks land in that bank — which is what makes a fault's columns readable in one cycle.",
+
+    "engine": "RREF / clustering sizing",
+    "engine.max_bits_per_step": "m — faults absorbed per RREF transaction (the algorithm's bits_per_step). Sets the transaction width, the depth of the classification chain, and the number of stages in the fused T-update.",
+    "engine.max_clusters": "C — cluster slots. null => derive as ndet, which is ALWAYS safe (a cluster is created only by seeding a distinct detector, and merged ids are aliased rather than recycled, so total-seeded per shot cannot exceed ndet). A smaller value saves area but is NOT verified by the compiler — the true peak is shot-dependent; measure it with the runners' 'n_cluster_slots_used' statistic. A value above ndet is rejected.",
+
+    "quant": "fixed-point number system for the CLUSTERING weights (dp / virtual weights). Parsed and validated now, consumed later when the clustering tables are generated. The binary-gap v1 RREF carries no weights at all, so this section does not affect it.",
+    "quant.frac_bits": "f — fraction bits; one LSB is worth 2^-f nats. null => float mode (no quantisation), the algorithmic reference.",
+    "quant.weight_bits": "width of one stored weight word. Required when frac_bits is set; must be >= 2.",
+    "quant.vw_bits": "width of the virtual-weight / dp datapath (path sums need more range than a single weight). Defaults to gap_bits. Must be >= weight_bits.",
+    "quant.gap_bits": "width of the gap accumulator. Defaults to weight_bits. Must be >= weight_bits. May exceed it freely — the gap path is one adder tree and one register per cluster, so extra range is nearly free.",
+
+    "cpsat": "CP-SAT knobs for the bank partition. The partition always runs with the balance objective (minimise the deepest bank), because width = banks * max_depth and the T memory goes as width^2 — an unbalanced assignment is expensive quadratically.",
+    "cpsat.time_limit_s": "solver wall-clock limit. A time-limited but valid (FEASIBLE) solution is accepted; raise this if the balance is poor.",
+    "cpsat.num_workers": "CP-SAT search threads.",
+
+    "derived_not_here": "max_depth (deepest bank), width = banks * max_depth, the index bit-fields (bank = low log2(banks) bits, offset = high ceil(log2(max_depth)) bits), ndet, nfault, max fault/check degree, the relabelling pi, and all per-fault / per-check tables are computed by the compiler and recorded in manifest.json + report.txt."
+  },
+
+  "name": "pge_b16_m4",
+  "version": 1,
+
+  "memory": {
+    "banks": 16,
+    "ports_per_bank": 1
+  },
+
+  "engine": {
+    "max_bits_per_step": 4,
+    "max_clusters": null
+  },
+
+  "quant": {
+    "frac_bits": null,
+    "weight_bits": null,
+    "vw_bits": null,
+    "gap_bits": null
+  },
+
+  "cpsat": {
+    "time_limit_s": 60.0,
+    "num_workers": 8
+  }
+}

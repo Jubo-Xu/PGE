@@ -1,0 +1,41 @@
+{
+ "name": "bb_pool_ogs2",
+ "note": "2026-12-23. The over-grow 2 PGE runs of bb72 / bb90 at p 0.001 on the full 22M-shot stream (chunks 0..10 of s1); same samples and decoders as standard.json, which are skipped once present. The original runs of these values were collected as ten extra 2M-shot campaigns and folded into stream s1 by tools/migrate_streams.py.",
+ "seed": 1,
+ "pge": {
+  "backend": "python_sync_hardware",
+  "gap_type": "prior_weight",
+  "aggregate": "min",
+  "normalize": false,
+  "over_grow_step": 2,
+  "bits_per_step": 4,
+  "quant": null
+ },
+ "groups": [
+  {
+   "protocol": "bb_code_memory",
+   "decoders": [
+    "bposd",
+    "bplsd_cluster"
+   ],
+   "points": [
+    {
+     "args": [
+      "--code",
+      "[[72,12,6]]"
+     ],
+     "p": 0.001,
+     "shots": 22000000
+    },
+    {
+     "args": [
+      "--code",
+      "[[90,8,10]]"
+     ],
+     "p": 0.001,
+     "shots": 22000000
+    }
+   ]
+  }
+ ]
+}

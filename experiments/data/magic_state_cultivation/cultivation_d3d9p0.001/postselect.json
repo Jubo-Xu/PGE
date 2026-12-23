@@ -1,0 +1,99 @@
+{
+ "protocol": "magic_state_cultivation",
+ "n_detectors": 631,
+ "masks": {
+  "protocol": {
+   "detectors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22
+   ],
+   "note": "detectors the protocol post-selects (annotation missing or -9)"
+  },
+  "matcher_hidden": {
+   "detectors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22,
+    62,
+    69
+   ],
+   "note": "protocol + both detectors of single-basis 2-detector observable-flipping errors; clipped from the matching graph"
+  },
+  "full": {
+   "detectors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22,
+    57,
+    62,
+    69,
+    139,
+    144,
+    226
+   ],
+   "note": "matcher_hidden + ablated colour-code detectors (red X, green Z); upstream postselected_detectors"
+  }
+ },
+ "dems": {
+  "matchable": {
+   "file": "dem_matchable.dem",
+   "n_detectors": 687,
+   "n_virtual": 56,
+   "requires_mask": "matcher_hidden",
+   "default_mask": "full",
+   "note": "upstream desaturation matching DEM without the gap detector; pad samples with 56 zero columns"
+  }
+ }
+}
