@@ -11,7 +11,8 @@ PGE works on any detector error model (DEM), so on any code, protocol and
 noise model Stim can describe, and it decides early: a shot can be rejected
 before its last syndrome round is measured.  A hardware implementation
 (compiler, SystemC model, RTL, FPGA synthesis flow) runs the same algorithm
-within syndrome-round deadlines.
+within syndrome-round deadlines.  The method and its evaluation are described
+in the paper [arXiv:2612.43791](https://arxiv.org/abs/2612.43791).
 
 The soft information PGE produces can feed a downstream decoder or confidence
 estimator, drive post-selection, serve as the input of logical-level error
@@ -134,12 +135,16 @@ If you use PGE in your research, please cite:
       title={Online Logical-Ambiguity Estimation and Postselection for Fault-Tolerant Quantum Computing},
       author={Jubo Xu and Zhenyu Cai and Hongxiang Fan},
       year={2026},
-      eprint={XXXX.XXXXX},
+      eprint={2612.43791},
       archivePrefix={arXiv},
       primaryClass={quant-ph},
-      url={https://arxiv.org/abs/XXXX.XXXXX},
+      url={https://arxiv.org/abs/2612.43791},
 }
 ```
+
+## Contact
+
+For any questions or concerns, please [email me](mailto:jx1820@ic.ac.uk).
 
 ## License
 
